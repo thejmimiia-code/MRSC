@@ -1,15 +1,15 @@
 {
  "annee": 2025,
- "collecte_le": "2026-11-15",
+ "collecte_le": "2026-12-02",
  "methode": "médiane des loyers observés par l’observatoire local des loyers, échelle de l’agglomération, ensemble des logements sans découpage par époque, ancienneté, type ni nombre de pièces",
  "ne_dit_pas": "Ni le loyer d’un logement précis, ni celui d’une commune à l’intérieur de l’agglomération, ni les charges, ni ce qu’un ménage donné peut se permettre. Le nombre de logements publié par la source n’est pas repris : il vaut 4 pour les quatre lignes parisiennes, ce qui n’est pas un compte de logements.",
  "source": {
   "api": "https://tabular-api.data.gouv.fr/api/resources/21543ae5-7d6e-4c49-8719-e7f725d441da/data/",
-  "date_ressource": "2026-10-28T15:13:11+00:00",
+  "date_ressource": "2026-11-23T15:57:13+00:00",
   "fiche": "https://www.data.gouv.fr/datasets/resultats-nationaux-des-observatoires-locaux-des-loyers",
   "jeu": "https://www.data.gouv.fr/api/1/datasets/resultats-nationaux-des-observatoires-locaux-des-loyers/",
   "licence": "Licence Ouverte 2.0 (lov2)",
-  "lignes": 53,
+  "lignes": 55,
   "lignes_ecartees": [
    "L7500"
   ],
@@ -19,7 +19,7 @@
   "producteur": "Réseau des observatoires locaux des loyers (OLL), animé par l’ANIL",
   "ressource_id": "21543ae5-7d6e-4c49-8719-e7f725d441da",
   "ressource_titre": "Loyers 2025 dans les agglomérations observées par les observatoires du réseau",
-  "sha256": "b00a1046cafa1eb93c89b203fab42314a459988f5de3746fea222b8d5fe00e6d"
+  "sha256": "275de22a965a611fa313342a3b94013fa7d46b395eb05d066f73e729f6329c86"
  },
  "territoires": [
   {
@@ -131,6 +131,15 @@
    "surface_moyenne": 59
   },
   {
+   "loyer_median": 12.9,
+   "loyer_mensuel_median": 700,
+   "methode_production": "Estimation directe",
+   "nom": "Agglomération de La Rochelle",
+   "observations": 3554,
+   "observatoire": "B1700",
+   "surface_moyenne": 61
+  },
+  {
    "loyer_median": 9.0,
    "loyer_mensuel_median": 571,
    "methode_production": "Estimation directe",
@@ -210,6 +219,15 @@
    "observations": 17534,
    "observatoire": "B3500",
    "surface_moyenne": 57
+  },
+  {
+   "loyer_median": 10.0,
+   "loyer_mensuel_median": 640,
+   "methode_production": "Estimation directe",
+   "nom": "Agglomération de Rochefort",
+   "observations": 1454,
+   "observatoire": "B1700",
+   "surface_moyenne": 68
   },
   {
    "loyer_median": 10.6,
