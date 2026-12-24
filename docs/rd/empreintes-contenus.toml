@@ -374,10 +374,10 @@ date_derniere_relecture = 2026-11-16
 
 [[unite]]
 chemin = ".github/workflows/deploy-pages.yml"
-empreinte = "9e73153cfac84f580659812c09fc80a6d4933227aacda8efa1846419e7e44d77"
+empreinte = "e8992860703fc3740381ef93b462caa5a9511d00bca21f17980e555025fc06e3"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-11-14
+date_derniere_relecture = 2026-12-24
 
 [[unite]]
 chemin = ".github/workflows/maj-simulateur.yml"

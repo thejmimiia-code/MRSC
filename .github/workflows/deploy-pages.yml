@@ -173,7 +173,7 @@ jobs:
           set -euo pipefail
           rm -rf _site
           mkdir -p _site/simulateur _site/apprendre
-          # Publier la présentation prudente d’ÉVA, explicitement identifiée comme proposition à relire.
+          # Publier la page ÉVA (matériel validé par le fondateur le 24 décembre 2026 ; objectifs toujours présentés comme des pistes de recherche).
           # favicon.ico est référencé par les 94 pages : sans lui, chaque page du site publié
           # demandait un fichier absent et l’onglet restait sans icône.
           cp index.html apprendre.html anglais-aventure.html ia-societe.html eva.html simulateur.html couts-vie-chere.html documents.html liens-utiles.html localisation.html nous-contacter.html transparence.html confidentialite.html 404.html sitemap.xml llms.txt favicon.ico _site/
@@ -185,10 +185,23 @@ jobs:
           cp simulateur/index.html simulateur/PROVENANCE.json _site/simulateur/
 
       - name: Upload the static site
+        id: upload-site
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: _site
 
       - name: Deploy to GitHub Pages
         id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+      # Second essai, seulement si le déploiement a échoué alors que l’artefact
+      # a bien été téléversé : l’échec « Fetching artifact metadata failed » /
+      # « No artifacts named github-pages » a déjà été observé après les fusions
+      # des 24 décembre 2026 (#327 puis #329), sans rapport avec le contenu, et
+      # GitHub conseille alors de relancer le déploiement plus tard. Si un
+      # contrôle amont ou le téléversement a échoué, la condition est fausse :
+      # l’exécution reste en échec et ne déguise pas la cause.
+      - name: Deploy to GitHub Pages (second essai)
+        if: failure() && steps.deployment.outcome == 'failure' && steps.upload-site.outcome == 'success'
+        id: deployment-retry
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
