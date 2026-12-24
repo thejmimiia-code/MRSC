@@ -2911,14 +2911,14 @@ date_derniere_relecture = 2026-12-24
 
 [[unite]]
 chemin = "docs/rd/plan-projet-complet-2026-11-11.md"
-empreinte = "20d3ae105392b915bf60f12134f81569ca7020dec8efdca3cf7922811f0e7bb5"
+empreinte = "a2c5ab07aa9fcda051f7ca20cf655b39c446a580dab695cc69b97e948a7e968e"
 etat = "relu-par-agent"
 apostrophes = 0
 date_derniere_relecture = 2026-12-24
 
 [[unite]]
 chemin = "docs/rd/plan-projet-complet-2026-11-11.toml"
-empreinte = "f9d54400ca236ffda32c04c0a1d256ce02df703c68faed723b377073ef695bf7"
+empreinte = "cf624edc215fe837b79681769203f4bb2d97c526e6ebf64d133e618fce1cb294"
 etat = "relu-par-agent"
 apostrophes = 0
 date_derniere_relecture = 2026-12-24

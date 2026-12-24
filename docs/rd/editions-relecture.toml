@@ -15495,3 +15495,27 @@ sources = ["data-economie-carburants-records", "data-gouv-loyers-api", "data-eco
 mesures = []
 constat = "Les carburants sont relevés à chaque affichage (navigateur direct borné et paginé, relais du site, puis collecte datée dite comme telle), les loyers détectent à chaque affichage une édition plus récente que le tableau annuel, et le simulateur déclenche son relevé en direct à l’ouverture ; aucun chiffre n’est présenté comme actuel sans horodatage ou période visible."
 limite = "Le CORS du relevé direct depuis le navigateur et le déploiement Vercel du relais ne sont pas éprouvés depuis l’environnement de banc sans réseau ; les médianes en direct sont éprouvées sur fixtures aux mêmes gardes que le collecteur, pas de bout en bout sur le flux réel complet."
+
+[[edition]]
+chemin = "docs/rd/plan-projet-complet-2026-11-11.md"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "20d3ae105392b915bf60f12134f81569ca7020dec8efdca3cf7922811f0e7bb5"
+empreinte_apres = "a2c5ab07aa9fcda051f7ca20cf655b39c446a580dab695cc69b97e948a7e968e"
+nature = "fait-source"
+sources = ["data-economie-carburants-records"]
+mesures = []
+constat = "Les comptes du plan complet du projet sont recalculés après l’ajout des quatre fichiers du lot chiffres actuels en temps réel (749 fichiers : api 18, docs 196, outils 159), la chronologie du décompte nommant ce lot."
+limite = "Le décompte reste un relevé de fichiers présents sur disque, pas une preuve de couverture des besoins ni de validation ; il est tenu par verifier-plan-projet.py et son banc de mutations."
+
+[[edition]]
+chemin = "docs/rd/plan-projet-complet-2026-11-11.toml"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "f9d54400ca236ffda32c04c0a1d256ce02df703c68faed723b377073ef695bf7"
+empreinte_apres = "cf624edc215fe837b79681769203f4bb2d97c526e6ebf64d133e618fce1cb294"
+nature = "fait-source"
+sources = ["data-economie-carburants-records"]
+mesures = []
+constat = "Les comptes du plan complet du projet sont recalculés après l’ajout des quatre fichiers du lot chiffres actuels en temps réel (749 fichiers : api 18, docs 196, outils 159), la chronologie du décompte nommant ce lot."
+limite = "Le décompte reste un relevé de fichiers présents sur disque, pas une preuve de couverture des besoins ni de validation ; il est tenu par verifier-plan-projet.py et son banc de mutations."
