@@ -15663,3 +15663,75 @@ sources = ["amont-extension-eva"]
 mesures = []
 constat = "Le bilan ÉVA du site gagne ce que les dépôts GitHub du compte contiennent réellement : dans le dépôt amont du simulateur, une extension ÉVA (protocole 4.2.3, manifeste et adaptateur main.py, onze scénarios exposés, bus d’événements d’ÉVA avec repli autonome, banc de tests dédié) — source datée au registre ; la limite correspondante est écrite (le superviseur ÉVA n’est pas dans le dépôt) ; comptes du plan recalculés (750 fichiers) et mémoire régénérée."
 limite = "L’intégration de l’extension au cœur d’ÉVA n’est attestée que par l’adaptateur, son CHANGELOG et ses tests amont, pas par une exécution supervisée observée depuis ce dépôt ; le dépôt nanoGPT du compte ne contient aucun contenu ÉVA (recherche du 24 décembre 2026 : zéro résultat)."
+
+[[edition]]
+chemin = "docs/rd/chiffres-actuels-temps-reel-2026-12-24.md"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "4c6dc9fff2b2942f6dd576cd8643440f3441f8c224bb349f8bff7d1802b3079d"
+empreinte_apres = "0ee5a2d2fd762f752d6c80c02c0ca0ebbe6d26e22b41ec7fd0149e7735cb5c58"
+nature = "fait-source"
+sources = ["amont-nanogpt-eva"]
+mesures = []
+constat = "Inventaire complet des dépôts GitHub du compte refait le 24 décembre 2026 (trois dépôts possédés, tous publics, aucune organisation ni dépôt privé) : le fork nanoGPT contient la R&D d’entraînement EVA — configuration « course 4 » (reprise à 50 000 itérations, corpus annoncé de 313 millions de tokens, modèle de 41 millions de paramètres, micro-pause GPU Windows), script d’inférence SentencePiece et échantillon de sortie à 50 000 itérations. Le bilan ÉVA du site gagne ce fait et sa limite : production publiée incohérente à ce stade, ni données ni poids versionnés, aucun résultat au-delà de la reprise consigné."
+limite = "Les données du corpus et les poids du modèle EVA ne sont pas dans le dépôt nanoGPT : l’entraînement n’est pas rejouable depuis cette source, et les courses précédentes à la course 4 n’y sont pas configurées. L’inventaire des dépôts décrit ce qui est accessible au compte connecté ; un dépôt privé d’un autre compte resterait invisible."
+
+[[edition]]
+chemin = "docs/rd/eva/memoire.json"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "8fb280eec54bbf0f35ed08cf6c5887f742cbbadfd729fec81f561659bf88f7a1"
+empreinte_apres = "9c2e3bfebcc9c23ece79dd6146efe53795004f56a434c8a5a215620c726f36d0"
+nature = "fait-source"
+sources = ["amont-nanogpt-eva"]
+mesures = []
+constat = "Inventaire complet des dépôts GitHub du compte refait le 24 décembre 2026 (trois dépôts possédés, tous publics, aucune organisation ni dépôt privé) : le fork nanoGPT contient la R&D d’entraînement EVA — configuration « course 4 » (reprise à 50 000 itérations, corpus annoncé de 313 millions de tokens, modèle de 41 millions de paramètres, micro-pause GPU Windows), script d’inférence SentencePiece et échantillon de sortie à 50 000 itérations. Le bilan ÉVA du site gagne ce fait et sa limite : production publiée incohérente à ce stade, ni données ni poids versionnés, aucun résultat au-delà de la reprise consigné."
+limite = "Les données du corpus et les poids du modèle EVA ne sont pas dans le dépôt nanoGPT : l’entraînement n’est pas rejouable depuis cette source, et les courses précédentes à la course 4 n’y sont pas configurées. L’inventaire des dépôts décrit ce qui est accessible au compte connecté ; un dépôt privé d’un autre compte resterait invisible."
+
+[[edition]]
+chemin = "docs/rd/plan-projet-complet-2026-11-11.md"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "175ef02ffedcec90bb13f9cd7660428df095e795bcfeea60b67ea5cfa6af7ff6"
+empreinte_apres = "86a2663d2109620c2ff3963036690ed808e87de8c9e95a0f2daabd9bfacdb2c9"
+nature = "fait-source"
+sources = ["amont-nanogpt-eva"]
+mesures = []
+constat = "Inventaire complet des dépôts GitHub du compte refait le 24 décembre 2026 (trois dépôts possédés, tous publics, aucune organisation ni dépôt privé) : le fork nanoGPT contient la R&D d’entraînement EVA — configuration « course 4 » (reprise à 50 000 itérations, corpus annoncé de 313 millions de tokens, modèle de 41 millions de paramètres, micro-pause GPU Windows), script d’inférence SentencePiece et échantillon de sortie à 50 000 itérations. Le bilan ÉVA du site gagne ce fait et sa limite : production publiée incohérente à ce stade, ni données ni poids versionnés, aucun résultat au-delà de la reprise consigné."
+limite = "Les données du corpus et les poids du modèle EVA ne sont pas dans le dépôt nanoGPT : l’entraînement n’est pas rejouable depuis cette source, et les courses précédentes à la course 4 n’y sont pas configurées. L’inventaire des dépôts décrit ce qui est accessible au compte connecté ; un dépôt privé d’un autre compte resterait invisible."
+
+[[edition]]
+chemin = "docs/rd/plan-projet-complet-2026-11-11.toml"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "af380d379657ebb31f9567f567262ef3deb5f83dd5b040433e7e6f4f4656c9ac"
+empreinte_apres = "69efb6cde3aad4e7f5a27de9981e91dea1cb08702b20dbe6b9afa022c0068eb6"
+nature = "fait-source"
+sources = ["amont-nanogpt-eva"]
+mesures = []
+constat = "Inventaire complet des dépôts GitHub du compte refait le 24 décembre 2026 (trois dépôts possédés, tous publics, aucune organisation ni dépôt privé) : le fork nanoGPT contient la R&D d’entraînement EVA — configuration « course 4 » (reprise à 50 000 itérations, corpus annoncé de 313 millions de tokens, modèle de 41 millions de paramètres, micro-pause GPU Windows), script d’inférence SentencePiece et échantillon de sortie à 50 000 itérations. Le bilan ÉVA du site gagne ce fait et sa limite : production publiée incohérente à ce stade, ni données ni poids versionnés, aucun résultat au-delà de la reprise consigné."
+limite = "Les données du corpus et les poids du modèle EVA ne sont pas dans le dépôt nanoGPT : l’entraînement n’est pas rejouable depuis cette source, et les courses précédentes à la course 4 n’y sont pas configurées. L’inventaire des dépôts décrit ce qui est accessible au compte connecté ; un dépôt privé d’un autre compte resterait invisible."
+
+[[edition]]
+chemin = "docs/rd/relecture-contenus.toml"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "4121647948aead81c62161bfc4a636c6790262692110c9a32010318fade9d5f0"
+empreinte_apres = "ea30c87577b605f19f20a5736a88a44c3810ea37c0291123903c7ba9eaa09591"
+nature = "fait-source"
+sources = ["amont-nanogpt-eva"]
+mesures = []
+constat = "Inventaire complet des dépôts GitHub du compte refait le 24 décembre 2026 (trois dépôts possédés, tous publics, aucune organisation ni dépôt privé) : le fork nanoGPT contient la R&D d’entraînement EVA — configuration « course 4 » (reprise à 50 000 itérations, corpus annoncé de 313 millions de tokens, modèle de 41 millions de paramètres, micro-pause GPU Windows), script d’inférence SentencePiece et échantillon de sortie à 50 000 itérations. Le bilan ÉVA du site gagne ce fait et sa limite : production publiée incohérente à ce stade, ni données ni poids versionnés, aucun résultat au-delà de la reprise consigné."
+limite = "Les données du corpus et les poids du modèle EVA ne sont pas dans le dépôt nanoGPT : l’entraînement n’est pas rejouable depuis cette source, et les courses précédentes à la course 4 n’y sont pas configurées. L’inventaire des dépôts décrit ce qui est accessible au compte connecté ; un dépôt privé d’un autre compte resterait invisible."
+
+[[edition]]
+chemin = "eva.html"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "bf68a7c792a2046b69379bc807e8653a5d8ea7632cd70d54780f9b2886ed93ec"
+empreinte_apres = "bd0e0000ae1dfb6bf7ee83d2d208e49030114af2187ecd879da1220c8fdf99a4"
+nature = "fait-source"
+sources = ["amont-nanogpt-eva"]
+mesures = []
+constat = "Inventaire complet des dépôts GitHub du compte refait le 24 décembre 2026 (trois dépôts possédés, tous publics, aucune organisation ni dépôt privé) : le fork nanoGPT contient la R&D d’entraînement EVA — configuration « course 4 » (reprise à 50 000 itérations, corpus annoncé de 313 millions de tokens, modèle de 41 millions de paramètres, micro-pause GPU Windows), script d’inférence SentencePiece et échantillon de sortie à 50 000 itérations. Le bilan ÉVA du site gagne ce fait et sa limite : production publiée incohérente à ce stade, ni données ni poids versionnés, aucun résultat au-delà de la reprise consigné."
+limite = "Les données du corpus et les poids du modèle EVA ne sont pas dans le dépôt nanoGPT : l’entraînement n’est pas rejouable depuis cette source, et les courses précédentes à la course 4 n’y sont pas configurées. L’inventaire des dépôts décrit ce qui est accessible au compte connecté ; un dépôt privé d’un autre compte resterait invisible."

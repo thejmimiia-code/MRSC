@@ -1,0 +1,28 @@
+id = amont-nanogpt-eva
+url = https://github.com/thejmimiia-code/nanoGPT/blob/master/config/train_eva_r4_course4.py
+date = 2026-12-24
+empreinte = 81740c1d2d67c834c435e565dcc112127d4317b99b7be677dafe48374b72038a
+---
+Fork nanoGPT de karpathy/nanoGPT (même propriétaire), consulté le 24 décembre 2026 via l’API GitHub : cinq commits au-delà du dépôt parent (7-8 octobre 2026), quatre fichiers changés.
+
+config/train_eva_r4_course4.py, en entier :
+« # Course 4 — EVA avec Corpus_R4 (313M tokens, reprise depuis 50k)
+# Tokenizer : eva_bpe_32k (vocab_size=32000, compatible)
+# Données : data/corpus_r4/train.bin + val.bin
+out_dir = 'out-eva-r4-course4' ; eval_interval = 500 ; always_save_checkpoint = True
+init_from = 'resume' ; dataset = 'corpus_r4' ; gradient_accumulation_steps = 4
+batch_size = 8 ; block_size = 512
+# Architecture identique au modèle 50k (41M params)
+n_layer = 8 ; n_head = 8 ; n_embd = 512 ; dropout = 0.1 ; bias = False
+# LR schedule sur 50k nouvelles itérations (reprise iter 50k → cible 100k)
+learning_rate = 3e-4 ; max_iters = 100000 ; lr_decay_iters = 98000 ; min_lr = 3e-5
+device = 'cuda' ; dtype = 'float16' ; compile = False
+wddm_sleep_ms = 13  # ~5% idle → GPU stable à ~93-95% sur RTX 2070 SUPER WDDM »
+
+sample_sentencepiece.py : inférence SentencePiece, out_dir « out-eva-bebe-50k », tokenizer « data/eva_corpus/eva_bpe_32k.model », temperature 1.0, top_k 40, 500 tokens nouveaux.
+
+sample_output.txt : échantillon généré en français à 50k itérations — phrases sans suite, boucles de répétition (« Pêcher du nord-est » répété), caractères de remplacement.
+
+train.py modifié : ajout de wddm_sleep_ms, micro-pause après chaque itération pour la stabilité GPU sous Windows WDDM.
+
+data/ du dépôt : seuls les jeux amont (openwebtext, shakespeare, shakespeare_char) ; ni corpus_r4 ni eva_corpus ni les poids versionnés ; aucun dossier out-eva-* dans l’arbre HEAD.
