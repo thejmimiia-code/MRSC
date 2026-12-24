@@ -164,6 +164,14 @@
    "ligne": 1
   },
   {
+   "id": "long:chiffres-actuels-temps-reel-2026-12-24",
+   "horizon": "long",
+   "titre": "Des chiffres actuels, relevés à chaque affichage",
+   "resume": "présenté comme actuel ne doit pas dater — soit il est relevé au moment de",
+   "source": "docs/rd/chiffres-actuels-temps-reel-2026-12-24.md",
+   "ligne": 1
+  },
+  {
    "id": "long:confrontations-sources",
    "horizon": "long",
    "titre": "Prototype de confrontation d'affirmations aux sources déclarées",
@@ -4523,7 +4531,7 @@
  "compte": {
   "court": 11,
   "moyen": 466,
-  "long": 68
+  "long": 69
  },
- "poids_corpus": 2446332
+ "poids_corpus": 2452903
 }

@@ -15531,3 +15531,15 @@ sources = []
 mesures = []
 constat = "Le banc de l’état R&D lit l’échéance du portefeuille dans la copie (derniere_revue + cadence) et pose le jour de référence deux jours avant : il vérifie le calcul « dans 2 jour(s) » / « échue » sans dépendre du calendrier du jour où il tourne ; aucun fait externe n’est affirmé."
 limite = "La portée reste celle du banc : sept cas sur copie complète du dépôt, vérifiés en local le 2026-12-24 (7 tests OK) ; la date du portefeuille elle-même n’est pas avancée, la règle du registre interdisant de changer derniere_revue sans revue réellement effectuée."
+
+[[edition]]
+chemin = "docs/rd/eva/memoire.json"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "5fd77d45e1a78641eb5ecdc997decddae23eeae49e8ed4c44280133144c4e927"
+empreinte_apres = "2dae90850446dba554da86f5002a149f9249869e5eebf26c266ca9bdeba0eb37"
+nature = "mesure-interne"
+sources = []
+mesures = ["outils/memoire-eva.py"]
+constat = "La mémoire ÉVA est régénérée après l’ajout des fichiers du lot chiffres actuels en temps réel : 546 entrées, 355 nœuds, 790 arêtes, index de 218347 octets ; --verifier et les bancs test_memoire_eva (10 cas) et test_verifier_plan_eva (9 cas) verts."
+limite = "La régénération suit la règle du dépôt : en dernier, après toute retouche de texte, car une ligne vide retirée après coup la périmerait ; l’index reste un rendu des sources, pas une validation."

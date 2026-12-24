@@ -2762,7 +2762,7 @@ date_derniere_relecture = 2026-11-14
 
 [[unite]]
 chemin = "docs/rd/eva/memoire.json"
-empreinte = "5fd77d45e1a78641eb5ecdc997decddae23eeae49e8ed4c44280133144c4e927"
+empreinte = "2dae90850446dba554da86f5002a149f9249869e5eebf26c266ca9bdeba0eb37"
 etat = "relu-par-agent"
 apostrophes = 0
 date_derniere_relecture = 2026-12-24
