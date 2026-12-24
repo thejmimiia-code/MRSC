@@ -395,10 +395,10 @@ date_reference = 2026-11-09
 
 [[unite]]
 chemin = ".github/workflows/veille-apprentissages.yml"
-empreinte = "0056758ffc9fa8fc601abcfc94c8785955b15c66e5902d465bea4f05432b562e"
-etat = "reference-initiale"
+empreinte = "97cb5357a0c2e08c6fd43bf8d2e3b9a72177085b66aa8899e4e5d8436ae1367e"
+etat = "relu-par-agent"
 apostrophes = 0
-date_reference = 2026-11-09
+date_derniere_relecture = 2026-12-24
 
 [[unite]]
 chemin = ".github/workflows/verification.yml"
@@ -3479,7 +3479,7 @@ urls = ["https://thejmimiia-code.github.io/MRSC/documents.html", "https://www.jo
 
 [[unite]]
 chemin = "eva.html"
-empreinte = "b1c2d901277e99f88ec062410a20a37b5d9d754c38db4f2c906107f95c245a68"
+empreinte = "b720c7b6f2205ce661e6a081b846725b76c92c33c94901970ffe5394c5dcfb2c"
 etat = "relu-par-agent"
 apostrophes = 0
 date_derniere_relecture = 2026-12-24
