@@ -211,8 +211,8 @@ class TestIntegration(unittest.TestCase):
             banc_mutations.muter(
                 copie,
                 "index.html",
-                "Le budget et les besoins précis restent à définir.</p>",
-                "Le budget et les besoins précis restent à définir. Ce résumé n’est pas un appel aux dons.</p>",
+                "chaque achat reste subordonné à un devis daté et au total collecté.</p>",
+                "chaque achat reste subordonné à un devis daté et au total collecté. Ce résumé n’est pas un appel aux dons.</p>",
             )
 
         resultat = executer(revenir)

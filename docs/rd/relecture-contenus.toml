@@ -807,3 +807,14 @@ consulte_le = 2026-11-16
 ancre = "28290.0"
 permet = "Prouver sur des réponses réelles de l’API Mélodi que la commune (Lyon 69123) porte bien le niveau de vie médian annuel (MED_SL = 28 290 €/an) et le taux de pauvreté à 60 % (PR_MD60 = 18,0 %), tandis que les autres indicateurs portent OBS_STATUS = O (omission à respecter, jamais mise à zéro)."
 limites = "Deux appels unitaires (Lyon et France métropolitaine) ne prouvent pas la complétude des 34 900 communes dans le CSV complet, ni l’absence d’omissions ponctuelles liées au secret statistique ou aux fusions de communes documentées au 1er janvier 2026."
+
+[[source]]
+id = "nvidia-dgx-spark"
+extrait = "docs/rd/sources-primaires/nvidia-dgx-spark.txt"
+editeur = "NVIDIA"
+titre = "NVIDIA DGX Spark — fiche constructeur et spécifications officielles"
+url = "https://www.nvidia.com/en-us/products/workstations/dgx-spark/"
+consulte_le = 2026-12-24
+ancre = "128 Go"
+permet = "Prouver les caractéristiques déclarées par le constructeur pour la configuration à mémoire unifiée maximale : 128 Go de mémoire système unifiée cohérente, bande passante mémoire de 273 Go/s, alimentation de 240 watts et dimensions compactes. Ces traits justifient de nommer le type de calculateur visé dans l’enveloppe validée le 24 décembre 2026."
+limites = "Les performances et tailles de modèles annoncées sont des déclarations constructeur, pas des mesures M.R.S.C. La fiche ne donne pas de prix européen applicable à un devis associatif : le plafond de 11 000 € TTC reste une enveloppe maximale et tout achat exige un devis daté inférieur ou égal au plafond."

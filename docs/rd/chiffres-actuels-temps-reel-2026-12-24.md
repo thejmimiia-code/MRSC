@@ -115,3 +115,7 @@ moteur, et leur pastille « aucune promesse de temps réel » est conservée.
   paragraphes « entraînement EVA » ajoutés le même jour à la section bilan
   de `eva.html` — l’inventaire complet des dépôts du compte (trois dépôts,
   tous publics, aucune organisation) a été refait à cette occasion.
+
+## Source consultée le même jour pour le matériel validé (fiche NVIDIA DGX Spark)
+
+- `nvidia-dgx-spark` — NVIDIA, fiche constructeur et spécifications officielles du DGX Spark, consultées le 24 décembre 2026 : https://www.nvidia.com/en-us/products/workstations/dgx-spark/ (extrait daté du 24 décembre 2026 dans `docs/rd/sources-primaires/nvidia-dgx-spark.txt`). C’est la source des caractéristiques constructeur citées dans la section matériel de `eva.html` (mémoire unifiée jusqu’à 128 Go, bande passante mémoire de 273 Go/s, alimentation de 240 watts). Les enveloppes maximales publiées (11 000 €, 9 000 €, 1 500 €, total 21 500 € TTC) sont une décision interne validée le même jour par Jean, fondateur, qui supervise les parties techniques et financières — pas des prix relevés dans cette fiche, qui n’en donne pas de prix européen applicable.

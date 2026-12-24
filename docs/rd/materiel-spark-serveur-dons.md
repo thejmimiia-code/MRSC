@@ -80,3 +80,15 @@ Un don n’achète ni résultat scientifique, ni mention publicitaire obligatoir
 ## 7. Prochaine action
 
 Faire relire cette note et les pages publiques. Obtenir un **devis daté** avant tout achat. Ouvrir une cagnotte **seulement** après décision associative. Tenir le journal des essais distinct du journal des dons.
+
+## 8. Addendum du 24 décembre 2026 — enveloppes maximales validées
+
+Jean, fondateur, qui supervise les parties techniques et financières du projet, a validé le 24 décembre 2026 la liste de matériel ci-dessous. Elle est établie à partir des besoins minimaux constatés lors de ses essais sur son propre matériel, au terme des nombreux tests déjà menés. Cette validation remplace, pour les montants, la proposition sans montant des sections précédentes, conservées comme historique.
+
+- **Calculateur fixe IA — plafond 11 000 € TTC :** boîtier de type NVIDIA DGX Spark, dans sa configuration à mémoire unifiée maximale (128 Go déclarés par le constructeur dans sa fiche officielle consultée le 24 décembre 2026).
+- **Poste mobile de développement — plafond 9 000 € TTC :** portable de type MacBook Pro de dernière génération, dans la configuration à mémoire unifiée et à bande passante maximales proposée sur le devis.
+- **Sécurité électrique — plafond 1 500 € TTC :** alimentations de sécurité (onduleurs) dimensionnées pour la charge réelle, contre les coupures de courant.
+
+Total des plafonds : **21 500 € TTC**. Ce sont des maxima, pas une dépense à atteindre : dépenser moins est préférable. Chaque achat exige un devis daté inférieur ou égal au plafond du poste et un total collecté qui couvre l’achat et le fonctionnement. Un serveur dédié reste une option ultérieure, hors cette enveloppe.
+
+Dons de matériel d’occasion acceptés après validation écrite préalable par courriel (`assomrsc@gmail.com`) : carte graphique NVIDIA série 30 ou plus récente avec au moins 12 Go de VRAM, 32 Go de RAM, processeur Intel Core i5 de 2020 ou plus récent (ou équivalent évalué). Aucun envoi sans accord écrit ; le disque doit être effacé de ses données par le donneur avant remise. Cet addendum n’ouvre pas par lui-même de cagnotte : tant qu’elle n’est pas ouverte, le bulletin de don et le courriel restent les voies annoncées sur la page.

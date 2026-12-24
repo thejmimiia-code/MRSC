@@ -89,6 +89,9 @@ DOMAINES_SURS = {
     "data.economie.gouv.fr", "www.data.economie.gouv.fr",
     # API Mélodi de l’INSEE : catalogue et observations FiLoSoFi (DS_FILOSOFI_CC).
     "api.insee.fr",
+    # Lot du 24 décembre 2026 : fiche officielle du constructeur du DGX Spark,
+    # seule source primaire de ses spécifications déclarées, avec extrait daté.
+    "www.nvidia.com", "nvidia.com",
 }
 EDITEURS_ATTENDUS = (
     "MDN Web Docs", "W3C",
@@ -101,6 +104,10 @@ EDITEURS_ATTENDUS = (
     # que ce site, publie l’extension ÉVA (protocole 4.2.3) ; son manifeste est
     # la seule pièce qui prouve cet adaptateur, avec son extrait daté.
     "thejmimiia-code",
+    # Lot du 24 décembre 2026 : NVIDIA, éditeur de la fiche officielle du DGX
+    # Spark, seule source des caractéristiques déclarées citées dans la section
+    # matériel validée le même jour.
+    "NVIDIA",
 )
 NATURES = {"fait-source", "mesure-interne", "proposition"}
 VERDICTS = {"concordant", "corrige", "retire", "sans-objet"}
