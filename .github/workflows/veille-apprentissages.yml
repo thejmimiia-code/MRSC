@@ -55,6 +55,12 @@ jobs:
           python3 -m py_compile outils/verifier-rd-continue.py
           python3 outils/verifier-rd-continue.py --rapport "$RUNNER_TEMP/veille-rd-continue.md"
 
+      - name: Mesurer le rappel de la mémoire ÉVA
+        id: mesure-rappel
+        continue-on-error: true
+        run: |
+          python3 outils/memoire-eva.py --evaluer > "$RUNNER_TEMP/rappel-eva.txt" 2>&1
+
       - name: Ajouter les rapports au résumé de l’exécution
         if: always()
         run: |
@@ -65,7 +71,7 @@ jobs:
             echo
             echo "La veille automatique ne parcourt pas le Web et ne valide pas les connaissances. Elle signale les dates de revue et vérifie le passage de relais; les sources et contenus sensibles demandent une lecture humaine, au minimum tous les 90 jours pour les fiches de sécurité numérique."
             echo
-            if [ "${{ steps.verification.outcome }}" = "success" ] && [ "${{ steps['verification-rd'].outcome }}" = "success" ]; then
+            if [ "${{ steps.verification.outcome }}" = "success" ] && [ "${{ steps['verification-rd'].outcome }}" = "success" ] && [ "${{ steps.mesure-rappel.outcome }}" = "success" ]; then
               echo "**Résultat technique : contrôles structurels réussis; lire les éventuelles alertes d’échéance ci-dessous.**"
             else
               echo "**Résultat technique : contrôle en échec — vérifier les erreurs ci-dessous et le rapport.**"
@@ -83,6 +89,13 @@ jobs:
             else
               echo "Le rapport R&D n’a pas pu être créé. Vérifier la compilation et le contrôle du portefeuille."
             fi
+            echo
+            echo "## Rappel de la mémoire ÉVA"
+            if [ -f "$RUNNER_TEMP/rappel-eva.txt" ]; then
+              cat "$RUNNER_TEMP/rappel-eva.txt"
+            else
+              echo "La mesure du rappel n’a pas pu être produite. Vérifier la mémoire ÉVA."
+            fi
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Créer ou actualiser l’issue unique de suivi
@@ -98,7 +111,7 @@ jobs:
             echo
             echo "Rapport généré le $(date -u +%F). [Consulter cette exécution]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)."
             echo
-            if [ "${{ steps.verification.outcome }}" = "success" ] && [ "${{ steps['verification-rd'].outcome }}" = "success" ]; then
+            if [ "${{ steps.verification.outcome }}" = "success" ] && [ "${{ steps['verification-rd'].outcome }}" = "success" ] && [ "${{ steps.mesure-rappel.outcome }}" = "success" ]; then
               echo "**Contrôles structurels réussis.** Lire aussi les éventuelles alertes d’échéance dans le rapport; les lacunes sont des sujets de travail, pas un défaut de validation."
             else
               echo "**Le contrôle technique a échoué.** Corriger les erreurs de validation avant de traiter les évolutions éditoriales."
@@ -118,6 +131,15 @@ jobs:
               cat "$RUNNER_TEMP/veille-rd-continue.md"
             else
               echo "Le rapport du portefeuille R&D est indisponible ; consulter le journal du workflow."
+            fi
+            echo
+            echo "---"
+            echo
+            echo "**Rappel de la mémoire ÉVA** (médiane et maximum sur dix requêtes, budget déclaré de 1 500 ms ; ce chiffre mesure l’index, pas la pertinence ni une réponse humaine) :"
+            if [ -f "$RUNNER_TEMP/rappel-eva.txt" ]; then
+              cat "$RUNNER_TEMP/rappel-eva.txt"
+            else
+              echo "La mesure du rappel de la mémoire ÉVA est indisponible ; consulter le journal du workflow."
             fi
           } > "$rapport"
 
@@ -151,5 +173,5 @@ jobs:
           fi
 
       - name: Échouer le workflow si la vérification a détecté un problème
-        if: steps.verification.outcome == 'failure' || steps['verification-rd'].outcome == 'failure'
+        if: steps.verification.outcome == 'failure' || steps['verification-rd'].outcome == 'failure' || steps.mesure-rappel.outcome == 'failure'
         run: exit 1

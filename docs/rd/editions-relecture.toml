@@ -16131,3 +16131,27 @@ sources = []
 mesures = ["outils/verifier-decision-prospective.py", "outils/etat-rd.py", "outils/verifier-rd-continue.py"]
 constat = "Correction attrapée par la CI (job qualite, étape des faits internes du brief prospectif) après la revue du portefeuille du 24 décembre 2026 : la prochaine revue inscrite au brief (2026-11-19) était calculée depuis l’ancienne derniere_revue ; elle est recalculée au 2027-01-23 (2026-12-24 + cadence de 30 jours) par verifier-decision-prospective.py. Toutes les autres valeurs du tableau du brief sont inchangées et revérifiées le jour même (108 fiches, 82 prototypes, 20 initiatives dont 6 P0, 10 questions Boussole, 0 revue échue, poids 250/438 Kio)."
 limite = "Cette mise à jour de date ne choisit aucune des trois options du brief, qui reste en attente de décision de l’association ; le contrôle de cohérence ne valide ni le cadrage ni une option."
+
+[[edition]]
+chemin = ".github/workflows/veille-apprentissages.yml"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "0056758ffc9fa8fc601abcfc94c8785955b15c66e5902d465bea4f05432b562e"
+empreinte_apres = "97cb5357a0c2e08c6fd43bf8d2e3b9a72177085b66aa8899e4e5d8436ae1367e"
+nature = "mesure-interne"
+sources = []
+mesures = ["outils/memoire-eva.py", "outils/verifier-workflows.py", "outils/verifier-rd-continue.py"]
+constat = "La veille éditoriale hebdomadaire mesure désormais le rappel de la mémoire ÉVA (memoire-eva.py --evaluer : médiane et maximum sur dix requêtes, budget déclaré de 1 500 ms, sortie en échec si la médiane dépasse le budget), avec le même patron que ses deux autres contrôles : rapport dans le résumé de l’exécution et dans le rapport d’issue, workflow en échec si la mesure échoue. La cellule « preuve » de la ligne rappel du tableau synoptique ÉVA est alignée : mesure rejouée le 24 décembre 2026, puis à chaque veille éditoriale. Le run de veille du 24 décembre 2026 (51679935814) a été examiné : toutes ses étapes passent, l’étape d’issue sort proprement via le garde-fou has_issues déjà présent dans main."
+limite = "La mesure tourne sur le runner GitHub (machine de CI, sans réseau ni utilisateur) : sa médiane varie d’une exécution à l’autre et mesure l’index, pas la pertinence du résultat ni une réponse humaine. Les résultats ne sont publiés que dans le résumé de l’exécution tant que les issues du dépôt sont désactivées."
+
+[[edition]]
+chemin = "eva.html"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "b1c2d901277e99f88ec062410a20a37b5d9d754c38db4f2c906107f95c245a68"
+empreinte_apres = "b720c7b6f2205ce661e6a081b846725b76c92c33c94901970ffe5394c5dcfb2c"
+nature = "mesure-interne"
+sources = []
+mesures = ["outils/memoire-eva.py", "outils/verifier-workflows.py", "outils/verifier-rd-continue.py"]
+constat = "La veille éditoriale hebdomadaire mesure désormais le rappel de la mémoire ÉVA (memoire-eva.py --evaluer : médiane et maximum sur dix requêtes, budget déclaré de 1 500 ms, sortie en échec si la médiane dépasse le budget), avec le même patron que ses deux autres contrôles : rapport dans le résumé de l’exécution et dans le rapport d’issue, workflow en échec si la mesure échoue. La cellule « preuve » de la ligne rappel du tableau synoptique ÉVA est alignée : mesure rejouée le 24 décembre 2026, puis à chaque veille éditoriale. Le run de veille du 24 décembre 2026 (51679935814) a été examiné : toutes ses étapes passent, l’étape d’issue sort proprement via le garde-fou has_issues déjà présent dans main."
+limite = "La mesure tourne sur le runner GitHub (machine de CI, sans réseau ni utilisateur) : sa médiane varie d’une exécution à l’autre et mesure l’index, pas la pertinence du résultat ni une réponse humaine. Les résultats ne sont publiés que dans le résumé de l’exécution tant que les issues du dépôt sont désactivées."
