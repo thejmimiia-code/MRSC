@@ -15975,3 +15975,15 @@ sources = ["nvidia-dgx-spark", "amont-extension-eva", "amont-nanogpt-eva"]
 mesures = ["outils/memoire-eva.py", "outils/verifier-plan-eva.py", "outils/verifier-integration.py"]
 constat = "Ajout le 24 décembre 2026 d’un tableau synoptique des résultats ÉVA dans la page de recherche, juste après le bilan : mémoire à trois horizons (546 entrées), rappel mesuré dans l’index (médiane 31,963 ms, maximum 36,715 ms, budget 1 500 ms, relevé publié le jour même), plan en douze phases revérifié cohérent et bancs du vérificateur rejoués verts (9 cas, mémoire 10 cas), graphe dérivé (355 nœuds, 790 arêtes), extension ÉVA du dépôt amont (protocole 4.2.3, onze scénarios, banc de 4 cas) avec sa limite (superviseur absent), entraînement EVA du fork nanoGPT (configuration course 4, production à 50 000 itérations incohérente, données et poids absents) présenté comme résultat négatif documenté, contrôle continu des publications, plafonds de matériel validés par Jean, fondateur, le même jour (21 500 € TTC, aucun achat), et conditions ouvertes du plan. Chaque ligne du tableau nomme sa preuve et ce qu’elle n’établit pas."
 limite = "Le tableau compile des résultats déjà publiés et revérifiés le 24 décembre 2026 ; il n’ajoute aucune mesure nouvelle globale et ne transforme ni les relevés ponctuels en garanties, ni les déclarations constructeur en mesures M.R.S.C., ni les plafonds validés en achats. La conscience, les émotions et l’identité vécue restent déclarées non démontrées, et les conditions en attente ou hors de portée du plan ne sont pas levées par ce tableau."
+
+[[edition]]
+chemin = "eva.html"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "9a71a7bbae92aca50ae0bcc8d5e6527cf081ae2dcb45731afcf432eaad3ae9d3"
+empreinte_apres = "920a4410cf2112e1cbdfd85be6797d7044b2e577edb1b113776054d7c45f6df6"
+nature = "fait-source"
+sources = ["nvidia-dgx-spark", "amont-extension-eva", "amont-nanogpt-eva"]
+mesures = ["outils/memoire-eva.py", "outils/verifier-plan-eva.py", "outils/verifier-integration.py"]
+constat = "Correction du tableau synoptique des résultats ÉVA après l’échec du job graphismes de la PR 331 : la mesure locale de l’arbre d’accessibilité (Chromium, page ÉVA seule) confirmait le refus « 2 repères region nommés Résultats ÉVA en un coup d’œil » — la section et le conteneur défilant du tableau partageaient le même nom accessible via le titre. Le conteneur est désormais nommé par la légende du tableau (identifiant propre), et la mesure locale relancée rend 0 refus. Aucun contenu du tableau ne change."
+limite = "La mesure locale ne porte que sur la page ÉVA à 1280 px ; le job graphismes complet de la CI reste la porte pour les 123 pages et les autres largeurs. Les constats de zones vivantes vides inchangés ne sont pas des refus."
