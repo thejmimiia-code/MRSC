@@ -2726,10 +2726,10 @@ date_derniere_relecture = 2026-12-24
 
 [[unite]]
 chemin = "docs/rd/decision-prospective.md"
-empreinte = "46f149e5e97c85a0879026b3b12f4b8c0c9ac331614b68ba5ab80fe8422bda1f"
+empreinte = "af9337534ee771d8fee8e2d999aac767fa8cc6324a429de77b9821fdbdbac0a6"
 etat = "relu-par-agent"
 apostrophes = 67
-date_derniere_relecture = 2026-11-14
+date_derniere_relecture = 2026-12-24
 
 [[unite]]
 chemin = "docs/rd/derives-images.json"

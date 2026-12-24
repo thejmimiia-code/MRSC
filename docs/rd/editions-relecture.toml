@@ -16119,3 +16119,15 @@ sources = []
 mesures = ["outils/memoire-eva.py", "outils/etat-rd.py", "outils/verifier-rd-continue.py", "outils/construire-avancees.py", "outils/verifier-plan-eva.py", "outils/verifier-integration.py"]
 constat = "Revue du portefeuille du 24 décembre 2026 (65 jours après l’échéance du 19 novembre, signalée par verifier-rd-continue) : relecture des vingt prochaines actions contre des preuves fraîches (etat-rd, memoire-eva --verifier et --evaluer, API Pages), six prochaines actions réécrites là où la preuve contredisait le texte, derniere_revue portée au 2026-12-24 dans le portefeuille et le registre des avancées, avancée nouvelle sur les repères region de même nom, entrée de journal datée. Sorties régénérées dans l’ordre (avancees.md, carte-lacunes.md, couverture-sujets.md, mémoire ÉVA en dernier : 548 entrées, 356 nœuds, 796 arêtes) et trois mentions chiffrées d’eva.html resynchronisées sur la mémoire régénérée."
 limite = "Revue interne d’agent : ni relecture humaine ni décision de l’association, aucun statut éditorial modifié. Les comptes de la mémoire décrivent l’index du dépôt au jour de la régénération ; le rappel cité reste un relevé ponctuel daté, pas une garantie. Les actions qui attendent des personnes restent ouvertes et nommées dans le portefeuille."
+
+[[edition]]
+chemin = "docs/rd/decision-prospective.md"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "46f149e5e97c85a0879026b3b12f4b8c0c9ac331614b68ba5ab80fe8422bda1f"
+empreinte_apres = "af9337534ee771d8fee8e2d999aac767fa8cc6324a429de77b9821fdbdbac0a6"
+nature = "mesure-interne"
+sources = []
+mesures = ["outils/verifier-decision-prospective.py", "outils/etat-rd.py", "outils/verifier-rd-continue.py"]
+constat = "Correction attrapée par la CI (job qualite, étape des faits internes du brief prospectif) après la revue du portefeuille du 24 décembre 2026 : la prochaine revue inscrite au brief (2026-11-19) était calculée depuis l’ancienne derniere_revue ; elle est recalculée au 2027-01-23 (2026-12-24 + cadence de 30 jours) par verifier-decision-prospective.py. Toutes les autres valeurs du tableau du brief sont inchangées et revérifiées le jour même (108 fiches, 82 prototypes, 20 initiatives dont 6 P0, 10 questions Boussole, 0 revue échue, poids 250/438 Kio)."
+limite = "Cette mise à jour de date ne choisit aucune des trois options du brief, qui reste en attente de décision de l’association ; le contrôle de cohérence ne valide ni le cadrage ni une option."
