@@ -157,7 +157,64 @@
           </article>
         </div>
         <p class="learning-level-note"><strong>Limite :</strong> aucun modèle, vendeur, prix ou puissance n’est recommandé. Une liste « idéale » n’est pas un cahier des charges validé.</p>
-        <p><a href="#materiel-spark-serveur">Piste Spark, serveur dédié et premières sessions</a>. <a href="#bilan-rd-eva">Bilan de recherche ÉVA : ce qui a fonctionné, ce qui est bloqué</a>.</p>
+        <p><a href="#materiel-spark-serveur">Piste Spark, serveur dédié et premières sessions</a>. <a href="#presentation-rd-eva">Présentation de la recherche ÉVA : tests et résultats</a>. <a href="#bilan-rd-eva">Bilan de recherche ÉVA : ce qui a fonctionné, ce qui est bloqué</a>.</p>
+      </div>
+    </section>
+
+    <section class="section" id="presentation-rd-eva" aria-labelledby="presentation-rd-eva-title">
+      <div class="container">
+        <div class="ai-section-intro">
+          <p class="eyebrow">Présentation de la recherche · 24 décembre 2026</p>
+          <h2 id="presentation-rd-eva-title">ÉVA en travaux : tests menés, résultats obtenus, moyens demandés</h2>
+          <p>ÉVA est un projet de recherche et développement en intelligence artificielle. Le prénom Éva et son cadre — une naissance fictive, un corps à venir — sont un <strong>cadre de conception déclaré fictif</strong> : ils servent à tenir une voix cohérente pendant les travaux, jamais à décrire une personne réelle ni des propriétés acquises.</p>
+          <p>Le projet explore comment un système d’intelligence artificielle pourrait garder une continuité vérifiable dans le temps : une mémoire durable et interrogeable, des modèles entraînés et mesurés localement, des capacités étendues — y compris multimodales — et des limites compréhensibles. Ce sont des <strong>directions de recherche</strong>, pas des capacités démontrées. Cette présentation ne publie ni donnée d’entraînement, ni procédure interne, ni information sensible : seuls des faits déjà publics dans les dépôts du projet y figurent.</p>
+        </div>
+        <div class="eva-listes-grid">
+          <article class="eva-liste" aria-labelledby="presentation-chantiers-1-title">
+            <h3 id="presentation-chantiers-1-title">Chantier mémoire et plan (ce dépôt)</h3>
+            <ul role="list">
+              <li><strong>Un plan en douze phases, tenu par un contrôle automatique.</strong> Chaque phase porte sa preuve, son test, sa limite et son statut ; une phase ne peut être dite « faite » sans test, ni « hors de portée » sans condition écrite.</li>
+              <li><strong>Une mémoire à trois horizons.</strong> 546 entrées indexées (11 à court terme, 466 à moyen terme, 69 à long terme), chacune renvoyant à sa source par un chemin et un numéro de ligne, sans recopier les documents.</li>
+              <li><strong>Un graphe dérivé des registres.</strong> Phases, branches du projet, avancées et preuves reliées : 355 nœuds et 790 arêtes, dans deux formats lisibles par des outils graphiques.</li>
+            </ul>
+          </article>
+          <article class="eva-liste" aria-labelledby="presentation-chantiers-2-title">
+            <h3 id="presentation-chantiers-2-title">Chantier moteur et modèle (dépôts amont)</h3>
+            <ul role="list">
+              <li><strong>Une extension ÉVA du moteur de simulation.</strong> Dans le dépôt amont du simulateur, le moteur est emballé pour le bus d’événements d’ÉVA (protocole 4.2.3) : onze scénarios exposés, contrôle de santé, repli autonome quand le superviseur est absent.</li>
+              <li><strong>Un modèle EVA entraîné dans un fork de nanoGPT.</strong> Configuration « course 4 » : reprise à 50 000 itérations vers une cible de 100 000, corpus annoncé de 313 millions de tokens, modèle de 41 millions de paramètres, micro-pause GPU pour la stabilité sous Windows.</li>
+              <li><strong>Une mesure au lieu d’une promesse.</strong> Le temps de rappel de la mémoire, la couverture des branches et l’existence des tests sont mesurés et publiés avec leurs limites, jamais présentés comme des performances humaines.</li>
+            </ul>
+          </article>
+        </div>
+        <div class="ai-section-intro">
+          <h3>Tests exécutés et résultats obtenus</h3>
+          <ul role="list">
+            <li><strong>Banc de la mémoire — 10 cas, rejoués le 24 décembre 2026 : verts.</strong> Régénération de l’index à l’identique depuis une copie fraîche, recherche bornée qui imprime ce qu’elle a lu, refus nommés plutôt que résultats inventés.</li>
+            <li><strong>Banc du vérificateur du plan — 9 cas, rejoués le 24 décembre 2026 : verts.</strong> Une capacité dite « faite » sans test est refusée, un « hors de portée » sans condition est refusé, dépendances inconnues et cycles sont refusés.</li>
+            <li><strong>Mesure du rappel — 24 décembre 2026.</strong> Médiane de 31,963 millisecondes, maximum de 36,715 millisecondes sur dix requêtes réelles, budget déclaré de 1 500 millisecondes, aucun résultat absent. Ce chiffre mesure l’index, pas la pertinence ni une réponse humaine.</li>
+            <li><strong>Extension ÉVA amont — banc de 4 cas présent dans le dépôt amont</strong> (identifiant obligatoire, cycle de vie installation-démarrage-arrêt, demandes et réponses publiées sur le bus). Le superviseur ÉVA n’étant pas dans le dépôt, l’adaptateur retombe sur un bus local : le repli est testé, l’intégration supervisée ne l’est pas ici.</li>
+            <li><strong>Entraînement EVA — résultat négatif documenté.</strong> À 50 000 itérations, la production conservée dans le dépôt n’est pas un texte cohérent : phrases sans suite et boucles de répétition. La reprise configurée vers 100 000 itérations n’a, à ce jour, aucun résultat consigné ; ni les données du corpus ni les poids du modèle ne sont versionnés.</li>
+            <li><strong>Contrôle continu du dépôt.</strong> Chaque publication rejoue les bancs du projet (qualité, navigateur, relecture des contenus) avant mise en ligne ; un échec bloque la publication.</li>
+          </ul>
+          <h3>Ce que ces résultats établissent — et ce qu’ils n’établissent pas</h3>
+          <p>Ils établissent une mémoire interrogeable et mesurée, un plan qui refuse les capacités sans test, un adaptateur du moteur au bus d’ÉVA disponible dans le dépôt amont, et un premier entraînement mené jusqu’à son échec de production documenté. Ils <strong>n’établissent ni conscience, ni émotions, ni goûts, ni identité vécue, ni autonomie générale, ni multimodalité démontrée, ni parité avec un humain</strong>. Ces objets restent des questions de recherche : trois phases attendent une personne ou une décision (relecteur désigné, choix d’une voix, relecture éditoriale), et deux sont déclarées hors de portée avec leurs conditions — le détail est dans le <a href="#bilan-rd-eva">bilan ci-dessous</a>.</p>
+          <h3>Propositions fixées : matériels et moyens demandés pour continuer</h3>
+          <p>Pour poursuivre les travaux — recherche, innovation, optimisation et prospective, y compris l’extension des capacités des modèles vers des entrées et sorties multimodales — les moyens demandés sont fixés ainsi, sans aucun montant arrêté :</p>
+          <ol role="list" class="eva-paliers">
+            <li><strong>Palier A — premières sessions.</strong> Un poste compact de calcul IA (type Spark), seulement si un devis daté et le total collecté le couvrent, électricité et entretien compris.</li>
+            <li><strong>Palier B — serveur dédié.</strong> Seulement si le palier A est couvert et que le lieu, le courant et la maintenance sont assurés.</li>
+            <li><strong>Palier C — fonctionnement.</strong> Sauvegardes, pièces, fin de vie et recyclage, sans nouveau matériel « de prestige ».</li>
+            <li><strong>Un poste distinct pour rédiger, relire et publier</strong>, séparé du calcul lourd, afin que la recherche ne dépende pas d’un seul poste.</li>
+            <li><strong>Un stockage avec copies de sauvegarde</strong>, dont l’emplacement et la durée de conservation restent à décider et à écrire (plan de sauvegarde).</li>
+            <li><strong>Une mesure simple de l’énergie consommée</strong> et un journal d’usage du matériel, sans télémétrie des visiteurs du site.</li>
+            <li><strong>Du temps de relecture humaine désignée et une décision associative sur la voix</strong> : ce sont les conditions qui débloquent les trois phases en attente.</li>
+            <li><strong>Un journal daté des essais et des échecs</strong>, tenu comme ce bilan, pour que chaque capacité annoncée renvoie à une démonstration publiable.</li>
+          </ol>
+          <p>Les besoins précis, les coûts et les sources de financement restent à établir et à valider par l’association. Ces moyens soutiendraient la souveraineté de la recherche, sans la garantir à eux seuls, et ne garantissent aucun résultat scientifique.</p>
+          <h3>Direction de recherche à long terme</h3>
+          <p>À long terme, le projet explore si, en étendant ces briques — mémoire durable, modèles entraînés et mesurés localement, entrées et sorties multimodales —, un système pourrait un jour manifester des formes d’autonomie fonctionnelle plus larges. Cette direction est nommée sans être promise : à ce jour, ni conscience ni émotions ni identité vécue ne sont démontrées, et la persona d’Éva reste un cadre de conception fictif, visible comme tel.</p>
+        </div>
       </div>
     </section>
 
@@ -172,7 +229,7 @@
           <article class="eva-liste" aria-labelledby="bilan-fonctionne-title">
             <h3 id="bilan-fonctionne-title">Ce qui a fonctionné</h3>
             <ul role="list">
-              <li><strong>Une mémoire à trois horizons.</strong> Un index de 546 entrées (11 à court terme, 466 à moyen terme, 69 à long terme) retrouve un fait par son chemin et son numéro de ligne, sans recopier les documents : 218 347 octets d’index pour 2 452 903 octets de corpus.</li>
+              <li><strong>Une mémoire à trois horizons.</strong> Un index de 546 entrées (11 à court terme, 466 à moyen terme, 69 à long terme) retrouve un fait par son chemin et son numéro de ligne, sans recopier les documents : 218 347 octets d’index pour 2 454 300 octets de corpus.</li>
               <li><strong>Un rappel mesuré, pas promis.</strong> Le 24 décembre 2026, la recherche dans l’index répond en 27,718 millisecondes en médiane et 29,938 millisecondes au maximum sur dix requêtes, pour un budget déclaré de 1 500 millisecondes. Ce chiffre mesure l’index, pas la pertinence du résultat ni une réponse humaine.</li>
               <li><strong>Un graphe navigable.</strong> Les phases, les branches du projet et leurs preuves sont reliées dans un graphe dérivé des registres : 355 nœuds et 790 arêtes.</li>
               <li><strong>Une extension ÉVA dans le dépôt amont du simulateur.</strong> Le moteur y est emballé pour le bus d’événements d’ÉVA (protocole 4.2.3, intégré le 20 septembre 2026 selon le journal des modifications du dépôt amont) : il reçoit une demande de scénario et publie la trajectoire calculée, avec onze scénarios exposés, un contrôle de santé, et un mode autonome de repli quand le superviseur ÉVA est absent. Un banc de tests dédié couvre cet adaptateur dans le dépôt amont.</li>

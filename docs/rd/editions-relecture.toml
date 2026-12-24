@@ -15735,3 +15735,15 @@ sources = ["amont-nanogpt-eva"]
 mesures = []
 constat = "Inventaire complet des dépôts GitHub du compte refait le 24 décembre 2026 (trois dépôts possédés, tous publics, aucune organisation ni dépôt privé) : le fork nanoGPT contient la R&D d’entraînement EVA — configuration « course 4 » (reprise à 50 000 itérations, corpus annoncé de 313 millions de tokens, modèle de 41 millions de paramètres, micro-pause GPU Windows), script d’inférence SentencePiece et échantillon de sortie à 50 000 itérations. Le bilan ÉVA du site gagne ce fait et sa limite : production publiée incohérente à ce stade, ni données ni poids versionnés, aucun résultat au-delà de la reprise consigné."
 limite = "Les données du corpus et les poids du modèle EVA ne sont pas dans le dépôt nanoGPT : l’entraînement n’est pas rejouable depuis cette source, et les courses précédentes à la course 4 n’y sont pas configurées. L’inventaire des dépôts décrit ce qui est accessible au compte connecté ; un dépôt privé d’un autre compte resterait invisible."
+
+[[edition]]
+chemin = "eva.html"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "bd0e0000ae1dfb6bf7ee83d2d208e49030114af2187ecd879da1220c8fdf99a4"
+empreinte_apres = "f9ef9b4db56d6cc1c7a80c4affca9ee18b5153b52d77a5e21a1041f702ccde4b"
+nature = "fait-source"
+sources = ["amont-extension-eva", "amont-nanogpt-eva"]
+mesures = []
+constat = "La page ÉVA reçoit une présentation complète de la recherche datée du 24 décembre 2026, fondée sur les tests réellement exécutés : bancs de la mémoire (10 cas) et du vérificateur du plan (9 cas) rejoués le jour même, rappel mesuré (médiane 31,963 ms, maximum 36,715 ms, budget 1 500 ms), banc amont de l’extension ÉVA (4 cas, dépôt amont), entraînement EVA du fork nanoGPT (configuration, échantillon incohérent à 50 000 itérations), et les propositions fixées de matériels et moyens (paliers A/B/C et moyens immatériels, sans aucun montant). Les aspirations à long terme (autonomie fonctionnelle élargie, multimodalité) sont présentées comme des directions non démontrées ; conscience, émotions et identité vécue restent déclarées non démontrées, la persona comme fiction de conception."
+limite = "Aucun secret ni information sensible ne figure dans la présentation : ni données d’entraînement, ni poids de modèles, ni procédures internes non publiées — seuls des faits déjà publics dans les dépôts du projet (configurations, manifestes, échantillons, registres) sont repris, avec leurs limites."
