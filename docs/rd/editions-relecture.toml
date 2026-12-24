@@ -15951,3 +15951,15 @@ sources = ["nvidia-dgx-spark"]
 mesures = ["outils/verifier-integration.py", "outils/verifier-plan-site.py", "outils/verifier-plan-projet.py", "outils/memoire-eva.py", "outils/verifier-relecture-contenus.py"]
 constat = "Retouches de cohérence du même lot du 24 décembre 2026 : les titres de la section des listes et le libellé du lien vers la section matériel sont alignés sur la validation par Jean, fondateur — besoins minimaux issus de ses essais, enveloppes maximales de 21 500 € TTC, pas de commande — sans changer les plafonds ni les critères de dons publiés."
 limite = "Ces retouches de titres ne couvrent ni la relecture éditoriale de la persona, ni les phases en attente du plan ÉVA, ni aucun devis ou prix : les plafonds restent à confronter à un devis daté avant tout achat."
+
+[[edition]]
+chemin = ".github/workflows/deploy-pages.yml"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "9e73153cfac84f580659812c09fc80a6d4933227aacda8efa1846419e7e44d77"
+empreinte_apres = "e8992860703fc3740381ef93b462caa5a9511d00bca21f17980e555025fc06e3"
+nature = "proposition"
+sources = []
+mesures = []
+constat = "Amendement du workflow de publication, aucun fait externe : les annotations des runs de publication des 24 décembre 2026 (fusions des PR 327 et 329) montrent un échec transitoire du déploiement Pages (« Fetching artifact metadata failed », artefact github-pages introuvable alors que le téléversement avait réussi), sans rapport avec le contenu. Le workflow tente donc un second déploiement dans la même exécution, uniquement si l’étape de déploiement a échoué et si le téléversement de l’artefact a réussi ; un échec amont reste un échec. Le commentaire de préparation des fichiers est aussi aligné sur la page ÉVA validée pour le matériel le 24 décembre 2026."
+limite = "Ce second essai ne répare pas une panne durable de GitHub Pages et ne vaut pas preuve que le site est en ligne : seule une exécution de publication verte, suivie du contrôle des en-têtes servis, le prouve. Il ne modifie ni les contrôles amont ni le périmètre des fichiers publiés."
