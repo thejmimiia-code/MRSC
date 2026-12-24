@@ -97,6 +97,10 @@ EDITEURS_ATTENDUS = (
     # Éditeurs publics du lot « coût de la vie », ajoutés avec leur domaine et
     # leur extrait daté comme les précédents.
     "DGFiP", "Etalab", "data.gouv.fr", "IGN", "INSEE", "gregoiredavid", "DGCCRF",
+    # Lot du 24 décembre 2026 : le dépôt amont du simulateur, même propriétaire
+    # que ce site, publie l’extension ÉVA (protocole 4.2.3) ; son manifeste est
+    # la seule pièce qui prouve cet adaptateur, avec son extrait daté.
+    "thejmimiia-code",
 )
 NATURES = {"fait-source", "mesure-interne", "proposition"}
 VERDICTS = {"concordant", "corrige", "retire", "sans-objet"}
