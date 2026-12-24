@@ -20,7 +20,7 @@ Le bloc ci-dessous est **généré** depuis le catalogue, le référentiel, le r
 
 <!-- DEBUT RELEVE COUVERTURE -->
 
-Relevé généré depuis le catalogue, le référentiel, le registre des relectures et le plan indicatif. Date de référence : revue de portefeuille du `2026-10-20`. Aucune donnée d'usage, aucune source externe, aucune projection de fréquentation.
+Relevé généré depuis le catalogue, le référentiel, le registre des relectures et le plan indicatif. Date de référence : revue de portefeuille du `2026-12-24`. Aucune donnée d'usage, aucune source externe, aucune projection de fréquentation.
 
 | Mesure | Valeur | D'où vient le nombre |
 | --- | ---: | --- |

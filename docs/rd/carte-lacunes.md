@@ -2,7 +2,7 @@
 
 **Nature :** carte de travail générée depuis `docs/apprentissage/referentiel.toml`, `docs/apprentissage/catalogue.toml` et `docs/rd/portefeuille.toml`. Elle ne recherche rien, ne relit rien et ne valide rien. Une case vide est une case à travailler, pas un défaut établi.
 
-**Date de référence :** celle de la revue de portefeuille, `2026-10-20`.
+**Date de référence :** celle de la revue de portefeuille, `2026-12-24`.
 
 ## 1. Où en est la carte
 

@@ -15,7 +15,7 @@ La décision porte sur l'allocation du temps de relecture, pas sur l'ajout d'une
 | Fiches d'apprentissage publiées | 108 dans 15 domaines | `docs/apprentissage/catalogue.toml` |
 | Fiches explicitement « prototypes à relire » | **82** | Statuts du catalogue |
 | Fiches dont la date de revue est échue | **0** | `python3 outils/construire-apprentissages.py --verifier` |
-| Prochaine revue du portefeuille R&D | **2026-11-19** | `docs/rd/portefeuille.toml` |
+| Prochaine revue du portefeuille R&D | **2027-01-23** | `docs/rd/portefeuille.toml` |
 | Initiatives R&D suivies | 20, dont 6 en priorité P0 | Portefeuille |
 | Sujets du référentiel sans aucune fiche | **6**, dont **3** à relecture experte | `docs/rd/carte-lacunes.md` |
 | Boussole publiée | 10 questions statiques, liens édités à la main, aucune collecte | `apprendre.html#boussole-savoirs` |
