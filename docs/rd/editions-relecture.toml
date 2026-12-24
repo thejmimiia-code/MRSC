@@ -15519,3 +15519,15 @@ sources = ["data-economie-carburants-records"]
 mesures = []
 constat = "Les comptes du plan complet du projet sont recalculés après l’ajout des quatre fichiers du lot chiffres actuels en temps réel (749 fichiers : api 18, docs 196, outils 159), la chronologie du décompte nommant ce lot."
 limite = "Le décompte reste un relevé de fichiers présents sur disque, pas une preuve de couverture des besoins ni de validation ; il est tenu par verifier-plan-projet.py et son banc de mutations."
+
+[[edition]]
+chemin = "outils/test_etat_rd.py"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "988fdc336e0d57fdf691ccbb033b5d9d20aca1bcdd962ccaca71bac88af4d4c6"
+empreinte_apres = "841c5c1488437bba62b50dace34deb8f25664821891cd3fff16af1ead74ea3ec"
+nature = "proposition"
+sources = []
+mesures = []
+constat = "Le banc de l’état R&D lit l’échéance du portefeuille dans la copie (derniere_revue + cadence) et pose le jour de référence deux jours avant : il vérifie le calcul « dans 2 jour(s) » / « échue » sans dépendre du calendrier du jour où il tourne ; aucun fait externe n’est affirmé."
+limite = "La portée reste celle du banc : sept cas sur copie complète du dépôt, vérifiés en local le 2026-12-24 (7 tests OK) ; la date du portefeuille elle-même n’est pas avancée, la règle du registre interdisant de changer derniere_revue sans revue réellement effectuée."

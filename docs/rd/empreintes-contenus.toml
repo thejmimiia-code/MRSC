@@ -4029,10 +4029,10 @@ date_reference = 2026-11-09
 
 [[unite]]
 chemin = "outils/test_etat_rd.py"
-empreinte = "988fdc336e0d57fdf691ccbb033b5d9d20aca1bcdd962ccaca71bac88af4d4c6"
-etat = "reference-initiale"
+empreinte = "841c5c1488437bba62b50dace34deb8f25664821891cd3fff16af1ead74ea3ec"
+etat = "relu-par-agent"
 apostrophes = 0
-date_reference = 2026-11-09
+date_derniere_relecture = 2026-12-24
 
 [[unite]]
 chemin = "outils/test_exemples_statistiques.py"

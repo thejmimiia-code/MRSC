@@ -39,6 +39,7 @@ import re
 import sys
 import tempfile
 import unittest
+from datetime import date, timedelta
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
@@ -149,13 +150,27 @@ class TestEtatRd(unittest.TestCase):
     def test_echeance_calculee_depuis_la_date_demandee(self) -> None:
         """`--date` doit compter les jours, et dire « échue » au-delà.
 
-        Aucune date d'échéance n'est recopiée ici : le jour de référence est
-        celui d'aujourd'hui, et 2056 est au-delà de toute échéance déclarée par
-        le portefeuille. Ce qui est vérifié, c'est le calcul, pas une valeur.
+        Aucune date d'échéance n'est recopiée ici : elle est lue dans le
+        portefeuille copié (`derniere_revue` + `cadence_revue_jours`, la même
+        addition que `etat-rd.py`), et le jour de référence est posé deux
+        jours avant. Le banc ne dépend donc plus du calendrier du jour où il
+        tourne : avant cette correction, la première exécution comptait sur
+        « aujourd'hui » et ne passait que tant que l'échéance déclarée était
+        dans le futur — elle est tombée en échec le lendemain de l'échéance.
+        2056 reste au-delà de toute échéance déclarée. Ce qui est vérifié,
+        c'est le calcul, pas une valeur.
         """
-        resultat = executer()
+        texte = (RACINE / PORTEFEUILLE).read_text(encoding="utf-8")
+        derniere = re.search(r"derniere_revue = (\d{4}-\d{2}-\d{2})", texte)
+        cadence = re.search(r"cadence_revue_jours = (\d+)", texte)
+        self.assertIsNotNone(derniere, "derniere_revue illisible dans le portefeuille")
+        self.assertIsNotNone(cadence, "cadence_revue_jours illisible dans le portefeuille")
+        echeance = date.fromisoformat(derniere.group(1)) + timedelta(days=int(cadence.group(1)))
+        avant_echeance = (echeance - timedelta(days=2)).isoformat()
+
+        resultat = executer(arguments=("--date", avant_echeance))
         self.assertEqual(resultat.returncode, 0, resultat.stdout)
-        self.assertRegex(resultat.stdout, r"\(dans \d+ jour\(s\)\)")
+        self.assertIn(f"| Revue du portefeuille | {echeance.isoformat()} (dans 2 jour(s)) |", resultat.stdout)
         self.assertNotIn("(échue)", resultat.stdout)
 
         resultat = executer(arguments=("--date", "2056-01-01"))
