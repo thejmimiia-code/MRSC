@@ -4,14 +4,14 @@
 
 **À quoi cela sert :** un autre agent reprend le projet sans avoir à reconstituer l'histoire. Chaque entrée dit aussi ce qu'elle ne prouve pas, pour qu'une avancée ne se transforme pas en argument d'autorité.
 
-**Date du registre :** 2026-10-28 — dernière revue consignée dans `avancees.toml`. Cette sortie ne dépend pas du jour où elle est régénérée.
+**Date du registre :** 2026-12-24 — dernière revue consignée dans `avancees.toml`. Cette sortie ne dépend pas du jour où elle est régénérée.
 
 ## 1. Vue d'ensemble
 
 | Mesure | Valeur |
 | --- | ---: |
-| Avancées consignées | 120 |
-| Période couverte | du 2026-10-20 au 2026-11-15 |
+| Avancées consignées | 121 |
+| Période couverte | du 2026-10-20 au 2026-12-24 |
 | Contrôles exécutables cités | 140 |
 | Initiatives du portefeuille concernées | 17 |
 
@@ -2968,6 +2968,30 @@ Initiatives liées : `cout-de-la-vie-et-carte`, `coherence-textes-publics`.
 **Suite.** Confronter deux ou trois agglomérations à leur observatoire local, puis passer aux revenus et salaires, dont la source FiLoSoFi se sert en pages sans adresse stable. Un loyer publié par agglomération ne dispense pas de dire, sur la fiche communale, qu’aucune source ne le publie à cette maille.
 
 Initiatives liées : `cout-de-la-vie-et-carte`, `sources-fermees-et-registre-des-refus`.
+
+### `section-et-conteneur-deux-reperes-region-de-meme-nom` — Une section et son conteneur défilant ne doivent pas porter le même nom de repère
+
+*Consignée le 2026-12-24.*
+
+**Constat.** Le tableau synoptique ÉVA publié le 24 décembre 2026 enveloppait son conteneur défilant dans une section nommée par le même titre (« Résultats ÉVA en un coup d’œil ») : les deux portaient le même nom accessible. La mesure Chromium de l’arbre d’accessibilité de la page ÉVA seule voyait deux repères `region` de même nom et refusait la page, alors que le HTML semblait correct et que le banc logique de l’arbre (24 cas) passait — il ne mesure aucune page réelle. L’annotation publique du job ne portait que la sortie générique du processus : sans reproduction locale page par page, la cause restait une hypothèse.
+
+**Ce que cela change.** Le conteneur défilant est nommé par la légende du tableau, avec son identifiant propre, distinct du titre de la section qui l’enveloppe. Règle réutilisable : un conteneur défilant nommé (rôle `region` et `aria-labelledby`) reçoit le nom de ce qui défile, jamais celui de la section qui l’enveloppe ; et un refus de l’arbre d’accessibilité se reproduit en local sur la seule page suspecte avant toute correction. Après correction, la mesure locale rend 0 refus et le job `graphismes` complet passe ensuite sur les 123 pages.
+
+**Preuves dans le dépôt :**
+
+- `eva.html`
+- `outils/arbre-accessibilite.py`
+- `outils/mesurer-arbre-accessibilite.cjs`
+- `docs/rd/arbre-accessibilite-2026-11-13.md`
+- `outils/test_arbre_accessibilite.py`
+
+**Contrôle qui la maintient :** `python3 outils/test_arbre_accessibilite.py`
+
+**Limite — ce que cela ne prouve pas.** La mesure locale qui a isolé la cause ne portait que sur la page ÉVA à 1280 px ; seul le job complet tranche pour les 123 pages et les autres largeurs. Le banc logique prouve que le contrôleur sait refuser un doublon, pas que les pages réelles sont conformes. Nommer le conteneur par sa légende donne un repère plus long à écouter qu’un nom court, et aucun essai avec un lecteur d’écran réel n’a été fait : leur distinction est mesurée, leur confort d’écoute ne l’est pas.
+
+**Suite.** Appliquer la même vigilance aux conteneurs défilants nommés existants (simulateur, tableaux d’audit) : vérifier, page par page, qu’aucun repère `region` ne partage le nom accessible de la section qui l’enveloppe — ou, à défaut, consigner l’exception avec sa raison.
+
+Initiatives liées : `documentation-rd-eva`, `optimisation-du-site`.
 
 ## 3. Ce que ce registre ne dit pas
 

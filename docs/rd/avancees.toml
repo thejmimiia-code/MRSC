@@ -442,7 +442,7 @@ initiatives = ["optimisation-du-site", "documentation-rd-eva"]
 
 [meta]
 version = 1
-derniere_revue = 2026-10-28
+derniere_revue = 2026-12-24
 regle = "Une entrée n'entre ici qu'avec une preuve locale, un contrôle exécutable et une limite écrite ; sinon elle reste une note de journal."
 
 [[avancee]]
@@ -1812,3 +1812,21 @@ controle = "python3 outils/test_construire_index_communes.py && python3 outils/c
 limite = "Les essais navigateur tournent dans un Chromium sans interface, avec un clavier simulé : ils ne remplacent ni une personne devant l’écran, ni un lecteur d’écran, ni Firefox ou Safari. La recherche ne va pas par rue ni par code postal — aucune source de la carte ne publie ces champs — et ne couvre pas l’outre-mer, absent du fond de carte. L’index est un dérivé : s’il n’est pas reconstruit après une collecte, la recherche répond juste sur les noms mais peut ignorer une commune nouvelle ; la garde le refuse, elle ne le répare pas. Les points restent des points : « jusqu’à la ville » vaut pour la sélection et la fiche, pas pour un contour communal."
 suite = "Mesurer la recherche avec une personne qui ne connaît pas le chantier et lui demander de trouver sa commune sans consigne. Ajouter, si le budget de poids le permet, un contour communal au fond de zoom. Éprouver la carte dans Firefox et Safari, et avec un lecteur d’écran, avant de dire que la recherche fonctionne pour tout le monde."
 initiatives = ["cout-de-la-vie-et-carte", "coherence-textes-publics"]
+
+[[avancee]]
+id = "section-et-conteneur-deux-reperes-region-de-meme-nom"
+date = 2026-12-24
+titre = "Une section et son conteneur défilant ne doivent pas porter le même nom de repère"
+constat = "Le tableau synoptique ÉVA publié le 24 décembre 2026 enveloppait son conteneur défilant dans une section nommée par le même titre (« Résultats ÉVA en un coup d’œil ») : les deux portaient le même nom accessible. La mesure Chromium de l’arbre d’accessibilité de la page ÉVA seule voyait deux repères `region` de même nom et refusait la page, alors que le HTML semblait correct et que le banc logique de l’arbre (24 cas) passait — il ne mesure aucune page réelle. L’annotation publique du job ne portait que la sortie générique du processus : sans reproduction locale page par page, la cause restait une hypothèse."
+changement = "Le conteneur défilant est nommé par la légende du tableau, avec son identifiant propre, distinct du titre de la section qui l’enveloppe. Règle réutilisable : un conteneur défilant nommé (rôle `region` et `aria-labelledby`) reçoit le nom de ce qui défile, jamais celui de la section qui l’enveloppe ; et un refus de l’arbre d’accessibilité se reproduit en local sur la seule page suspecte avant toute correction. Après correction, la mesure locale rend 0 refus et le job `graphismes` complet passe ensuite sur les 123 pages."
+preuves = [
+  "eva.html",
+  "outils/arbre-accessibilite.py",
+  "outils/mesurer-arbre-accessibilite.cjs",
+  "docs/rd/arbre-accessibilite-2026-11-13.md",
+  "outils/test_arbre_accessibilite.py",
+]
+controle = "python3 outils/test_arbre_accessibilite.py"
+limite = "La mesure locale qui a isolé la cause ne portait que sur la page ÉVA à 1280 px ; seul le job complet tranche pour les 123 pages et les autres largeurs. Le banc logique prouve que le contrôleur sait refuser un doublon, pas que les pages réelles sont conformes. Nommer le conteneur par sa légende donne un repère plus long à écouter qu’un nom court, et aucun essai avec un lecteur d’écran réel n’a été fait : leur distinction est mesurée, leur confort d’écoute ne l’est pas."
+suite = "Appliquer la même vigilance aux conteneurs défilants nommés existants (simulateur, tableaux d’audit) : vérifier, page par page, qu’aucun repère `region` ne partage le nom accessible de la section qui l’enveloppe — ou, à défaut, consigner l’exception avec sa raison."
+initiatives = ["documentation-rd-eva", "optimisation-du-site"]

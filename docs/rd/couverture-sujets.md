@@ -2,7 +2,7 @@
 
 **Nature :** carte de travail générée depuis `docs/apprentissage/catalogue.toml`, `docs/apprentissage/referentiel.toml`, `docs/apprentissage/relectures.toml`, `docs/apprentissage/plan-1000.toml` et `docs/rd/portefeuille.toml`. Elle compte, elle ne lit pas les fiches : elle ne juge ni leur exactitude, ni leur clarté, ni leur accessibilité, et elle ne fournit aucune source externe.
 
-**Date de référence :** celle de la revue de portefeuille, `2026-10-20`. Aucune date du jour n'entre dans ce document : seule une revue réellement consignée peut la faire changer.
+**Date de référence :** celle de la revue de portefeuille, `2026-12-24`. Aucune date du jour n'entre dans ce document : seule une revue réellement consignée peut la faire changer.
 
 ## 1. Mesures de couverture
 

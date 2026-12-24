@@ -2652,14 +2652,14 @@ date_reference = 2026-11-09
 
 [[unite]]
 chemin = "docs/rd/avancees.md"
-empreinte = "89a200c9dc9cf07275147fe1dc1075755246d9e3aaa0d910938a7d3010fee26a"
+empreinte = "d7181337394556b9bdf4d367a5b022a4408de843c35c973f1cec4dc226ca9279"
 etat = "relu-par-agent"
 apostrophes = 1227
 date_derniere_relecture = 2026-12-24
 
 [[unite]]
 chemin = "docs/rd/avancees.toml"
-empreinte = "232c6b1fae2a90c1003b6fc1a83aa2952fedcf371a0b2998ea43389ae7f20c99"
+empreinte = "9784bb414ff190324459efbce710b72606a410cac9e0962101160d2478ddbc7f"
 etat = "relu-par-agent"
 apostrophes = 0
 date_derniere_relecture = 2026-12-24
@@ -2681,10 +2681,10 @@ date_derniere_relecture = 2026-11-13
 
 [[unite]]
 chemin = "docs/rd/carte-lacunes.md"
-empreinte = "adb743798fb1c98e6d70ab984b507a1003c1f52acb1e2e44c870ef414c3469c8"
+empreinte = "36ee5c39eefa4725bc5ff13b883cce161d30a27ddbaf6fb07d0c4f807327ddd7"
 etat = "relu-par-agent"
 apostrophes = 15
-date_derniere_relecture = 2026-11-12
+date_derniere_relecture = 2026-12-24
 
 [[unite]]
 chemin = "docs/rd/chiffres-actuels-temps-reel-2026-12-24.md"
@@ -2719,10 +2719,10 @@ date_derniere_relecture = 2026-11-13
 
 [[unite]]
 chemin = "docs/rd/couverture-sujets.md"
-empreinte = "ddf0d8e7be87455c5839bd583e8182e07d7f218bef5cb3ca476f48b3750417a3"
+empreinte = "a32f0f360bd92b40207bc92d852bd2307d9760b3daa56a6123fe383332d79001"
 etat = "relu-par-agent"
 apostrophes = 30
-date_derniere_relecture = 2026-11-12
+date_derniere_relecture = 2026-12-24
 
 [[unite]]
 chemin = "docs/rd/decision-prospective.md"
@@ -2748,10 +2748,10 @@ urls = ["https://thejmimiia-code.github.io/MRSC/", "https://github.com/thejmimii
 
 [[unite]]
 chemin = "docs/rd/eva/graphe.dot"
-empreinte = "fca1d1d320ceb6c15b602cc9d3adbfecc466255d9071e72f90ee8cb174464d73"
+empreinte = "914005aaf953c215b23c78bccfad476e2d04500d21bca4f6852fd386aeddd86d"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-11-15
+date_derniere_relecture = 2026-12-24
 
 [[unite]]
 chemin = "docs/rd/eva/graphe.md"
@@ -2762,7 +2762,7 @@ date_derniere_relecture = 2026-11-14
 
 [[unite]]
 chemin = "docs/rd/eva/memoire.json"
-empreinte = "2ddc9fcaef716dcb801966d8dafa60bdc9a36e9707577b7cf5bf1305812ec010"
+empreinte = "0e013f5a0bfbb0270ebd61c8ec26de575c583dfce94e2f7f57be72d6816fde59"
 etat = "relu-par-agent"
 apostrophes = 0
 date_derniere_relecture = 2026-12-24
@@ -2770,10 +2770,10 @@ urls = ["https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr
 
 [[unite]]
 chemin = "docs/rd/eva/plan.md"
-empreinte = "a86b7ec9330d0963d88224c791585be618d0ae7a1e7bb03933682c3358eefc50"
+empreinte = "5b30862297b6c83e18061f58c5bc1af713629dd57c762d3841bed8553368e24b"
 etat = "relu-par-agent"
 apostrophes = 72
-date_derniere_relecture = 2026-11-15
+date_derniere_relecture = 2026-12-24
 
 [[unite]]
 chemin = "docs/rd/eva/plan.toml"
@@ -2859,7 +2859,7 @@ date_reference = 2026-11-09
 
 [[unite]]
 chemin = "docs/rd/journal.md"
-empreinte = "78d135107967e1b4ffd382448e3f3c3c09f8e69ce429081b52327ec98b3a2cd5"
+empreinte = "9f15632d3382a7e81b9d1e728d6ba3ca4c9a9c4e95c50cc0a3bec9b44dca15ee"
 etat = "relu-par-agent"
 apostrophes = 2365
 date_derniere_relecture = 2026-12-24
@@ -2962,7 +2962,7 @@ date_derniere_relecture = 2026-11-13
 
 [[unite]]
 chemin = "docs/rd/portefeuille.toml"
-empreinte = "e20f59f4d3f2a6669764f8cf1126456d133982b5fd229ec0967ec7352250afb0"
+empreinte = "2bbcbb765a07584b8cb0c14701a051368d6cbf2dfac240782d03489e33bfdce4"
 etat = "relu-par-agent"
 apostrophes = 0
 date_derniere_relecture = 2026-12-24
@@ -2983,10 +2983,10 @@ date_derniere_relecture = 2026-11-12
 
 [[unite]]
 chemin = "docs/rd/prospective-lacunes-2027.md"
-empreinte = "f19a4e0fdf6f7cfc3e343d630dd8eeb5d185bed88bf16884018bda9881554350"
+empreinte = "7eb52c15bbdc2388ae642c706dfa04ffb794b9cc90defabee3332beb63a98e6d"
 etat = "relu-par-agent"
 apostrophes = 69
-date_derniere_relecture = 2026-11-12
+date_derniere_relecture = 2026-12-24
 urls = ["https://docs.python.org/3/library/statistics.html", "https://docs.python.org/3/tutorial/errors.html", "https://docs.python.org/3/tutorial/controlflow.html", "https://www.education.gouv.fr/le-socle-commun-de-connaissances-de-competences-et-de-culture-12512"]
 
 [[unite]]
@@ -3479,7 +3479,7 @@ urls = ["https://thejmimiia-code.github.io/MRSC/documents.html", "https://www.jo
 
 [[unite]]
 chemin = "eva.html"
-empreinte = "920a4410cf2112e1cbdfd85be6797d7044b2e577edb1b113776054d7c45f6df6"
+empreinte = "b1c2d901277e99f88ec062410a20a37b5d9d754c38db4f2c906107f95c245a68"
 etat = "relu-par-agent"
 apostrophes = 0
 date_derniere_relecture = 2026-12-24
