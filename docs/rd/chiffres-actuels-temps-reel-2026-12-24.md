@@ -104,3 +104,14 @@ moteur, et leur pastille « aucune promesse de temps réel » est conservée.
   `docs/rd/sources-primaires/amont-extension-eva.txt`). C’est la source du
   paragraphe « extension ÉVA » ajouté le même jour à la section bilan de
   `eva.html`.
+
+## Source complémentaire du même jour : entraînement EVA (fork nanoGPT)
+
+- `amont-nanogpt-eva` — thejmimiia-code, configuration d’entraînement EVA du
+  fork nanoGPT (course 4, Corpus_R4) :
+  https://github.com/thejmimiia-code/nanoGPT/blob/master/config/train_eva_r4_course4.py
+  (extrait daté du 24 décembre 2026 dans
+  `docs/rd/sources-primaires/amont-nanogpt-eva.txt`). C’est la source des
+  paragraphes « entraînement EVA » ajoutés le même jour à la section bilan
+  de `eva.html` — l’inventaire complet des dépôts du compte (trois dépôts,
+  tous publics, aucune organisation) a été refait à cette occasion.

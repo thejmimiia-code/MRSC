@@ -752,6 +752,17 @@ permet = "Prouver que le moteur du simulateur est emballé comme extension ÉVA 
 limites = "Le dépôt amont ne contient pas le superviseur ÉVA lui-même (aucun paquet eva/) : l’intégration au « cœur cognitif » n’est attestée que par l’adaptateur, son CHANGELOG et un banc de tests situé dans ce même dépôt, pas par une exécution supervisée observée depuis le site. La copie du simulateur intégrée au site MRSC (8 octobre 2026) ne contient pas ce dossier."
 
 [[source]]
+id = "amont-nanogpt-eva"
+extrait = "docs/rd/sources-primaires/amont-nanogpt-eva.txt"
+editeur = "thejmimiia-code"
+titre = "Entraînement EVA dans le fork nanoGPT — configuration « course 4 » (Corpus_R4)"
+url = "https://github.com/thejmimiia-code/nanoGPT/blob/master/config/train_eva_r4_course4.py"
+consulte_le = 2026-12-24
+ancre = "corpus_r4"
+permet = "Prouver qu’un modèle EVA a été entraîné dans ce fork de nanoGPT : configuration de reprise à 50 000 itérations sur un corpus annoncé de 313 millions de tokens, architecture de 41 millions de paramètres, tokenizer BPE de 32 000 entrées, micro-pause GPU pour Windows, et échantillon de sortie conservé à 50 000 itérations."
+limites = "Ni les données du corpus (corpus_r4, eva_corpus) ni les poids des modèles ne sont versionnés dans le dépôt : l’entraînement n’est pas rejouable depuis cette seule source. Aucun résultat consigné au-delà de la reprise à 50 000 itérations, et les configurations des courses précédentes sont absentes ; l’échantillon publié est le seul témoin de la production à ce stade."
+
+[[source]]
 id = "data-gouv-loyers-api"
 extrait = "docs/rd/sources-primaires/data-gouv-loyers-api.txt"
 editeur = "data.gouv.fr — Observatoires Locaux des Loyers"
