@@ -110,11 +110,18 @@ def bloc_loyers() -> str:
         else ""
     )
     return (
-        f"<p>{len(territoires)} territoires sont observés par le réseau des observatoires "
+        # `data-loyers-annee` permet à la page de détecter, à chaque
+        # affichage, si la source a publié une édition plus récente que le
+        # tableau figé ci-dessous (voir `verifierNouveauteLoyers` dans
+        # carte-vie-chere.js, qui interroge l’API de la fiche) : un tableau
+        # annuel ne doit jamais passer pour les loyers du jour.
+        f'<p data-loyers-annee="{html.escape(str(annee))}">'
+        f"{len(territoires)} territoires sont observés par le réseau des observatoires "
         f"locaux des loyers en {html.escape(str(annee))}. La maille est l’agglomération, pas la "
         "commune : cette liste n’est donc pas un calque de la carte, et le site ne rattache "
         f"aucune agglomération à ses communes, faute de source qui le publie.{phrase_ecartees}"
         f"{phrase_repares}</p>\n"
+        '            <p class="couts-note" data-loyers-nouveaute hidden></p>\n'
         '            <div class="couts-tableau-defilant" tabindex="0" role="region" '
         'aria-labelledby="titre-tableau-loyers">\n'
         '              <table class="couts-tableau">\n'

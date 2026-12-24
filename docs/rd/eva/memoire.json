@@ -12,7 +12,7 @@
    "id": "court:1",
    "horizon": "court",
    "titre": "2026-11-16 — Le calculateur de surface confondait des euros par mois et des euros tout court",
-   "resume": "Demande reprise : « tu as merdé sur » le bloc « Combien de m² votre budget permet-il d’acheter ici ?",
+   "resume": "Point traité : le bloc « Combien de m² votre budget permet-il d’acheter ici ?",
    "source": "docs/rd/journal.md",
    "ligne": 5,
    "cache_de": "moyen:journal:2026-11-16:le-calculateur-de-surface-confondait-des-euros-p"
@@ -21,7 +21,7 @@
    "id": "court:2",
    "horizon": "court",
    "titre": "2026-11-15 — Les loyers réels entrent, et la collecte cesse de mourir en silence",
-   "resume": "Demande reprise : le poste « loyers », affiché à la maille où la source le publie.",
+   "resume": "Point traité : le poste « loyers », affiché à la maille où la source le publie.",
    "source": "docs/rd/journal.md",
    "ligne": 27,
    "cache_de": "moyen:journal:2026-11-15:les-loyers-reels-entrent,-et-la-collecte-cesse-d"
@@ -30,7 +30,7 @@
    "id": "court:3",
    "horizon": "court",
    "titre": "2026-11-15 — La carte cherche une ville, et zoome jusqu’à elle",
-   "resume": "Demande reprise : « assure le fonctionnement de la recherche par ville, et le zoom jusqu’à la ville ».",
+   "resume": "Point traité : Suite de la session, sans nouvelle consigne de contenu à relever.",
    "source": "docs/rd/journal.md",
    "ligne": 14,
    "cache_de": "moyen:journal:2026-11-15:la-carte-cherche-une-ville,-et-zoome-jusqu’a-ell"
@@ -161,6 +161,14 @@
    "titre": "Carte des lacunes du catalogue d'apprentissage",
    "resume": "Ce sont les seuls sujets dont l'absence est déclarée dans le référentiel.",
    "source": "docs/rd/carte-lacunes.md",
+   "ligne": 1
+  },
+  {
+   "id": "long:chiffres-actuels-temps-reel-2026-12-24",
+   "horizon": "long",
+   "titre": "Des chiffres actuels, relevés à chaque affichage",
+   "resume": "présenté comme actuel ne doit pas dater — soit il est relevé au moment de",
+   "source": "docs/rd/chiffres-actuels-temps-reel-2026-12-24.md",
    "ligne": 1
   },
   {
@@ -399,7 +407,7 @@
    "id": "long:relecture-agent-prototypes-2026-11-10",
    "horizon": "long",
    "titre": "Relecture de contenu des 81 prototypes par l’agent — 10 novembre 2026",
-   "resume": "La consigne du 10 novembre 2026 est « la relecture c’est toi qui doit la faire ».",
+   "resume": "La consigne du 10 novembre 2026 charge l’agent de la relecture de contenu.",
    "source": "docs/rd/relecture-agent-prototypes-2026-11-10.md",
    "ligne": 1
   },
@@ -415,7 +423,7 @@
    "id": "long:relecture-automatique",
    "horizon": "long",
    "titre": "Relecture de contenu automatique à chaque édition",
-   "resume": "Le 7 novembre, la personne a confié à l’agent la relecture de contenu et la vérification des sources sûres : elle ne veut pas « se cogner la lecture de…",
+   "resume": "Le 7 novembre, la personne a confié à l’agent la relecture de contenu et la vérification des sources sûres : elle n’a pas à lire des milliers de lignes, elle…",
    "source": "docs/rd/relecture-automatique.md",
    "ligne": 1
   },
@@ -664,7 +672,7 @@
    "id": "moyen:avancee:accueil-d-apres-les-statuts-2026-11-11",
    "horizon": "moyen",
    "titre": "L’accueil ne représentait pas l’association : il est réécrit d’après les statuts, lus en entier",
-   "resume": "La personne a cité l’ouverture de l’accueil mot pour mot et tranché : « ça ne représente pas l’association donc relis les statuts et fait quelque chose qui…",
+   "resume": "La personne a jugé que l’ouverture de l’accueil ne représentait pas l’association et demandé de relire les statuts pour écrire une formulation conforme.",
    "source": "docs/rd/avancees.toml",
    "ligne": 1613,
    "date": "2026-11-11"
@@ -979,7 +987,7 @@
    "id": "moyen:avancee:la-hauteur-n-aurait-jamais-du-entrer-dans-la-requete",
    "horizon": "moyen",
    "titre": "Le panneau ressortait par la gauche sur un téléphone en aperçu ordinateur",
-   "resume": "Retour d'usage : « en mode réduit sur aperçu ordinateur depuis un smartphone le menu est logé à gauche à moitié visible », capture à l'appui — le panneau «…",
+   "resume": "Retour d’usage : en mode réduit, sur aperçu ordinateur depuis un smartphone, le menu était logé à gauche et à moitié visible, capture à l’appui — le panneau «…",
    "source": "docs/rd/avancees.toml",
    "ligne": 406,
    "date": "2026-10-30"
@@ -1186,7 +1194,7 @@
    "id": "moyen:avancee:plan-site-complet-2026-11-11",
    "horizon": "moyen",
    "titre": "Plan complet du site, dix reprises mesurées et accueil refondu en une seule passe",
-   "resume": "En relisant l’accueil, la personne a relevé que « les choses étaient rabâchées différemment à plusieurs reprises » : les trois mêmes ressources étaient…",
+   "resume": "En relisant l’accueil, la personne a relevé que les mêmes informations étaient reprises plusieurs fois, avec des formulations différentes : les trois mêmes…",
    "source": "docs/rd/avancees.toml",
    "ligne": 1589,
    "date": "2026-11-11"
@@ -1249,7 +1257,7 @@
    "id": "moyen:avancee:relecture-de-contenu-des-81-prototypes",
    "horizon": "moyen",
    "titre": "Relecture de contenu des 81 prototypes par l’agent",
-   "resume": "Le 10 novembre 2026, la personne a corrigé la réponse R&D : « la relecture c’est toi qui doit la faire ».",
+   "resume": "Le 10 novembre 2026, la personne a corrigé la réponse R&D : la relecture de contenu doit être faite par l’agent.",
    "source": "docs/rd/avancees.toml",
    "ligne": 1529,
    "date": "2026-11-10"
@@ -1384,7 +1392,7 @@
    "id": "moyen:avancee:un-choix-nest-pas-un-defaut-recalculable",
    "horizon": "moyen",
    "titre": "Un choix explicite n'est pas un défaut recalculable — le mode réduit sautait au clic dans le menu",
-   "resume": "Retour d'usage : « le mode réduit saute au moment où l'on clic sur un élément du menu » en vue ordinateur.",
+   "resume": "Retour d’usage : en vue ordinateur, le mode réduit sautait au clic sur un élément du menu.",
    "source": "docs/rd/avancees.toml",
    "ligne": 1350,
    "date": "2026-11-05"
@@ -1645,7 +1653,7 @@
    "id": "moyen:avancee:une-formule-ancienne-nest-pas-une-explication",
    "horizon": "moyen",
    "titre": "Une formule ancienne n'est pas une explication — la page Transparence parle aux citoyennes et aux citoyens",
-   "resume": "Retour d'usage sur la page « Transparence, sources & licence » : « il faudrait changer \"Un outil du peuple, pour le peuple\" pour plus de clarté et d'ancrage…",
+   "resume": "Retour d’usage sur la page « Transparence, sources & licence » : la formule ancienne devait être remplacée pour plus de clarté et d’ancrage dans la réalité de…",
    "source": "docs/rd/avancees.toml",
    "ligne": 1374,
    "date": "2026-11-06"
@@ -1681,7 +1689,7 @@
    "id": "moyen:avancee:une-page-de-transparence-se-lit-dans-un-ordre",
    "horizon": "moyen",
    "titre": "Une page ne se rend pas lisible en ajoutant des paragraphes — la Transparence est remise en contexte",
-   "resume": "Après la reformulation du 6 novembre 2026, la personne utilisatrice signale que « la page transparence.html mélange tous les sujets » et qu'elle est «…",
+   "resume": "Après la reformulation du 6 novembre 2026, la personne utilisatrice signale que la page transparence.html mélange les sujets et reste incompréhensible.",
    "source": "docs/rd/avancees.toml",
    "ligne": 1410,
    "date": "2026-11-06"
@@ -1699,7 +1707,7 @@
    "id": "moyen:avancee:une-planche-qui-repond-lit-le-registre",
    "horizon": "moyen",
    "titre": "Une planche qui répond lit le registre — sinon l'image et le contrôle finissent par se contredire",
-   "resume": "Le 4 novembre 2026, les trois planches déposées au Drive ont été rouvertes pour la personne responsable, et la question est revenue : « il semblerait que ce…",
+   "resume": "Le 4 novembre 2026, les trois planches déposées au Drive ont été rouvertes pour la personne responsable, et la question est revenue : les trois cas semblaient…",
    "source": "docs/rd/avancees.toml",
    "ligne": 1290,
    "date": "2026-11-04"
@@ -1716,8 +1724,8 @@
   {
    "id": "moyen:avancee:une-structure-qui-convient-nest-pas-un-texte-relu",
    "horizon": "moyen",
-   "titre": "« Cela correspond » valide une structure, pas le fond des textes",
-   "resume": "Le 6 novembre 2026, la personne utilisatrice avait signalé que `transparence.html` « mélange tous les sujets » et était « vraiment incompréhensible ».",
+   "titre": "Valider la structure ne vaut pas relecture du fond des textes",
+   "resume": "Le 6 novembre 2026, la personne utilisatrice avait signalé que `transparence.html` mélangeait les sujets et était incompréhensible.",
    "source": "docs/rd/avancees.toml",
    "ligne": 1422,
    "date": "2026-11-06"
@@ -1726,7 +1734,7 @@
    "id": "moyen:avancee:unifier-les-panneaux-ne-rend-pas-les-boutons-identiques",
    "horizon": "moyen",
    "titre": "Unifier les panneaux ne rend pas les boutons identiques — les styles calculés l'ont dit",
-   "resume": "Le retour d'usage « le comportement du bouton menu n'était pas Fidel en terme de rendu ni visuels par rapport au comportement du menu du bouton…",
+   "resume": "Le retour d’usage sur l’écart de rendu entre le bouton « Menu » et celui de « Personnalisation » restait ouvert après trois lots : géométrie commune,…",
    "source": "docs/rd/avancees.toml",
    "ligne": 1362,
    "date": "2026-11-05"
@@ -1939,7 +1947,7 @@
    "id": "moyen:journal:2026-10-12:verification-fonctionnelle-transversale",
    "horizon": "moyen",
    "titre": "2026-10-12 — Vérification fonctionnelle transversale",
-   "resume": "Demande reprise : s’assurer que les principales surfaces et interactions déjà présentes sont reliées et utilisables sans retirer de contenu.",
+   "resume": "Point traité : s’assurer que les principales surfaces et interactions déjà présentes sont reliées et utilisables sans retirer de contenu.",
    "source": "docs/rd/journal.md",
    "ligne": 3565
   },
@@ -3307,7 +3315,7 @@
    "id": "moyen:journal:2026-10-20:un-dossier-de-deliberation-remplace-une-fonction",
    "horizon": "moyen",
    "titre": "2026-10-20 — Un dossier de délibération remplace une fonction de vote refusée",
-   "resume": "Demande reçue : « créer une fonction sur le site pour permettre de voter avec un système open source et super sécurisé ».",
+   "resume": "Demande reçue : une fonction de vote sur le site, avec un système ouvert et sécurisé.",
    "source": "docs/rd/journal.md",
    "ligne": 1971
   },
@@ -3355,7 +3363,7 @@
    "id": "moyen:journal:2026-10-22:le-titre-de-l’accueil-nomme-trois-verbes-au-lieu",
    "horizon": "moyen",
    "titre": "2026-10-22 — Le titre de l’accueil nomme trois verbes au lieu d’une intention",
-   "resume": "Décision de la personne utilisatrice : entre quatre variantes qui lui ont été proposées, elle retient « Apprendre, vérifier et débattre des sujets qui nous…",
+   "resume": "Décision : entre quatre variantes qui lui ont été proposées, elle retient « Apprendre, vérifier et débattre des sujets qui nous concernent.",
    "source": "docs/rd/journal.md",
    "ligne": 1920
   },
@@ -3387,7 +3395,7 @@
    "id": "moyen:journal:2026-10-22:l’ouverture-de-l’accueil-nomme-ce-qu’elle-contie",
    "horizon": "moyen",
    "titre": "2026-10-22 — L’ouverture de l’accueil nomme ce qu’elle contient",
-   "resume": "Signal reçu : la personne utilisatrice juge la présentation du site « évasive » et « pas claire » : « Le M.R.S.C.",
+   "resume": "Signal reçu : la personne utilisatrice juge la présentation du site évasive et peu claire : la présentation devait dire que le M.R.S.C.",
    "source": "docs/rd/journal.md",
    "ligne": 1933
   },
@@ -3488,6 +3496,14 @@
    "ligne": 1765
   },
   {
+   "id": "moyen:journal:2026-10-23:version-smartphone-pixelisee-:-deux-causes-reell",
+   "horizon": "moyen",
+   "titre": "2026-10-23 — Version smartphone pixelisée : deux causes réelles, une fausse piste",
+   "resume": "Fausse piste écartée par la mesure, pas par le raisonnement.",
+   "source": "docs/rd/journal.md",
+   "ligne": 1818
+  },
+  {
    "id": "moyen:journal:2026-10-23:«-ecouter-la-page-»-:-l’inclusion-comme-recherch",
    "horizon": "moyen",
    "titre": "2026-10-23 — « Écouter la page » : l’inclusion comme recherche, pas comme conformité",
@@ -3502,14 +3518,6 @@
    "resume": "Décision instruite : les travaux sur le débit de parole ne montrent pas d'effet uniforme d'une vitesse donnée ; l'étude sur l'aphasie (25 adultes, 113/154/200…",
    "source": "docs/rd/journal.md",
    "ligne": 1642
-  },
-  {
-   "id": "moyen:journal:2026-10-23:«-la-version-smartphone-est-pixelisee-»-:-deux-c",
-   "horizon": "moyen",
-   "titre": "2026-10-23 — « La version smartphone est pixelisée » : deux causes réelles, une fausse piste",
-   "resume": "Fausse piste écartée par la mesure, pas par le raisonnement.",
-   "source": "docs/rd/journal.md",
-   "ligne": 1818
   },
   {
    "id": "moyen:journal:2026-10-24:ce-que-la-lecture-laissait-entendre,-et-ce-que-l",
@@ -3699,7 +3707,7 @@
    "id": "moyen:journal:2026-10-28:le-panneau-«-personnalisation-»-ne-sort-plus-par",
    "horizon": "moyen",
    "titre": "2026-10-28 — Le panneau « Personnalisation » ne sort plus par la gauche sur ordinateur",
-   "resume": "Signalement : « le menu part à gauche sur le mode ordinateur », avec une capture où « Agrandir » se lit « randir », « Écouter la page » « ter la page », et où…",
+   "resume": "Signalement : sur le mode ordinateur, le menu partait à gauche, avec une capture où « Agrandir » se lit « randir », « Écouter la page » « ter la page », et où…",
    "source": "docs/rd/journal.md",
    "ligne": 1494
   },
@@ -3835,7 +3843,7 @@
    "id": "moyen:journal:2026-10-30:des-points-de-rupture-aux-mesures-:-le-panneau-s",
    "horizon": "moyen",
    "titre": "2026-10-30 — Des points de rupture aux mesures : le panneau se place tout seul",
-   "resume": "Le signalement, dans l'heure qui suit la fusion de #230 : « il faut que ce soit adapté à chaque variable d'affichage, car personne ne fait plus de plein écran…",
+   "resume": "Signalement après la fusion de #230 : la gestion de l’affichage devait s’adapter à chaque variable d’affichage, de façon dynamique plutôt que sur des valeurs…",
    "source": "docs/rd/journal.md",
    "ligne": 1109
   },
@@ -3843,7 +3851,7 @@
    "id": "moyen:journal:2026-10-30:la-hauteur-n'aurait-jamais-du-entrer-dans-la-req",
    "horizon": "moyen",
    "titre": "2026-10-30 — La hauteur n'aurait jamais dû entrer dans la requête",
-   "resume": "Le signalement : « en mode réduit sur aperçu ordinateur depuis un smartphone le menu est logé à gauche à moitié visible », avec capture.",
+   "resume": "Signalement : en mode réduit, sur aperçu ordinateur depuis un smartphone, le menu était logé à gauche et à moitié visible, avec capture.",
    "source": "docs/rd/journal.md",
    "ligne": 1126
   },
@@ -3875,7 +3883,7 @@
    "id": "moyen:journal:2026-10-31:la-dette-des-valeurs-fixes,-comptee-et-opposable",
    "horizon": "moyen",
    "titre": "2026-10-31 — La dette des valeurs fixes, comptée et opposable",
-   "resume": "Demande : « Continue avec la R et D, l'innovation et la prospective.",
+   "resume": "Sujet traité : Le lot précédent avait réglé un panneau en le mesurant ; la règle écrite ce jour-là — pas de valeurs fixes de fenêtre — ne valait nulle part…",
    "source": "docs/rd/journal.md",
    "ligne": 1096
   },
@@ -3995,7 +4003,7 @@
    "id": "moyen:journal:2026-11-01:la-memoire-d'eva-:-trois-horizons,-un-pointeur-p",
    "horizon": "moyen",
    "titre": "2026-11-01 — La mémoire d'ÉVA : trois horizons, un pointeur par fait, un plan qui se laisse contredire",
-   "resume": "La question posée, et ce qu'elle demandait vraiment : « retrouver à tout moment dans ses mémoires court, moyen et long terme tout ce qui est utile, comme le…",
+   "resume": "La question posée, et ce qu’elle demandait vraiment : retrouver à tout moment, dans des mémoires à court, moyen et long terme, tout ce qui est utile, avec un…",
    "source": "docs/rd/journal.md",
    "ligne": 771
   },
@@ -4059,7 +4067,7 @@
    "id": "moyen:journal:2026-11-02:le-cadrage-personnalise-entre-dans-le-controle,-",
    "horizon": "moyen",
    "titre": "2026-11-02 — Le cadrage personnalisé entre dans le contrôle, au demi-pixel près",
-   "resume": "La consigne, et ce qu'elle a mis au jour : « adaptabilité au pixel près dans tous les sens de dimensionnement et de cadrage personnalisé ».",
+   "resume": "La consigne, et ce qu’elle a mis au jour : une adaptation au pixel près, dans tous les sens de dimensionnement et de cadrage personnalisé.",
    "source": "docs/rd/journal.md",
    "ligne": 616
   },
@@ -4075,7 +4083,7 @@
    "id": "moyen:journal:2026-11-02:qualite-d'abord-:-quatre-traces-corriges,-deux-p",
    "horizon": "moyen",
    "titre": "2026-11-02 — Qualité d'abord : quatre tracés corrigés, deux promesses retirées, la règle réunifiée",
-   "resume": "La consigne reçue, et ce qu'elle change : « dans tous les cas de figure, qualité et professionnel ».",
+   "resume": "La consigne reçue, et ce qu’elle change : un rendu professionnel et de qualité, dans tous les cas de figure.",
    "source": "docs/rd/journal.md",
    "ligne": 679
   },
@@ -4163,7 +4171,7 @@
    "id": "moyen:journal:2026-11-05:ce-qui-est-corrige-dans-la-source-n'est-pas-ce-q",
    "horizon": "moyen",
    "titre": "2026-11-05 — Ce qui est corrigé dans la source n'est pas ce que le site sert",
-   "resume": "Le constat, dans les termes de la personne qui l'a fait : « le comportement du bouton menu n'était pas fidèle en terme de rendu ni visuels par rapport au…",
+   "resume": "Le constat, vérifié sur le site publié : le menu est bien ancré comme son voisin, mais il reste une dalle marine à liens blancs.",
    "source": "docs/rd/journal.md",
    "ligne": 459
   },
@@ -4179,7 +4187,7 @@
    "id": "moyen:journal:2026-11-05:le-menu-se-deploie-comme-«-personnalisation-»,-d",
    "horizon": "moyen",
    "titre": "2026-11-05 — Le menu se déploie comme « Personnalisation », d'un seul calcul",
-   "resume": "La demande, dans ses termes : « Il faut rendre le déploiement des boutons du menu identique au comportement de \"personnalisation\".",
+   "resume": "Sujet traité : le déploiement des boutons du menu devait devenir identique au comportement de « Personnalisation ».",
    "source": "docs/rd/journal.md",
    "ligne": 485
   },
@@ -4187,7 +4195,7 @@
    "id": "moyen:journal:2026-11-05:le-mode-reduit-ne-saute-plus-quand-on-clique-dan",
    "horizon": "moyen",
    "titre": "2026-11-05 — Le mode réduit ne saute plus quand on clique dans le menu",
-   "resume": "Signal : « j'ai repéré un décrochage du mode réduit dans le menu quand on est en vu ordinateur, le mode réduit saute au moment où l'on clic sur un élément du…",
+   "resume": "Sujet traité : même famille de retour d’usage que le 28 octobre — menu logé à gauche en aperçu ordinateur depuis un smartphone, en mode réduit —, mais cette…",
    "source": "docs/rd/journal.md",
    "ligne": 446
   },
@@ -4195,7 +4203,7 @@
    "id": "moyen:journal:2026-11-05:le-panneau-du-menu-recoit-l'habillage-de-«-perso",
    "horizon": "moyen",
    "titre": "2026-11-05 — Le panneau du menu reçoit l'habillage de « Personnalisation », pas seulement sa géométrie",
-   "resume": "Le constat, dans les termes de la personne qui l'a fait : « Je constate que tu n'as pas appliqué le visuel et les couleurs à l'identique du comportement copié…",
+   "resume": "Le constat, vérifié sur le site publié, était exact : Le lot précédent avait unifié la géométrie — placement mesuré, bornes, défilement, animation — et laissé…",
    "source": "docs/rd/journal.md",
    "ligne": 470
   },
@@ -4203,7 +4211,7 @@
    "id": "moyen:journal:2026-11-05:les-deux-boutons-de-l'en-tete-sont-enfin-le-meme",
    "horizon": "moyen",
    "titre": "2026-11-05 — Les deux boutons de l'en-tête sont enfin le même bouton",
-   "resume": "Signal, toujours ouvert : « le comportement du bouton menu n'était pas Fidel en terme de rendu ni visuels par rapport au comportement du menu du bouton…",
+   "resume": "Signal, toujours ouvert : le rendu du bouton « Menu » n’était pas aligné sur celui de « Personnalisation ».",
    "source": "docs/rd/journal.md",
    "ligne": 434
   },
@@ -4219,7 +4227,7 @@
    "id": "moyen:journal:2026-11-06:controle-humain-du-bouton-«-menu-»-:-comportemen",
    "horizon": "moyen",
    "titre": "2026-11-06 — Contrôle humain du bouton « Menu » : comportement et mode réduit validés",
-   "resume": "Signal : « J'ai contrôlé le comportement du bouton \"menu\" et celui de son contenu et c'es OK plus de décrochage du mode réduit vers agrandit donc impeccable !",
+   "resume": "Sujet traité : C'est le premier contrôle humain consigné sur ce bouton depuis le signal du 5 novembre 2026.",
    "source": "docs/rd/journal.md",
    "ligne": 391
   },
@@ -4227,7 +4235,7 @@
    "id": "moyen:journal:2026-11-06:la-page-transparence-remet-chaque-sujet-a-sa-pla",
    "horizon": "moyen",
    "titre": "2026-11-06 — La page Transparence remet chaque sujet à sa place",
-   "resume": "Signal : « Je constate que la page \"MRSC/transparence.html\" mélange tous les sujet il faut reprendre cette page et bien remettre les choses en contexte car…",
+   "resume": "Sujet traité : Le signal porte sur la structure, pas sur une phrase : le registre des sources arrivait après un bloc R&D unique qui enchaînait six règles de…",
    "source": "docs/rd/journal.md",
    "ligne": 382
   },
@@ -4251,7 +4259,7 @@
    "id": "moyen:journal:2026-11-06:une-formule-ancienne-n'est-pas-une-explication-:",
    "horizon": "moyen",
    "titre": "2026-11-06 — Une formule ancienne n'est pas une explication : la Transparence parle aux citoyennes et aux citoyens",
-   "resume": "Signal : « il faudrait changer \"Un outil du peuple, pour le peuple\" pour plus de clarté et d'ancrage dans la réalité de la société parler de citoyennes et…",
+   "resume": "Sujet traité : page « Transparence, sources & licence », section « Le projet — la parole de l'association ».",
    "source": "docs/rd/journal.md",
    "ligne": 411
   },
@@ -4259,15 +4267,15 @@
    "id": "moyen:journal:2026-11-06:une-lacune-qualifiee-n'est-pas-un-compteur-:-r&d",
    "horizon": "moyen",
    "titre": "2026-11-06 — Une lacune qualifiée n'est pas un compteur : R&D, innovation et prospective des contenus",
-   "resume": "Signal : « Continues la R et D, l'innovation et la prospective pour combler les lacunes et les manques dans les contenus !",
+   "resume": "Sujet traité : Aucun sujet, aucun format et aucune échéance n'ont été imposés.",
    "source": "docs/rd/journal.md",
    "ligne": 400
   },
   {
-   "id": "moyen:journal:2026-11-06:«-cela-correspond-»-:-validation-humaine-de-la-s",
+   "id": "moyen:journal:2026-11-06:validation-humaine-de-la-structure-publiee",
    "horizon": "moyen",
-   "titre": "2026-11-06 — « Cela correspond » : validation humaine de la structure publiée",
-   "resume": "Signal : après la fusion de la PR #281, le déploiement Pages et la relecture du HTML réellement servi, la personne utilisatrice répond « Cela correspond » à…",
+   "titre": "2026-11-06 — Validation humaine de la structure publiée",
+   "resume": "Signal : après la fusion de la PR #281, le déploiement Pages et la relecture du HTML réellement servi, la relecture du rendu a confirmé que la page…",
    "source": "docs/rd/journal.md",
    "ligne": 373
   },
@@ -4275,7 +4283,7 @@
    "id": "moyen:journal:2026-11-07:relecture-par-agent-:-une-etape-executable,-des-",
    "horizon": "moyen",
    "titre": "2026-11-07 — Relecture par agent : une étape exécutable, des sources primaires confrontées",
-   "resume": "Signal : « la relecture c'est à toi de la faire par une nouvelle étape de vérification car moi perso je vais pas me cogner la lecture de millier de lignes, je…",
+   "resume": "Sujet traité : La correction porte sur la répartition du travail : la charge de lecture de contenu revient à l'agent, la personne garde le contrôle visuel du…",
    "source": "docs/rd/journal.md",
    "ligne": 345
   },
@@ -4283,7 +4291,7 @@
    "id": "moyen:journal:2026-11-07:six-apparences-dans-«-personnalisation-»,-sans-r",
    "horizon": "moyen",
    "titre": "2026-11-07 — Six apparences dans « Personnalisation », sans reprendre aucun nom d'œuvre",
-   "resume": "Signal : « Il faudrait pouvoir proposer dans le menu \"personnalisation\" plusieurs choix de configuration d'apparences graphiques du sites sous forme de thème…",
+   "resume": "Sujet traité : Le signal porte sur des préférences d'affichage, pas sur la charte de l'association, dont le choix reste ouvert.",
    "source": "docs/rd/journal.md",
    "ligne": 355
   },
@@ -4291,7 +4299,7 @@
    "id": "moyen:journal:2026-11-09:la-presentation-de-l’association-devient-un-parc",
    "horizon": "moyen",
    "titre": "2026-11-09 — La présentation de l’association devient un parcours vérifiable",
-   "resume": "Signal : « Il faut rendre la présentation de l’association \"professionnellement\" avec un travail soigné et des informations qui soient pertinentes et incitent…",
+   "resume": "Sujet traité : La personne a choisi de reprendre les deux zones comme un seul parcours et de publier le résultat en ligne.",
    "source": "docs/rd/journal.md",
    "ligne": 317
   },
@@ -4299,7 +4307,7 @@
    "id": "moyen:journal:2026-11-09:la-relecture-passe-a-toutes-les-editions,-sans-l",
    "horizon": "moyen",
    "titre": "2026-11-09 — La relecture passe à toutes les éditions, sans lecture demandée à la personne",
-   "resume": "Signal : « fait en sorte que ce soit fait automatiquement lors de toutes éditions afin d’assurer d’avoir toujours du contenu qui soit propre, pro et sourcé…",
+   "resume": "Sujet traité : La demande porte sur le déclenchement, pas sur une nouvelle validation : la personne ne veut pas lire des milliers de lignes, elle garde le…",
    "source": "docs/rd/journal.md",
    "ligne": 336
   },
@@ -4307,7 +4315,7 @@
    "id": "moyen:journal:2026-11-09:l’ouverture-de-l’accueil-:-trois-collages-mesure",
    "horizon": "moyen",
    "titre": "2026-11-09 — L’ouverture de l’accueil : trois collages mesurés, pas trois coquilles",
-   "resume": "Signal : « continues et faut revoir l’acceuil […] ce n’est pas vraiment profesionnel comme présentation !",
+   "resume": "Sujet traité : , avec compréhensibles.Ce, différent :des fichespour et publique.Vous.",
    "source": "docs/rd/journal.md",
    "ligne": 327
   },
@@ -4315,7 +4323,7 @@
    "id": "moyen:journal:2026-11-10:deux-retraits-demandes-sur-la-presentation-publi",
    "horizon": "moyen",
    "titre": "2026-11-10 — Deux retraits demandés sur la présentation publiée",
-   "resume": "Signal : « Il faut supprimer \"Ce résumé n’est pas un appel aux dons.\" et aussi la carte qui présente le siège social ».",
+   "resume": "Sujet traité : La personne a choisi l’option « Publier en ligne » pour ce lot.",
    "source": "docs/rd/journal.md",
    "ligne": 308
   },
@@ -4323,7 +4331,7 @@
    "id": "moyen:journal:2026-11-10:plan-complet-de-r&d,-d’innovation-et-de-prospect",
    "horizon": "moyen",
    "titre": "2026-11-10 — Plan complet de R&D, d’innovation et de prospective",
-   "resume": "Signal : « Fais toute la R et D, l’innovation et la prospective, avec un plan complet sur l’ensemble du projet ».",
+   "resume": "Sujet traité : La demande vise une carte complète et ordonnancée, pas une déclaration d’achèvement ; les expertises compétentes, essais, arbitrages…",
    "source": "docs/rd/journal.md",
    "ligne": 299
   },
@@ -4331,7 +4339,7 @@
    "id": "moyen:journal:2026-11-10:relecture-de-contenu-des-81-prototypes-par-l’age",
    "horizon": "moyen",
    "titre": "2026-11-10 — Relecture de contenu des 81 prototypes par l’agent",
-   "resume": "Signal : « la relecture c’est toi qui doit la faire ».",
+   "resume": "Sujet traité : La réponse précédente et docs/rd/plan-complet-rd-innovation-prospective.md présentaient à tort les 81 prototypes comme une porte de relecture…",
    "source": "docs/rd/journal.md",
    "ligne": 290
   },
@@ -4339,7 +4347,7 @@
    "id": "moyen:journal:2026-11-11:les-89-adresses-de-source-encore-non-ouvertes,-t",
    "horizon": "moyen",
    "titre": "2026-11-11 — Les 89 adresses de source encore non ouvertes, tentées par l’agent",
-   "resume": "Signal : « continues ».",
+   "resume": "Sujet traité : La réponse du 10 novembre 2026 annonçait, sans la renvoyer à la personne, la poursuite de la relecture de contenu sur les 89 adresses uniques…",
    "source": "docs/rd/journal.md",
    "ligne": 280
   },
@@ -4347,7 +4355,7 @@
    "id": "moyen:journal:2026-11-11:l’accueil-ne-representait-pas-l’association-:-re",
    "horizon": "moyen",
    "titre": "2026-11-11 — L’accueil ne représentait pas l’association : réécriture d’après les statuts, lus en entier",
-   "resume": "Signal : « moi perso, [l’ouverture citée mot pour mot, du H1 « Apprendre, vérifier et débattre des sujets qui nous concernent » jusqu’aux boutons] ça ne…",
+   "resume": "Sujet traité : l’ouverture de l’accueil ne représentait pas l’association ; les statuts ont été relus et une formulation conforme a été écrite.",
    "source": "docs/rd/journal.md",
    "ligne": 216
   },
@@ -4355,7 +4363,7 @@
    "id": "moyen:journal:2026-11-11:plan-complet-du-projet-:-couverture-fichier-par-",
    "horizon": "moyen",
    "titre": "2026-11-11 — Plan complet du projet : couverture fichier par fichier et 4 cartes de cadrage",
-   "resume": "Signal : « continues et fais toute la R et D, l’innovation et la prospective, avec un plan complet sur l’ensemble du projet ».",
+   "resume": "Sujet traité : Le plan de R&D existant couvrait 19 initiatives, sept chantiers et cinq horizons, mais pas la totalité de l’arbre ; quatre sujets du…",
    "source": "docs/rd/journal.md",
    "ligne": 250
   },
@@ -4363,7 +4371,7 @@
    "id": "moyen:journal:2026-11-11:plan-complet-du-site,-audit-des-redondances-et-a",
    "horizon": "moyen",
    "titre": "2026-11-11 — Plan complet du site, audit des redondances et accueil refondu en une seule passe",
-   "resume": "Signal : « faire le plan complet du site, vérifier toutes les redondances surtout sur la page d’accueil car en faisant la lecture je suis rendu compte que les…",
+   "resume": "Sujet traité : Le besoin observé par la personne porte sur les reprises de contenu ; l’agent porte la relecture de contenu et la vérification des sources.",
    "source": "docs/rd/journal.md",
    "ligne": 240
   },
@@ -4371,7 +4379,7 @@
    "id": "moyen:journal:2026-11-11:publication-demandee-:-le-lot-site-est-pousse-et",
    "horizon": "moyen",
    "titre": "2026-11-11 — Publication demandée : le lot site est poussé et proposé en fusion vers `main`",
-   "resume": "Signal : « pousses et fusionnes que je vois directement sur le site ».",
+   "resume": "Sujet traité : C’est la première demande explicite de publication de cette session : jusque-là chaque lot restait dans l’arbre de travail, sans commit ni…",
    "source": "docs/rd/journal.md",
    "ligne": 230
   },
@@ -4379,7 +4387,7 @@
    "id": "moyen:journal:2026-11-11:seconde-passe-:-les-6-adresses-sans-contenu-repr",
    "horizon": "moyen",
    "titre": "2026-11-11 — Seconde passe : les 6 adresses sans contenu reprises par l’agent",
-   "resume": "Signal : « continues », après la livraison de la passe des 89 adresses.",
+   "resume": "Sujet traité : , après la livraison de la passe des 89 adresses.",
    "source": "docs/rd/journal.md",
    "ligne": 270
   },
@@ -4387,7 +4395,7 @@
    "id": "moyen:journal:2026-11-11:troisieme-passe-:-accueil-ign-retente-et-service",
    "horizon": "moyen",
    "titre": "2026-11-11 — Troisième passe : accueil IGN retenté et services officiels de l’IGN lus",
-   "resume": "Signal : « continues », après la livraison du complément.",
+   "resume": "Sujet traité : , après la livraison du complément.",
    "source": "docs/rd/journal.md",
    "ligne": 260
   },
@@ -4395,7 +4403,7 @@
    "id": "moyen:journal:2026-11-12:accessibilite-:-trois-modules-pour-les-personnes",
    "horizon": "moyen",
    "titre": "2026-11-12 — Accessibilité : trois modules pour les personnes handicapées, écrits ici",
-   "resume": "Signal : « Vois pour intégrer les modules inspiré de \"lisio\" si c’est pas libre de droit pour la partie PH, pour exemple le site internet de l’Isère…",
+   "resume": "Sujet traité : La demande nomme donc deux choses : des modules pour les personnes handicapées, et une condition de droits.",
    "source": "docs/rd/journal.md",
    "ligne": 174
   },
@@ -4403,7 +4411,7 @@
    "id": "moyen:journal:2026-11-12:declarer-une-fraude-:-la-partie-qui-manquait-a-l",
    "horizon": "moyen",
    "titre": "2026-11-12 — Déclarer une fraude : la partie qui manquait à la section #fraudes-ia",
-   "resume": "Signal : « continues et vois l’optimisation et l’information et le sourcing sur les fraudes et comment les éviter et surtout les déclarer ».",
+   "resume": "Sujet traité : L’inventaire a montré que la prévention et le signalement existaient déjà : six cartes de mécanismes, quatre réflexes, cinq fiches, une…",
    "source": "docs/rd/journal.md",
    "ligne": 190
   },
@@ -4411,7 +4419,7 @@
    "id": "moyen:journal:2026-11-12:le-faux-positif-de-la-sonde-d’affichage-est-corr",
    "horizon": "moyen",
    "titre": "2026-11-12 — Le faux positif de la sonde d’affichage est corrigé, et son filtre a enfin un banc",
-   "resume": "Signal : « reprends ».",
+   "resume": "Sujet traité : La session précédente avait laissé deux suites ouvertes dans [releve-affichages-2026-11-06.md](releve-affichages-2026-11-06.md) § 4.1 et § 4.2,…",
    "source": "docs/rd/journal.md",
    "ligne": 204
   },
@@ -4467,7 +4475,7 @@
    "id": "moyen:journal:2026-11-14:la-page-entre-au-menu,-et-devient-une-porte-d’ac",
    "horizon": "moyen",
    "titre": "2026-11-14 — La page entre au menu, et devient une porte d’accueil",
-   "resume": "Demande reprise : « il faut l’intégrer dans le menu du site et aussi dans les contenus ».",
+   "resume": "Point traité : Suite de la session, sans nouvelle consigne de contenu à relever.",
    "source": "docs/rd/journal.md",
    "ligne": 55
   },
@@ -4475,7 +4483,7 @@
    "id": "moyen:journal:2026-11-14:le-cout-de-la-vie-n’existe-pas-comme-donnee-:-la",
    "horizon": "moyen",
    "titre": "2026-11-14 — Le coût de la vie n’existe pas comme donnée : la carte montre ce qui est mesuré, et nomme le reste",
-   "resume": "Demande reprise : « un simulateur qui affiche les vrais coûts de la vie avec une vraie carte de la France sur laquelle on peut zoomer et arriver jusqu’à la…",
+   "resume": "Point traité : , avec des données libres accessibles et vérifiées.",
    "source": "docs/rd/journal.md",
    "ligne": 87
   },
@@ -4483,7 +4491,7 @@
    "id": "moyen:journal:2026-11-14:les-autres-postes-d’un-budget-:-le-carburant-est",
    "horizon": "moyen",
    "titre": "2026-11-14 — Les autres postes d’un budget : le carburant est mesuré, le reste est nommé",
-   "resume": "Demande reprise : « il faut afficher les coûts pour toutes les catégories que tu pourras obtenir gratuitement » — salaires, loyers, locations, biens de…",
+   "resume": "Point traité : salaires, loyers, locations, biens de consommation, carburants, assurances, sports, loisirs, sorties, transports, travail, coût du travail.",
    "source": "docs/rd/journal.md",
    "ligne": 76
   },
@@ -4491,7 +4499,7 @@
    "id": "moyen:journal:2026-11-14:les-loyers-entrent,-a-la-maille-ou-ils-existent",
    "horizon": "moyen",
    "titre": "2026-11-14 — Les loyers entrent, à la maille où ils existent",
-   "resume": "Demande reprise : le poste « loyers » de la demande élargie, celui qui était resté « identifiée, non collectée ».",
+   "resume": "Point traité : le poste « loyers » de la demande élargie, celui qui était resté « identifiée, non collectée ».",
    "source": "docs/rd/journal.md",
    "ligne": 40
   },
@@ -4499,7 +4507,7 @@
    "id": "moyen:journal:2026-11-15:la-carte-cherche-une-ville,-et-zoome-jusqu’a-ell",
    "horizon": "moyen",
    "titre": "2026-11-15 — La carte cherche une ville, et zoome jusqu’à elle",
-   "resume": "Demande reprise : « assure le fonctionnement de la recherche par ville, et le zoom jusqu’à la ville ».",
+   "resume": "Point traité : Suite de la session, sans nouvelle consigne de contenu à relever.",
    "source": "docs/rd/journal.md",
    "ligne": 14
   },
@@ -4507,7 +4515,7 @@
    "id": "moyen:journal:2026-11-15:les-loyers-reels-entrent,-et-la-collecte-cesse-d",
    "horizon": "moyen",
    "titre": "2026-11-15 — Les loyers réels entrent, et la collecte cesse de mourir en silence",
-   "resume": "Demande reprise : le poste « loyers », affiché à la maille où la source le publie.",
+   "resume": "Point traité : le poste « loyers », affiché à la maille où la source le publie.",
    "source": "docs/rd/journal.md",
    "ligne": 27
   },
@@ -4515,7 +4523,7 @@
    "id": "moyen:journal:2026-11-16:le-calculateur-de-surface-confondait-des-euros-p",
    "horizon": "moyen",
    "titre": "2026-11-16 — Le calculateur de surface confondait des euros par mois et des euros tout court",
-   "resume": "Demande reprise : « tu as merdé sur » le bloc « Combien de m² votre budget permet-il d’acheter ici ?",
+   "resume": "Point traité : le bloc « Combien de m² votre budget permet-il d’acheter ici ?",
    "source": "docs/rd/journal.md",
    "ligne": 5
   }
@@ -4523,7 +4531,7 @@
  "compte": {
   "court": 11,
   "moyen": 466,
-  "long": 68
+  "long": 69
  },
- "poids_corpus": 2452767
+ "poids_corpus": 2452903
 }

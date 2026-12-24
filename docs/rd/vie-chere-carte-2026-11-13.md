@@ -5,13 +5,11 @@ relecture humaine, aucun essai avec des personnes, aucune expertise économique
 ou statistique. Les chiffres cités ici sont ceux des sources consultées le
 13 novembre 2026 ; ils ne sont pas des résultats de calcul du site.
 
-## 1. La demande, reformulée sans la trahir
+## 1. La demande, reformulée
 
-« Un simulateur qui affiche les vrais coûts de la vie avec une vraie carte de la
-France sur laquelle on peut zoomer et arriver jusqu’à la ville. »
+Un simulateur affichant les coûts réels de la vie, avec une vraie carte de la France sur laquelle on peut zoomer et arriver jusqu’à la ville.
 
-Trois exigences se cachent dans cette phrase, et elles ne se résolvent pas de la
-même façon :
+Trois exigences se cachent dans cette demande, et elles ne se résolvent pas de la même façon :
 
 1. **Une carte réelle**, qu’on agrandit du pays au département, puis à la ville.
 2. **Des coûts réels**, c’est-à-dire mesurés par un organisme public, datés,
@@ -310,8 +308,7 @@ qu’un ménage trouvera. La page le dit.
 
 ## 6 sexies. Chercher une ville, et zoomer jusqu’à elle
 
-Le 15 novembre 2026, la question posée était simple : « assure le
-fonctionnement de la recherche par ville, et le zoom jusqu’à la ville ». La
+Le 15 novembre 2026, la question posée portait sur le fonctionnement de la recherche par ville et sur le zoom jusqu’à la ville. La
 réponse honnête a été de mesurer, pas de promettre : trois choses ne
 fonctionnaient pas, et aucune ne se voyait dans les chiffres.
 

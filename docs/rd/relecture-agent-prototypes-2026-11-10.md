@@ -7,7 +7,7 @@
 
 ## 1. Le cadrage corrigé
 
-La consigne du 10 novembre 2026 est « la relecture c’est toi qui doit la faire ». Elle rejoint la règle déjà écrite dans `docs/protocole-editorial.md` (§ « Relecture par agent », 7 novembre) et dans `docs/rd/relecture-automatique.md` : **la lecture du contenu et la vérification des sources appartiennent à l’agent**, la personne garde le contrôle du rendu à l’œil — placement, style, construction — et n’a aucun registre à lire pour valider. La réponse précédente et `docs/rd/plan-complet-rd-innovation-prospective.md` présentaient à tort cette lecture comme une porte humaine à ouvrir ; le plan est corrigé dans ce lot.
+La consigne du 10 novembre 2026 charge l’agent de la relecture de contenu. Elle rejoint la règle déjà écrite dans `docs/protocole-editorial.md` (§ « Relecture par agent », 7 novembre) et dans `docs/rd/relecture-automatique.md` : **la lecture du contenu et la vérification des sources appartiennent à l’agent**, la personne garde le contrôle du rendu à l’œil — placement, style, construction — et n’a aucun registre à lire pour valider. La réponse précédente et `docs/rd/plan-complet-rd-innovation-prospective.md` présentaient à tort cette lecture comme une porte humaine à ouvrir ; le plan est corrigé dans ce lot.
 
 Ne pas confondre avec les portes distinctes qui restent ouvertes : expertise compétente du domaine, avis juridique, essai avec des personnes, décision associative, validation visuelle. Ce ne sont pas des lectures de milliers de lignes confiées à la personne, ce sont des actes que le dépôt ne peut pas fabriquer. Aucune n’est franchie ici.
 

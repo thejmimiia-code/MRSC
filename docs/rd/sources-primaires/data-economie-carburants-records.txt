@@ -1,0 +1,8 @@
+id = data-economie-carburants-records
+url = https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/prix-des-carburants-en-france-flux-instantane-v2/records
+date = 2026-12-24
+empreinte = 3672a854ba282b89b2eb918f7a4a2d781810175c1811bc6054518a2ce40ab920
+---
+Réponse de l’API Opendatasoft du jeu « prix-des-carburants-en-france-flux-instantane-v2 » au 24 décembre 2026, appel limité à trois lignes (`limit=3`, champs `code_departement,gazole_prix`) : `{"total_count": 9853, "results": [{"code_departement": "01", "gazole_prix": 1.839}, {"code_departement": "01", "gazole_prix": 1.839}, {"code_departement": "01", "gazole_prix": 2.07}]}`.
+
+C’est cette adresse « records » que la page « Coût de la vie » et son relais (`api/carburants-live.py`) interrogent à chaque affichage, par pages de 1 000 lignes en suivant `total_count` annoncé par la source. Un appel limité à trois lignes prouve la forme de la réponse et le total annoncé, pas la pagination complète ni l’en-tête CORS attendu par le navigateur.

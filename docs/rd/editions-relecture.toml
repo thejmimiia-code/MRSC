@@ -862,7 +862,7 @@ empreinte_apres = "b0e31222e57e20b943dff48a7af006560ab34b105637ea625b10039d335db
 nature = "mesure-interne"
 sources = []
 mesures = ["docs/rd/relecture-agent-prototypes.toml", "docs/rd/relecture-agent-prototypes-2026-11-10.md", "docs/apprentissage/catalogue.toml", "outils/relecture-agent-prototypes.py"]
-constat = "Relecture de contenu du lot du 10 novembre 2026 : la consigne « la relecture c’est toi qui doit la faire » a été appliquée aux 81 prototypes ; 11 champs lus par fiche, 17 pages de source ouvertes, 20 égalités simples recalculées sans écart, 40 constats à trancher, 89 adresses uniques non ouvertes. Plan, note de méthode, grille, journal, avancées, inventaire et mémoire ÉVA amendés pour ne plus renvoyer la lecture à la personne ; registre humain laissé vide, aucun statut promu."
+constat = "Relecture de contenu du lot du 10 novembre 2026 : la consigne chargeant l’agent de la relecture de contenu a été appliquée aux 81 prototypes ; 11 champs lus par fiche, 17 pages de source ouvertes, 20 égalités simples recalculées sans écart, 40 constats à trancher, 89 adresses uniques non ouvertes. Plan, note de méthode, grille, journal, avancées, inventaire et mémoire ÉVA amendés pour ne plus renvoyer la lecture à la personne ; registre humain laissé vide, aucun statut promu."
 limite = "Cette relecture ne couvre ni l’expertise compétente sur 14 fiches sensibles, ni un avis juridique, ni un essai avec des personnes, ni la validation du rendu à l’œil, ni les 89 adresses de source non ouvertes, ni la vérité du monde. Elle ne promeut aucun statut éditorial, n’écrit pas dans docs/apprentissage/relectures.toml et ne déclare aucune validation humaine. Les chiffres sont un instantané du 10 novembre 2026."
 
 [[edition]]
@@ -874,7 +874,7 @@ empreinte_apres = "16516c3c290bce71c9796888be125257c9dace2e72d2140e619a52fdf3788
 nature = "mesure-interne"
 sources = []
 mesures = ["docs/rd/relecture-agent-prototypes.toml", "docs/rd/relecture-agent-prototypes-2026-11-10.md", "docs/apprentissage/catalogue.toml", "outils/relecture-agent-prototypes.py"]
-constat = "Relecture de contenu du lot du 10 novembre 2026 : la consigne « la relecture c’est toi qui doit la faire » a été appliquée aux 81 prototypes ; 11 champs lus par fiche, 17 pages de source ouvertes, 20 égalités simples recalculées sans écart, 40 constats à trancher, 89 adresses uniques non ouvertes. Plan, note de méthode, grille, journal, avancées, inventaire et mémoire ÉVA amendés pour ne plus renvoyer la lecture à la personne ; registre humain laissé vide, aucun statut promu."
+constat = "Relecture de contenu du lot du 10 novembre 2026 : la consigne chargeant l’agent de la relecture de contenu a été appliquée aux 81 prototypes ; 11 champs lus par fiche, 17 pages de source ouvertes, 20 égalités simples recalculées sans écart, 40 constats à trancher, 89 adresses uniques non ouvertes. Plan, note de méthode, grille, journal, avancées, inventaire et mémoire ÉVA amendés pour ne plus renvoyer la lecture à la personne ; registre humain laissé vide, aucun statut promu."
 limite = "Cette relecture ne couvre ni l’expertise compétente sur 14 fiches sensibles, ni un avis juridique, ni un essai avec des personnes, ni la validation du rendu à l’œil, ni les 89 adresses de source non ouvertes, ni la vérité du monde. Elle ne promeut aucun statut éditorial, n’écrit pas dans docs/apprentissage/relectures.toml et ne déclare aucune validation humaine. Les chiffres sont un instantané du 10 novembre 2026."
 
 [[edition]]
@@ -886,7 +886,7 @@ empreinte_apres = "53d93f0ed5eb941b0d4e6e23628b65d7c352da5396fe5b75a4ed4ae5a9653
 nature = "mesure-interne"
 sources = []
 mesures = ["docs/rd/relecture-agent-prototypes.toml", "docs/rd/relecture-agent-prototypes-2026-11-10.md", "docs/apprentissage/catalogue.toml", "outils/relecture-agent-prototypes.py"]
-constat = "Relecture de contenu du lot du 10 novembre 2026 : la consigne « la relecture c’est toi qui doit la faire » a été appliquée aux 81 prototypes ; 11 champs lus par fiche, 17 pages de source ouvertes, 20 égalités simples recalculées sans écart, 40 constats à trancher, 89 adresses uniques non ouvertes. Plan, note de méthode, grille, journal, avancées, inventaire et mémoire ÉVA amendés pour ne plus renvoyer la lecture à la personne ; registre humain laissé vide, aucun statut promu."
+constat = "Relecture de contenu du lot du 10 novembre 2026 : la consigne chargeant l’agent de la relecture de contenu a été appliquée aux 81 prototypes ; 11 champs lus par fiche, 17 pages de source ouvertes, 20 égalités simples recalculées sans écart, 40 constats à trancher, 89 adresses uniques non ouvertes. Plan, note de méthode, grille, journal, avancées, inventaire et mémoire ÉVA amendés pour ne plus renvoyer la lecture à la personne ; registre humain laissé vide, aucun statut promu."
 limite = "Cette relecture ne couvre ni l’expertise compétente sur 14 fiches sensibles, ni un avis juridique, ni un essai avec des personnes, ni la validation du rendu à l’œil, ni les 89 adresses de source non ouvertes, ni la vérité du monde. Elle ne promeut aucun statut éditorial, n’écrit pas dans docs/apprentissage/relectures.toml et ne déclare aucune validation humaine. Les chiffres sont un instantané du 10 novembre 2026."
 
 [[edition]]
@@ -898,7 +898,7 @@ empreinte_apres = "be2d66196a297e487f8b487fee1db767743830c0d3621beed37e6c8467e39
 nature = "mesure-interne"
 sources = []
 mesures = ["docs/rd/relecture-agent-prototypes.toml", "docs/rd/relecture-agent-prototypes-2026-11-10.md", "docs/apprentissage/catalogue.toml", "outils/relecture-agent-prototypes.py"]
-constat = "Relecture de contenu du lot du 10 novembre 2026 : la consigne « la relecture c’est toi qui doit la faire » a été appliquée aux 81 prototypes ; 11 champs lus par fiche, 17 pages de source ouvertes, 20 égalités simples recalculées sans écart, 40 constats à trancher, 89 adresses uniques non ouvertes. Plan, note de méthode, grille, journal, avancées, inventaire et mémoire ÉVA amendés pour ne plus renvoyer la lecture à la personne ; registre humain laissé vide, aucun statut promu."
+constat = "Relecture de contenu du lot du 10 novembre 2026 : la consigne chargeant l’agent de la relecture de contenu a été appliquée aux 81 prototypes ; 11 champs lus par fiche, 17 pages de source ouvertes, 20 égalités simples recalculées sans écart, 40 constats à trancher, 89 adresses uniques non ouvertes. Plan, note de méthode, grille, journal, avancées, inventaire et mémoire ÉVA amendés pour ne plus renvoyer la lecture à la personne ; registre humain laissé vide, aucun statut promu."
 limite = "Cette relecture ne couvre ni l’expertise compétente sur 14 fiches sensibles, ni un avis juridique, ni un essai avec des personnes, ni la validation du rendu à l’œil, ni les 89 adresses de source non ouvertes, ni la vérité du monde. Elle ne promeut aucun statut éditorial, n’écrit pas dans docs/apprentissage/relectures.toml et ne déclare aucune validation humaine. Les chiffres sont un instantané du 10 novembre 2026."
 
 [[edition]]
@@ -910,7 +910,7 @@ empreinte_apres = "aaee9c90c187fa8391c30e9f4da560819bccb1f311f3ce419318b0ac9985c
 nature = "mesure-interne"
 sources = []
 mesures = ["docs/rd/relecture-agent-prototypes.toml", "docs/rd/relecture-agent-prototypes-2026-11-10.md", "docs/apprentissage/catalogue.toml", "outils/relecture-agent-prototypes.py"]
-constat = "Relecture de contenu du lot du 10 novembre 2026 : la consigne « la relecture c’est toi qui doit la faire » a été appliquée aux 81 prototypes ; 11 champs lus par fiche, 17 pages de source ouvertes, 20 égalités simples recalculées sans écart, 40 constats à trancher, 89 adresses uniques non ouvertes. Plan, note de méthode, grille, journal, avancées, inventaire et mémoire ÉVA amendés pour ne plus renvoyer la lecture à la personne ; registre humain laissé vide, aucun statut promu."
+constat = "Relecture de contenu du lot du 10 novembre 2026 : la consigne chargeant l’agent de la relecture de contenu a été appliquée aux 81 prototypes ; 11 champs lus par fiche, 17 pages de source ouvertes, 20 égalités simples recalculées sans écart, 40 constats à trancher, 89 adresses uniques non ouvertes. Plan, note de méthode, grille, journal, avancées, inventaire et mémoire ÉVA amendés pour ne plus renvoyer la lecture à la personne ; registre humain laissé vide, aucun statut promu."
 limite = "Cette relecture ne couvre ni l’expertise compétente sur 14 fiches sensibles, ni un avis juridique, ni un essai avec des personnes, ni la validation du rendu à l’œil, ni les 89 adresses de source non ouvertes, ni la vérité du monde. Elle ne promeut aucun statut éditorial, n’écrit pas dans docs/apprentissage/relectures.toml et ne déclare aucune validation humaine. Les chiffres sont un instantané du 10 novembre 2026."
 
 [[edition]]
@@ -922,7 +922,7 @@ empreinte_apres = "650e51e43a779d7a407ecf11de587383b7d787202119be17933dae0d1b4df
 nature = "mesure-interne"
 sources = []
 mesures = ["docs/rd/relecture-agent-prototypes.toml", "docs/rd/relecture-agent-prototypes-2026-11-10.md", "docs/apprentissage/catalogue.toml", "outils/relecture-agent-prototypes.py"]
-constat = "Relecture de contenu du lot du 10 novembre 2026 : la consigne « la relecture c’est toi qui doit la faire » a été appliquée aux 81 prototypes ; 11 champs lus par fiche, 17 pages de source ouvertes, 20 égalités simples recalculées sans écart, 40 constats à trancher, 89 adresses uniques non ouvertes. Plan, note de méthode, grille, journal, avancées, inventaire et mémoire ÉVA amendés pour ne plus renvoyer la lecture à la personne ; registre humain laissé vide, aucun statut promu."
+constat = "Relecture de contenu du lot du 10 novembre 2026 : la consigne chargeant l’agent de la relecture de contenu a été appliquée aux 81 prototypes ; 11 champs lus par fiche, 17 pages de source ouvertes, 20 égalités simples recalculées sans écart, 40 constats à trancher, 89 adresses uniques non ouvertes. Plan, note de méthode, grille, journal, avancées, inventaire et mémoire ÉVA amendés pour ne plus renvoyer la lecture à la personne ; registre humain laissé vide, aucun statut promu."
 limite = "Cette relecture ne couvre ni l’expertise compétente sur 14 fiches sensibles, ni un avis juridique, ni un essai avec des personnes, ni la validation du rendu à l’œil, ni les 89 adresses de source non ouvertes, ni la vérité du monde. Elle ne promeut aucun statut éditorial, n’écrit pas dans docs/apprentissage/relectures.toml et ne déclare aucune validation humaine. Les chiffres sont un instantané du 10 novembre 2026."
 
 [[edition]]
@@ -934,7 +934,7 @@ empreinte_apres = "410e5473dd456e4674ecaad59d7b3d0b7fe520e109c84a886134808793344
 nature = "mesure-interne"
 sources = []
 mesures = ["docs/rd/relecture-agent-prototypes.toml", "docs/rd/relecture-agent-prototypes-2026-11-10.md", "docs/apprentissage/catalogue.toml", "outils/relecture-agent-prototypes.py"]
-constat = "Relecture de contenu du lot du 10 novembre 2026 : la consigne « la relecture c’est toi qui doit la faire » a été appliquée aux 81 prototypes ; 11 champs lus par fiche, 17 pages de source ouvertes, 20 égalités simples recalculées sans écart, 40 constats à trancher, 89 adresses uniques non ouvertes. Plan, note de méthode, grille, journal, avancées, inventaire et mémoire ÉVA amendés pour ne plus renvoyer la lecture à la personne ; registre humain laissé vide, aucun statut promu."
+constat = "Relecture de contenu du lot du 10 novembre 2026 : la consigne chargeant l’agent de la relecture de contenu a été appliquée aux 81 prototypes ; 11 champs lus par fiche, 17 pages de source ouvertes, 20 égalités simples recalculées sans écart, 40 constats à trancher, 89 adresses uniques non ouvertes. Plan, note de méthode, grille, journal, avancées, inventaire et mémoire ÉVA amendés pour ne plus renvoyer la lecture à la personne ; registre humain laissé vide, aucun statut promu."
 limite = "Cette relecture ne couvre ni l’expertise compétente sur 14 fiches sensibles, ni un avis juridique, ni un essai avec des personnes, ni la validation du rendu à l’œil, ni les 89 adresses de source non ouvertes, ni la vérité du monde. Elle ne promeut aucun statut éditorial, n’écrit pas dans docs/apprentissage/relectures.toml et ne déclare aucune validation humaine. Les chiffres sont un instantané du 10 novembre 2026."
 
 [[edition]]
@@ -946,7 +946,7 @@ empreinte_apres = "9e5222da961bf98a839b80dc27f4d4a13ff075392e9b590c1aaa9b708ce59
 nature = "mesure-interne"
 sources = []
 mesures = ["docs/rd/relecture-agent-prototypes.toml", "docs/rd/relecture-agent-prototypes-2026-11-10.md", "docs/apprentissage/catalogue.toml", "outils/relecture-agent-prototypes.py"]
-constat = "Relecture de contenu du lot du 10 novembre 2026 : la consigne « la relecture c’est toi qui doit la faire » a été appliquée aux 81 prototypes ; 11 champs lus par fiche, 17 pages de source ouvertes, 20 égalités simples recalculées sans écart, 40 constats à trancher, 89 adresses uniques non ouvertes. Plan, note de méthode, grille, journal, avancées, inventaire et mémoire ÉVA amendés pour ne plus renvoyer la lecture à la personne ; registre humain laissé vide, aucun statut promu."
+constat = "Relecture de contenu du lot du 10 novembre 2026 : la consigne chargeant l’agent de la relecture de contenu a été appliquée aux 81 prototypes ; 11 champs lus par fiche, 17 pages de source ouvertes, 20 égalités simples recalculées sans écart, 40 constats à trancher, 89 adresses uniques non ouvertes. Plan, note de méthode, grille, journal, avancées, inventaire et mémoire ÉVA amendés pour ne plus renvoyer la lecture à la personne ; registre humain laissé vide, aucun statut promu."
 limite = "Cette relecture ne couvre ni l’expertise compétente sur 14 fiches sensibles, ni un avis juridique, ni un essai avec des personnes, ni la validation du rendu à l’œil, ni les 89 adresses de source non ouvertes, ni la vérité du monde. Elle ne promeut aucun statut éditorial, n’écrit pas dans docs/apprentissage/relectures.toml et ne déclare aucune validation humaine. Les chiffres sont un instantané du 10 novembre 2026."
 
 [[edition]]
@@ -958,7 +958,7 @@ empreinte_apres = "a61db651694077c423d93b86395305691e0e9b91747a59f370960285e1338
 nature = "mesure-interne"
 sources = []
 mesures = ["docs/rd/relecture-agent-prototypes.toml", "docs/rd/relecture-agent-prototypes-2026-11-10.md", "docs/apprentissage/catalogue.toml", "outils/relecture-agent-prototypes.py"]
-constat = "Relecture de contenu du lot du 10 novembre 2026 : la consigne « la relecture c’est toi qui doit la faire » a été appliquée aux 81 prototypes ; 11 champs lus par fiche, 17 pages de source ouvertes, 20 égalités simples recalculées sans écart, 40 constats à trancher, 89 adresses uniques non ouvertes. Plan, note de méthode, grille, journal, avancées, inventaire et mémoire ÉVA amendés pour ne plus renvoyer la lecture à la personne ; registre humain laissé vide, aucun statut promu."
+constat = "Relecture de contenu du lot du 10 novembre 2026 : la consigne chargeant l’agent de la relecture de contenu a été appliquée aux 81 prototypes ; 11 champs lus par fiche, 17 pages de source ouvertes, 20 égalités simples recalculées sans écart, 40 constats à trancher, 89 adresses uniques non ouvertes. Plan, note de méthode, grille, journal, avancées, inventaire et mémoire ÉVA amendés pour ne plus renvoyer la lecture à la personne ; registre humain laissé vide, aucun statut promu."
 limite = "Cette relecture ne couvre ni l’expertise compétente sur 14 fiches sensibles, ni un avis juridique, ni un essai avec des personnes, ni la validation du rendu à l’œil, ni les 89 adresses de source non ouvertes, ni la vérité du monde. Elle ne promeut aucun statut éditorial, n’écrit pas dans docs/apprentissage/relectures.toml et ne déclare aucune validation humaine. Les chiffres sont un instantané du 10 novembre 2026."
 
 [[edition]]
@@ -970,7 +970,7 @@ empreinte_apres = "2bb3b3f782345276b15729e254754bf1df65ab825e845c1b7e5f55458050a
 nature = "mesure-interne"
 sources = []
 mesures = ["docs/rd/relecture-agent-prototypes.toml", "docs/rd/relecture-agent-prototypes-2026-11-10.md", "docs/apprentissage/catalogue.toml", "outils/relecture-agent-prototypes.py"]
-constat = "Relecture de contenu du lot du 10 novembre 2026 : la consigne « la relecture c’est toi qui doit la faire » a été appliquée aux 81 prototypes ; 11 champs lus par fiche, 17 pages de source ouvertes, 20 égalités simples recalculées sans écart, 40 constats à trancher, 89 adresses uniques non ouvertes. Plan, note de méthode, grille, journal, avancées, inventaire et mémoire ÉVA amendés pour ne plus renvoyer la lecture à la personne ; registre humain laissé vide, aucun statut promu."
+constat = "Relecture de contenu du lot du 10 novembre 2026 : la consigne chargeant l’agent de la relecture de contenu a été appliquée aux 81 prototypes ; 11 champs lus par fiche, 17 pages de source ouvertes, 20 égalités simples recalculées sans écart, 40 constats à trancher, 89 adresses uniques non ouvertes. Plan, note de méthode, grille, journal, avancées, inventaire et mémoire ÉVA amendés pour ne plus renvoyer la lecture à la personne ; registre humain laissé vide, aucun statut promu."
 limite = "Cette relecture ne couvre ni l’expertise compétente sur 14 fiches sensibles, ni un avis juridique, ni un essai avec des personnes, ni la validation du rendu à l’œil, ni les 89 adresses de source non ouvertes, ni la vérité du monde. Elle ne promeut aucun statut éditorial, n’écrit pas dans docs/apprentissage/relectures.toml et ne déclare aucune validation humaine. Les chiffres sont un instantané du 10 novembre 2026."
 
 [[edition]]
@@ -982,7 +982,7 @@ empreinte_apres = "944710891708b66eff1cb6f6dbd01dd0a25c4619eea6e9deefe50f14043d9
 nature = "mesure-interne"
 sources = []
 mesures = ["docs/rd/relecture-agent-prototypes.toml", "docs/rd/relecture-agent-prototypes-2026-11-10.md", "docs/apprentissage/catalogue.toml", "outils/relecture-agent-prototypes.py"]
-constat = "Relecture de contenu du lot du 10 novembre 2026 : la consigne « la relecture c’est toi qui doit la faire » a été appliquée aux 81 prototypes ; 11 champs lus par fiche, 17 pages de source ouvertes, 20 égalités simples recalculées sans écart, 40 constats à trancher, 89 adresses uniques non ouvertes. Plan, note de méthode, grille, journal, avancées, inventaire et mémoire ÉVA amendés pour ne plus renvoyer la lecture à la personne ; registre humain laissé vide, aucun statut promu."
+constat = "Relecture de contenu du lot du 10 novembre 2026 : la consigne chargeant l’agent de la relecture de contenu a été appliquée aux 81 prototypes ; 11 champs lus par fiche, 17 pages de source ouvertes, 20 égalités simples recalculées sans écart, 40 constats à trancher, 89 adresses uniques non ouvertes. Plan, note de méthode, grille, journal, avancées, inventaire et mémoire ÉVA amendés pour ne plus renvoyer la lecture à la personne ; registre humain laissé vide, aucun statut promu."
 limite = "Cette relecture ne couvre ni l’expertise compétente sur 14 fiches sensibles, ni un avis juridique, ni un essai avec des personnes, ni la validation du rendu à l’œil, ni les 89 adresses de source non ouvertes, ni la vérité du monde. Elle ne promeut aucun statut éditorial, n’écrit pas dans docs/apprentissage/relectures.toml et ne déclare aucune validation humaine. Les chiffres sont un instantané du 10 novembre 2026."
 
 [[edition]]
@@ -994,7 +994,7 @@ empreinte_apres = "404a444ecaf5eb3f45c6717df62aa6576fda1f341be90ecbf109a666434ab
 nature = "mesure-interne"
 sources = []
 mesures = ["docs/rd/relecture-agent-prototypes.toml", "docs/rd/relecture-agent-prototypes-2026-11-10.md", "docs/apprentissage/catalogue.toml", "outils/relecture-agent-prototypes.py"]
-constat = "Relecture de contenu du lot du 10 novembre 2026 : la consigne « la relecture c’est toi qui doit la faire » a été appliquée aux 81 prototypes ; 11 champs lus par fiche, 17 pages de source ouvertes, 20 égalités simples recalculées sans écart, 40 constats à trancher, 89 adresses uniques non ouvertes. Plan, note de méthode, grille, journal, avancées, inventaire et mémoire ÉVA amendés pour ne plus renvoyer la lecture à la personne ; registre humain laissé vide, aucun statut promu."
+constat = "Relecture de contenu du lot du 10 novembre 2026 : la consigne chargeant l’agent de la relecture de contenu a été appliquée aux 81 prototypes ; 11 champs lus par fiche, 17 pages de source ouvertes, 20 égalités simples recalculées sans écart, 40 constats à trancher, 89 adresses uniques non ouvertes. Plan, note de méthode, grille, journal, avancées, inventaire et mémoire ÉVA amendés pour ne plus renvoyer la lecture à la personne ; registre humain laissé vide, aucun statut promu."
 limite = "Cette relecture ne couvre ni l’expertise compétente sur 14 fiches sensibles, ni un avis juridique, ni un essai avec des personnes, ni la validation du rendu à l’œil, ni les 89 adresses de source non ouvertes, ni la vérité du monde. Elle ne promeut aucun statut éditorial, n’écrit pas dans docs/apprentissage/relectures.toml et ne déclare aucune validation humaine. Les chiffres sont un instantané du 10 novembre 2026."
 
 [[edition]]
@@ -1006,7 +1006,7 @@ empreinte_apres = "fd43da1e67d0b37ab23e3094ba9196d19e8189714e50c9e0e26d4a82f516a
 nature = "mesure-interne"
 sources = []
 mesures = ["docs/rd/relecture-agent-prototypes.toml", "docs/rd/relecture-agent-prototypes-2026-11-10.md", "docs/apprentissage/catalogue.toml", "outils/relecture-agent-prototypes.py"]
-constat = "Relecture de contenu du lot du 10 novembre 2026 : la consigne « la relecture c’est toi qui doit la faire » a été appliquée aux 81 prototypes ; 11 champs lus par fiche, 17 pages de source ouvertes, 20 égalités simples recalculées sans écart, 40 constats à trancher, 89 adresses uniques non ouvertes. Plan, note de méthode, grille, journal, avancées, inventaire et mémoire ÉVA amendés pour ne plus renvoyer la lecture à la personne ; registre humain laissé vide, aucun statut promu."
+constat = "Relecture de contenu du lot du 10 novembre 2026 : la consigne chargeant l’agent de la relecture de contenu a été appliquée aux 81 prototypes ; 11 champs lus par fiche, 17 pages de source ouvertes, 20 égalités simples recalculées sans écart, 40 constats à trancher, 89 adresses uniques non ouvertes. Plan, note de méthode, grille, journal, avancées, inventaire et mémoire ÉVA amendés pour ne plus renvoyer la lecture à la personne ; registre humain laissé vide, aucun statut promu."
 limite = "Cette relecture ne couvre ni l’expertise compétente sur 14 fiches sensibles, ni un avis juridique, ni un essai avec des personnes, ni la validation du rendu à l’œil, ni les 89 adresses de source non ouvertes, ni la vérité du monde. Elle ne promeut aucun statut éditorial, n’écrit pas dans docs/apprentissage/relectures.toml et ne déclare aucune validation humaine. Les chiffres sont un instantané du 10 novembre 2026."
 
 [[edition]]
@@ -1018,7 +1018,7 @@ empreinte_apres = "f83f147fde6650e716b7fe33b7fa8352a50a69c5f70d4d955413ad6a2d9a5
 nature = "mesure-interne"
 sources = []
 mesures = ["docs/rd/relecture-agent-prototypes.toml", "docs/rd/relecture-agent-prototypes-2026-11-10.md", "docs/apprentissage/catalogue.toml", "outils/relecture-agent-prototypes.py"]
-constat = "Relecture de contenu du lot du 10 novembre 2026 : la consigne « la relecture c’est toi qui doit la faire » a été appliquée aux 81 prototypes ; 11 champs lus par fiche, 17 pages de source ouvertes, 20 égalités simples recalculées sans écart, 40 constats à trancher, 89 adresses uniques non ouvertes. Plan, note de méthode, grille, journal, avancées, inventaire et mémoire ÉVA amendés pour ne plus renvoyer la lecture à la personne ; registre humain laissé vide, aucun statut promu."
+constat = "Relecture de contenu du lot du 10 novembre 2026 : la consigne chargeant l’agent de la relecture de contenu a été appliquée aux 81 prototypes ; 11 champs lus par fiche, 17 pages de source ouvertes, 20 égalités simples recalculées sans écart, 40 constats à trancher, 89 adresses uniques non ouvertes. Plan, note de méthode, grille, journal, avancées, inventaire et mémoire ÉVA amendés pour ne plus renvoyer la lecture à la personne ; registre humain laissé vide, aucun statut promu."
 limite = "Cette relecture ne couvre ni l’expertise compétente sur 14 fiches sensibles, ni un avis juridique, ni un essai avec des personnes, ni la validation du rendu à l’œil, ni les 89 adresses de source non ouvertes, ni la vérité du monde. Elle ne promeut aucun statut éditorial, n’écrit pas dans docs/apprentissage/relectures.toml et ne déclare aucune validation humaine. Les chiffres sont un instantané du 10 novembre 2026."
 
 [[edition]]
@@ -3963,7 +3963,7 @@ empreinte_apres = "13cf1dacf257d6812355f96579a6833b35add86a4fc10cbc020a510673bb0
 nature = "mesure-interne"
 sources = []
 mesures = ["outils/construire-avancees.py", "outils/memoire-eva.py", "outils/relire-contenus.py"]
-constat = "Relecture de la consignation de publication du lot statutaire : la chaîne réellement suivie est écrite dans le journal — commit sur la branche de session, poussage sur origin, demande de fusion vers main, contrôles attendus, fusion, puis lecture de l’état du run de publication et du déploiement sur l’API du dépôt — et la suite de la 111e avancée est alignée sur cette chaîne au lieu d’attendre une demande séparée. Les avancées sont régénérées à 111 entrées, la mémoire ÉVA à 512 entrées, 324 nœuds et 734 arêtes, puis toutes deux vérifiées. Aucun fait externe : la règle de publication citée est la demande verbatim de la personne à 18 h 55 UTC et les compteurs viennent des outils reproductibles cités en mesures."
+constat = "Relecture de la consignation de publication du lot statutaire : la chaîne réellement suivie est écrite dans le journal — commit sur la branche de session, poussage sur origin, demande de fusion vers main, contrôles attendus, fusion, puis lecture de l’état du run de publication et du déploiement sur l’API du dépôt — et la suite de la 111e avancée est alignée sur cette chaîne au lieu d’attendre une demande séparée. Les avancées sont régénérées à 111 entrées, la mémoire ÉVA à 512 entrées, 324 nœuds et 734 arêtes, puis toutes deux vérifiées. Aucun fait externe : la règle de publication citée est la consigne de publication consignée à 18 h 55 UTC et les compteurs viennent des outils reproductibles cités en mesures."
 limite = "Cette signature atteste une lecture d’agent et des exécutions locales reproductibles, pas une validation humaine du texte ou du rendu, ni une expertise, ni un avis juridique, ni une interprétation des statuts, ni un essai avec des personnes. Elle ne certifie ni la fusion ni le déploiement : leur état réel est lu après coup sur l’API du dépôt et rapporté. Elle ne prouve pas que la nouvelle ouverture plaît à l’œil sur téléphone, clavier, zoom ou lecteur d’écran, ne couvre ni www.ign.fr/ (HTTP 403) ni aucune date ultérieure, ne promeut aucun statut et n’écrit aucun registre humain."
 
 [[edition]]
@@ -3975,7 +3975,7 @@ empreinte_apres = "39456dfafef219e62683466b7bbd08335eb81de543689e9d46b6a6b6252f8
 nature = "mesure-interne"
 sources = []
 mesures = ["outils/construire-avancees.py", "outils/memoire-eva.py", "outils/relire-contenus.py"]
-constat = "Relecture de la consignation de publication du lot statutaire : la chaîne réellement suivie est écrite dans le journal — commit sur la branche de session, poussage sur origin, demande de fusion vers main, contrôles attendus, fusion, puis lecture de l’état du run de publication et du déploiement sur l’API du dépôt — et la suite de la 111e avancée est alignée sur cette chaîne au lieu d’attendre une demande séparée. Les avancées sont régénérées à 111 entrées, la mémoire ÉVA à 512 entrées, 324 nœuds et 734 arêtes, puis toutes deux vérifiées. Aucun fait externe : la règle de publication citée est la demande verbatim de la personne à 18 h 55 UTC et les compteurs viennent des outils reproductibles cités en mesures."
+constat = "Relecture de la consignation de publication du lot statutaire : la chaîne réellement suivie est écrite dans le journal — commit sur la branche de session, poussage sur origin, demande de fusion vers main, contrôles attendus, fusion, puis lecture de l’état du run de publication et du déploiement sur l’API du dépôt — et la suite de la 111e avancée est alignée sur cette chaîne au lieu d’attendre une demande séparée. Les avancées sont régénérées à 111 entrées, la mémoire ÉVA à 512 entrées, 324 nœuds et 734 arêtes, puis toutes deux vérifiées. Aucun fait externe : la règle de publication citée est la consigne de publication consignée à 18 h 55 UTC et les compteurs viennent des outils reproductibles cités en mesures."
 limite = "Cette signature atteste une lecture d’agent et des exécutions locales reproductibles, pas une validation humaine du texte ou du rendu, ni une expertise, ni un avis juridique, ni une interprétation des statuts, ni un essai avec des personnes. Elle ne certifie ni la fusion ni le déploiement : leur état réel est lu après coup sur l’API du dépôt et rapporté. Elle ne prouve pas que la nouvelle ouverture plaît à l’œil sur téléphone, clavier, zoom ou lecteur d’écran, ne couvre ni www.ign.fr/ (HTTP 403) ni aucune date ultérieure, ne promeut aucun statut et n’écrit aucun registre humain."
 
 [[edition]]
@@ -3987,7 +3987,7 @@ empreinte_apres = "c8194f7c046f8898015a3e10318339fa0861e3dcff08e1e9305a5bc660421
 nature = "mesure-interne"
 sources = []
 mesures = ["outils/construire-avancees.py", "outils/memoire-eva.py", "outils/relire-contenus.py"]
-constat = "Relecture de la consignation de publication du lot statutaire : la chaîne réellement suivie est écrite dans le journal — commit sur la branche de session, poussage sur origin, demande de fusion vers main, contrôles attendus, fusion, puis lecture de l’état du run de publication et du déploiement sur l’API du dépôt — et la suite de la 111e avancée est alignée sur cette chaîne au lieu d’attendre une demande séparée. Les avancées sont régénérées à 111 entrées, la mémoire ÉVA à 512 entrées, 324 nœuds et 734 arêtes, puis toutes deux vérifiées. Aucun fait externe : la règle de publication citée est la demande verbatim de la personne à 18 h 55 UTC et les compteurs viennent des outils reproductibles cités en mesures."
+constat = "Relecture de la consignation de publication du lot statutaire : la chaîne réellement suivie est écrite dans le journal — commit sur la branche de session, poussage sur origin, demande de fusion vers main, contrôles attendus, fusion, puis lecture de l’état du run de publication et du déploiement sur l’API du dépôt — et la suite de la 111e avancée est alignée sur cette chaîne au lieu d’attendre une demande séparée. Les avancées sont régénérées à 111 entrées, la mémoire ÉVA à 512 entrées, 324 nœuds et 734 arêtes, puis toutes deux vérifiées. Aucun fait externe : la règle de publication citée est la consigne de publication consignée à 18 h 55 UTC et les compteurs viennent des outils reproductibles cités en mesures."
 limite = "Cette signature atteste une lecture d’agent et des exécutions locales reproductibles, pas une validation humaine du texte ou du rendu, ni une expertise, ni un avis juridique, ni une interprétation des statuts, ni un essai avec des personnes. Elle ne certifie ni la fusion ni le déploiement : leur état réel est lu après coup sur l’API du dépôt et rapporté. Elle ne prouve pas que la nouvelle ouverture plaît à l’œil sur téléphone, clavier, zoom ou lecteur d’écran, ne couvre ni www.ign.fr/ (HTTP 403) ni aucune date ultérieure, ne promeut aucun statut et n’écrit aucun registre humain."
 
 [[edition]]
@@ -3999,7 +3999,7 @@ empreinte_apres = "466c69bc480148f1473195d2b989cfa4a8be13bd1abbd90905ea238456076
 nature = "mesure-interne"
 sources = []
 mesures = ["outils/construire-avancees.py", "outils/memoire-eva.py", "outils/relire-contenus.py"]
-constat = "Relecture de la consignation de publication du lot statutaire : la chaîne réellement suivie est écrite dans le journal — commit sur la branche de session, poussage sur origin, demande de fusion vers main, contrôles attendus, fusion, puis lecture de l’état du run de publication et du déploiement sur l’API du dépôt — et la suite de la 111e avancée est alignée sur cette chaîne au lieu d’attendre une demande séparée. Les avancées sont régénérées à 111 entrées, la mémoire ÉVA à 512 entrées, 324 nœuds et 734 arêtes, puis toutes deux vérifiées. Aucun fait externe : la règle de publication citée est la demande verbatim de la personne à 18 h 55 UTC et les compteurs viennent des outils reproductibles cités en mesures."
+constat = "Relecture de la consignation de publication du lot statutaire : la chaîne réellement suivie est écrite dans le journal — commit sur la branche de session, poussage sur origin, demande de fusion vers main, contrôles attendus, fusion, puis lecture de l’état du run de publication et du déploiement sur l’API du dépôt — et la suite de la 111e avancée est alignée sur cette chaîne au lieu d’attendre une demande séparée. Les avancées sont régénérées à 111 entrées, la mémoire ÉVA à 512 entrées, 324 nœuds et 734 arêtes, puis toutes deux vérifiées. Aucun fait externe : la règle de publication citée est la consigne de publication consignée à 18 h 55 UTC et les compteurs viennent des outils reproductibles cités en mesures."
 limite = "Cette signature atteste une lecture d’agent et des exécutions locales reproductibles, pas une validation humaine du texte ou du rendu, ni une expertise, ni un avis juridique, ni une interprétation des statuts, ni un essai avec des personnes. Elle ne certifie ni la fusion ni le déploiement : leur état réel est lu après coup sur l’API du dépôt et rapporté. Elle ne prouve pas que la nouvelle ouverture plaît à l’œil sur téléphone, clavier, zoom ou lecteur d’écran, ne couvre ni www.ign.fr/ (HTTP 403) ni aucune date ultérieure, ne promeut aucun statut et n’écrit aucun registre humain."
 
 [[edition]]
@@ -15111,3 +15111,435 @@ sources = []
 mesures = ["outils/memoire-eva.py", "outils/test_memoire_eva.py"]
 constat = "Régénération de l’index mémoire ÉVA après l’ajout de l’entrée de journal sur le correctif du calculateur : les entrées et ancres du journal correspondent maintenant à la source et les anciens repères de ligne sont recalculés."
 limite = "Index mécanique des documents du dépôt ; ce contrôle vérifie la cohérence et les temps de réponse de l’index, pas la qualité des conclusions ni la justesse d’une expertise."
+
+[[edition]]
+chemin = "docs/apprentissage/grille-relecture.md"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "9ed677281fa311763ba02c2721c46068698523b1094b33e03d6d4a3c31083172"
+empreinte_apres = "4a4e8477ff51d8207649f845168014638749fb1f07874473a3ce98dfb1c1fc34"
+nature = "proposition"
+sources = []
+mesures = []
+constat = "Relecture interne des citations attribuées à la personne dans le journal, le registre des avancées et les documents R&D cités : chaque propos verbatim a été remplacé par un résumé neutre de la demande ou du signalement, sans changer les mesures ni les décisions consignées ; aucun fait externe n’a été ajouté."
+limite = "Cette relecture ne couvre que les propos prêtés à la personne dans les fichiers listés ; elle ne vaut ni relecture éditoriale du fond des textes, ni validation humaine, ni vérification des sources primaires déjà consignées."
+
+[[edition]]
+chemin = "docs/rd-coherence-visuelle-editoriale.md"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "081d1167bf0e1d37f5888a290cf4650d8d168293e4425ff4d90456094a416923"
+empreinte_apres = "e30a5e181a80abfce6332a1ededa71586830b5591f3a86cbdf9ebdf7159696a4"
+nature = "proposition"
+sources = []
+mesures = []
+constat = "Relecture interne des citations attribuées à la personne dans le journal, le registre des avancées et les documents R&D cités : chaque propos verbatim a été remplacé par un résumé neutre de la demande ou du signalement, sans changer les mesures ni les décisions consignées ; aucun fait externe n’a été ajouté."
+limite = "Cette relecture ne couvre que les propos prêtés à la personne dans les fichiers listés ; elle ne vaut ni relecture éditoriale du fond des textes, ni validation humaine, ni vérification des sources primaires déjà consignées."
+
+[[edition]]
+chemin = "docs/rd/avancees.md"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "388ae892a4e9a59a4f5bbb6d0a463c0d6aa477143f6717b9aa34bf265d0b9e79"
+empreinte_apres = "89a200c9dc9cf07275147fe1dc1075755246d9e3aaa0d910938a7d3010fee26a"
+nature = "proposition"
+sources = []
+mesures = []
+constat = "Relecture interne des citations attribuées à la personne dans le journal, le registre des avancées et les documents R&D cités : chaque propos verbatim a été remplacé par un résumé neutre de la demande ou du signalement, sans changer les mesures ni les décisions consignées ; aucun fait externe n’a été ajouté."
+limite = "Cette relecture ne couvre que les propos prêtés à la personne dans les fichiers listés ; elle ne vaut ni relecture éditoriale du fond des textes, ni validation humaine, ni vérification des sources primaires déjà consignées."
+
+[[edition]]
+chemin = "docs/rd/avancees.toml"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "49d557f6224e65dd86ccb29c656c8774bb8bf24ee50721078840a42452a29abd"
+empreinte_apres = "232c6b1fae2a90c1003b6fc1a83aa2952fedcf371a0b2998ea43389ae7f20c99"
+nature = "proposition"
+sources = []
+mesures = []
+constat = "Relecture interne des citations attribuées à la personne dans le journal, le registre des avancées et les documents R&D cités : chaque propos verbatim a été remplacé par un résumé neutre de la demande ou du signalement, sans changer les mesures ni les décisions consignées ; aucun fait externe n’a été ajouté."
+limite = "Cette relecture ne couvre que les propos prêtés à la personne dans les fichiers listés ; elle ne vaut ni relecture éditoriale du fond des textes, ni validation humaine, ni vérification des sources primaires déjà consignées."
+
+[[edition]]
+chemin = "docs/rd/eva/memoire.json"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "0c6d588055563f7ec59b38287677d9c8cfb49eadf8680eb7e279992e1b07debd"
+empreinte_apres = "5fd77d45e1a78641eb5ecdc997decddae23eeae49e8ed4c44280133144c4e927"
+nature = "proposition"
+sources = []
+mesures = []
+constat = "Relecture interne des citations attribuées à la personne dans le journal, le registre des avancées et les documents R&D cités : chaque propos verbatim a été remplacé par un résumé neutre de la demande ou du signalement, sans changer les mesures ni les décisions consignées ; aucun fait externe n’a été ajouté."
+limite = "Cette relecture ne couvre que les propos prêtés à la personne dans les fichiers listés ; elle ne vaut ni relecture éditoriale du fond des textes, ni validation humaine, ni vérification des sources primaires déjà consignées."
+
+[[edition]]
+chemin = "docs/rd/formats-affichage.md"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "24fa87cae3f05511e6af969e7b2e3b7815ed9cbcd44ebc8fc4a18dc9a392f807"
+empreinte_apres = "64d12397645a4c917a077277b155c1479b84a19eca61e44ce154256c1f94c0c6"
+nature = "proposition"
+sources = []
+mesures = []
+constat = "Relecture interne des citations attribuées à la personne dans le journal, le registre des avancées et les documents R&D cités : chaque propos verbatim a été remplacé par un résumé neutre de la demande ou du signalement, sans changer les mesures ni les décisions consignées ; aucun fait externe n’a été ajouté."
+limite = "Cette relecture ne couvre que les propos prêtés à la personne dans les fichiers listés ; elle ne vaut ni relecture éditoriale du fond des textes, ni validation humaine, ni vérification des sources primaires déjà consignées."
+
+[[edition]]
+chemin = "docs/rd/journal.md"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "98ce1a20432e93740fe70ff92cbb629a710409eed21370ae008f896dd1493822"
+empreinte_apres = "78d135107967e1b4ffd382448e3f3c3c09f8e69ce429081b52327ec98b3a2cd5"
+nature = "proposition"
+sources = []
+mesures = []
+constat = "Relecture interne des citations attribuées à la personne dans le journal, le registre des avancées et les documents R&D cités : chaque propos verbatim a été remplacé par un résumé neutre de la demande ou du signalement, sans changer les mesures ni les décisions consignées ; aucun fait externe n’a été ajouté."
+limite = "Cette relecture ne couvre que les propos prêtés à la personne dans les fichiers listés ; elle ne vaut ni relecture éditoriale du fond des textes, ni validation humaine, ni vérification des sources primaires déjà consignées."
+
+[[edition]]
+chemin = "docs/rd/plan-complet-rd-innovation-prospective.md"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "fb8841c7afdbadebfe72128f30a33ceb7c8068abf06d17d451d2c755dbcf7f28"
+empreinte_apres = "0a71a995c98961c5c0f47913a4fc24a22fccbf52c1e3b95a14f65539c35f6c1a"
+nature = "proposition"
+sources = []
+mesures = []
+constat = "Relecture interne des citations attribuées à la personne dans le journal, le registre des avancées et les documents R&D cités : chaque propos verbatim a été remplacé par un résumé neutre de la demande ou du signalement, sans changer les mesures ni les décisions consignées ; aucun fait externe n’a été ajouté."
+limite = "Cette relecture ne couvre que les propos prêtés à la personne dans les fichiers listés ; elle ne vaut ni relecture éditoriale du fond des textes, ni validation humaine, ni vérification des sources primaires déjà consignées."
+
+[[edition]]
+chemin = "docs/rd/plan-projet-complet-2026-11-11.md"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "f3ec6a7dcf714c5f56209952b4b625c0e1ba1c8938e50efb9a0007f1aabf62ed"
+empreinte_apres = "20d3ae105392b915bf60f12134f81569ca7020dec8efdca3cf7922811f0e7bb5"
+nature = "proposition"
+sources = []
+mesures = []
+constat = "Relecture interne des citations attribuées à la personne dans le journal, le registre des avancées et les documents R&D cités : chaque propos verbatim a été remplacé par un résumé neutre de la demande ou du signalement, sans changer les mesures ni les décisions consignées ; aucun fait externe n’a été ajouté."
+limite = "Cette relecture ne couvre que les propos prêtés à la personne dans les fichiers listés ; elle ne vaut ni relecture éditoriale du fond des textes, ni validation humaine, ni vérification des sources primaires déjà consignées."
+
+[[edition]]
+chemin = "docs/rd/plan-projet-complet-2026-11-11.toml"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "d2adcd3d60cf512b1260d15d45d959fb1d2d2084bf2ecc17c6bf588fb3b3c9fd"
+empreinte_apres = "f9d54400ca236ffda32c04c0a1d256ce02df703c68faed723b377073ef695bf7"
+nature = "proposition"
+sources = []
+mesures = []
+constat = "Relecture interne des citations attribuées à la personne dans le journal, le registre des avancées et les documents R&D cités : chaque propos verbatim a été remplacé par un résumé neutre de la demande ou du signalement, sans changer les mesures ni les décisions consignées ; aucun fait externe n’a été ajouté."
+limite = "Cette relecture ne couvre que les propos prêtés à la personne dans les fichiers listés ; elle ne vaut ni relecture éditoriale du fond des textes, ni validation humaine, ni vérification des sources primaires déjà consignées."
+
+[[edition]]
+chemin = "docs/rd/plan-site-complet-2026-11-11.md"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "be883dd6b8a2db1343d5e1f0a8903b302d3e01be90d2c24975019a7da0751cb2"
+empreinte_apres = "522a7b7bf8f0dcd0c04b7c3746000fc92afe42027d0c86b2baa8dd577f838517"
+nature = "proposition"
+sources = []
+mesures = []
+constat = "Relecture interne des citations attribuées à la personne dans le journal, le registre des avancées et les documents R&D cités : chaque propos verbatim a été remplacé par un résumé neutre de la demande ou du signalement, sans changer les mesures ni les décisions consignées ; aucun fait externe n’a été ajouté."
+limite = "Cette relecture ne couvre que les propos prêtés à la personne dans les fichiers listés ; elle ne vaut ni relecture éditoriale du fond des textes, ni validation humaine, ni vérification des sources primaires déjà consignées."
+
+[[edition]]
+chemin = "docs/rd/plan-site-complet-2026-11-11.toml"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "0d2a1cd9b4d78b4714a5b5ee396069a7e51a1fc74da32bbf527143267f2d5f00"
+empreinte_apres = "ee941fc020d11264bf7665153a50e2c5f81908b5462b67cfaeeb1474199893a4"
+nature = "proposition"
+sources = []
+mesures = []
+constat = "Relecture interne des citations attribuées à la personne dans le journal, le registre des avancées et les documents R&D cités : chaque propos verbatim a été remplacé par un résumé neutre de la demande ou du signalement, sans changer les mesures ni les décisions consignées ; aucun fait externe n’a été ajouté."
+limite = "Cette relecture ne couvre que les propos prêtés à la personne dans les fichiers listés ; elle ne vaut ni relecture éditoriale du fond des textes, ni validation humaine, ni vérification des sources primaires déjà consignées."
+
+[[edition]]
+chemin = "docs/rd/poids-et-sobriete-numerique.md"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "bb8e3a7d22eb613fb2ddb85590b4d53eaaefb0c156be4931901a38a9f6f8eea8"
+empreinte_apres = "180cbffecdcfb7336d3ff2de4b065b0746df995b4250c439542fea497ba94c1d"
+nature = "proposition"
+sources = []
+mesures = []
+constat = "Relecture interne des citations attribuées à la personne dans le journal, le registre des avancées et les documents R&D cités : chaque propos verbatim a été remplacé par un résumé neutre de la demande ou du signalement, sans changer les mesures ni les décisions consignées ; aucun fait externe n’a été ajouté."
+limite = "Cette relecture ne couvre que les propos prêtés à la personne dans les fichiers listés ; elle ne vaut ni relecture éditoriale du fond des textes, ni validation humaine, ni vérification des sources primaires déjà consignées."
+
+[[edition]]
+chemin = "docs/rd/portefeuille.toml"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "b2b2cde979f16fa2ad2fa4237a1dd4381d45a81fc49402dd0298ed74ed5edce3"
+empreinte_apres = "e20f59f4d3f2a6669764f8cf1126456d133982b5fd229ec0967ec7352250afb0"
+nature = "proposition"
+sources = []
+mesures = []
+constat = "Relecture interne des citations attribuées à la personne dans le journal, le registre des avancées et les documents R&D cités : chaque propos verbatim a été remplacé par un résumé neutre de la demande ou du signalement, sans changer les mesures ni les décisions consignées ; aucun fait externe n’a été ajouté."
+limite = "Cette relecture ne couvre que les propos prêtés à la personne dans les fichiers listés ; elle ne vaut ni relecture éditoriale du fond des textes, ni validation humaine, ni vérification des sources primaires déjà consignées."
+
+[[edition]]
+chemin = "docs/rd/relecture-agent-prototypes-2026-11-10.md"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "f8f4eb3707602a8e242afebb8bdbe390537869c7c122d86090089ed7e2d45bcd"
+empreinte_apres = "54f6f9f22fb1d655712aeca388dc37510638799bbaee1b84050d1a56aa766844"
+nature = "proposition"
+sources = []
+mesures = []
+constat = "Relecture interne des citations attribuées à la personne dans le journal, le registre des avancées et les documents R&D cités : chaque propos verbatim a été remplacé par un résumé neutre de la demande ou du signalement, sans changer les mesures ni les décisions consignées ; aucun fait externe n’a été ajouté."
+limite = "Cette relecture ne couvre que les propos prêtés à la personne dans les fichiers listés ; elle ne vaut ni relecture éditoriale du fond des textes, ni validation humaine, ni vérification des sources primaires déjà consignées."
+
+[[edition]]
+chemin = "docs/rd/relecture-apparences-2026-11-07.md"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "27d97adbc2473d4a7bfa39989c2758875541cad6f0a66d1637b54d1d675ced9e"
+empreinte_apres = "5cf130adeecb4b9a306095e64fc449b2460672ac9de80c3746cf2c50680b2cb2"
+nature = "proposition"
+sources = []
+mesures = []
+constat = "Relecture interne des citations attribuées à la personne dans le journal, le registre des avancées et les documents R&D cités : chaque propos verbatim a été remplacé par un résumé neutre de la demande ou du signalement, sans changer les mesures ni les décisions consignées ; aucun fait externe n’a été ajouté."
+limite = "Cette relecture ne couvre que les propos prêtés à la personne dans les fichiers listés ; elle ne vaut ni relecture éditoriale du fond des textes, ni validation humaine, ni vérification des sources primaires déjà consignées."
+
+[[edition]]
+chemin = "docs/rd/relecture-automatique.md"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "444f4aa0ff7c17e327c37a7d04795162e35e3f892eba0e91cf59ade5869d69f9"
+empreinte_apres = "f82c40d598338de040ea3f66b0da8e426bbeaaf42797710b48152f23711fd7d5"
+nature = "proposition"
+sources = []
+mesures = []
+constat = "Relecture interne des citations attribuées à la personne dans le journal, le registre des avancées et les documents R&D cités : chaque propos verbatim a été remplacé par un résumé neutre de la demande ou du signalement, sans changer les mesures ni les décisions consignées ; aucun fait externe n’a été ajouté."
+limite = "Cette relecture ne couvre que les propos prêtés à la personne dans les fichiers listés ; elle ne vaut ni relecture éditoriale du fond des textes, ni validation humaine, ni vérification des sources primaires déjà consignées."
+
+[[edition]]
+chemin = "docs/rd/vie-chere-carte-2026-11-13.md"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "198d123d4ef21a60881dbc24f733f7bd3a7e898fe58fb40fef1b52e433c19c75"
+empreinte_apres = "24c0726569327eb0973fdae8ca87a41fc52ac584fa94a326b51a828eadc8232d"
+nature = "proposition"
+sources = []
+mesures = []
+constat = "Relecture interne des citations attribuées à la personne dans le journal, le registre des avancées et les documents R&D cités : chaque propos verbatim a été remplacé par un résumé neutre de la demande ou du signalement, sans changer les mesures ni les décisions consignées ; aucun fait externe n’a été ajouté."
+limite = "Cette relecture ne couvre que les propos prêtés à la personne dans les fichiers listés ; elle ne vaut ni relecture éditoriale du fond des textes, ni validation humaine, ni vérification des sources primaires déjà consignées."
+
+[[edition]]
+chemin = ".github/workflows/verification.yml"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "73861d989af20a276e2a7637d2ea13da66b435899902ae83c263a9e99ae87885"
+empreinte_apres = "3d05035837e31e2eee72b410052c624fe22811ee9b9068646a63a609aa82be12"
+nature = "fait-source"
+sources = ["data-economie-carburants-records", "data-gouv-loyers-api", "data-economie-carburants-api", "data-gouv-carburants"]
+mesures = []
+constat = "Les carburants sont relevés à chaque affichage (navigateur direct borné et paginé, relais du site, puis collecte datée dite comme telle), les loyers détectent à chaque affichage une édition plus récente que le tableau annuel, et le simulateur déclenche son relevé en direct à l’ouverture ; aucun chiffre n’est présenté comme actuel sans horodatage ou période visible."
+limite = "Le CORS du relevé direct depuis le navigateur et le déploiement Vercel du relais ne sont pas éprouvés depuis l’environnement de banc sans réseau ; les médianes en direct sont éprouvées sur fixtures aux mêmes gardes que le collecteur, pas de bout en bout sur le flux réel complet."
+
+[[edition]]
+chemin = "api/carburants-live.py"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "(absente : unite nouvelle)"
+empreinte_apres = "fa4927fe3f1c86050c362a126239a50380a4a4090fddca1bcb024160b6ecd6d1"
+nature = "fait-source"
+sources = ["data-economie-carburants-records", "data-gouv-loyers-api", "data-economie-carburants-api", "data-gouv-carburants"]
+mesures = []
+constat = "Les carburants sont relevés à chaque affichage (navigateur direct borné et paginé, relais du site, puis collecte datée dite comme telle), les loyers détectent à chaque affichage une édition plus récente que le tableau annuel, et le simulateur déclenche son relevé en direct à l’ouverture ; aucun chiffre n’est présenté comme actuel sans horodatage ou période visible."
+limite = "Le CORS du relevé direct depuis le navigateur et le déploiement Vercel du relais ne sont pas éprouvés depuis l’environnement de banc sans réseau ; les médianes en direct sont éprouvées sur fixtures aux mêmes gardes que le collecteur, pas de bout en bout sur le flux réel complet."
+
+[[edition]]
+chemin = "assets/js/carte-vie-chere.js"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "b972414b05d0e6069b664f7060dbcff9edc4b056746acacb688a762ff76b4e8e"
+empreinte_apres = "abd8a2836ddb762e1ff12d675c744b6ecbb1629db76b800be53f1cb092c78f2b"
+nature = "fait-source"
+sources = ["data-economie-carburants-records", "data-gouv-loyers-api", "data-economie-carburants-api", "data-gouv-carburants"]
+mesures = []
+constat = "Les carburants sont relevés à chaque affichage (navigateur direct borné et paginé, relais du site, puis collecte datée dite comme telle), les loyers détectent à chaque affichage une édition plus récente que le tableau annuel, et le simulateur déclenche son relevé en direct à l’ouverture ; aucun chiffre n’est présenté comme actuel sans horodatage ou période visible."
+limite = "Le CORS du relevé direct depuis le navigateur et le déploiement Vercel du relais ne sont pas éprouvés depuis l’environnement de banc sans réseau ; les médianes en direct sont éprouvées sur fixtures aux mêmes gardes que le collecteur, pas de bout en bout sur le flux réel complet."
+
+[[edition]]
+chemin = "couts-vie-chere.html"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "1eafed66933676842197b92ae59dea8f5c9ebccfb5ddbfe59959a4ed6e83551c"
+empreinte_apres = "f9e2980d8b43cd82e4b287ef355a1b32ec99d5941e079616b168ba39824b6925"
+nature = "fait-source"
+sources = ["data-economie-carburants-records", "data-gouv-loyers-api", "data-economie-carburants-api", "data-gouv-carburants"]
+mesures = []
+constat = "Les carburants sont relevés à chaque affichage (navigateur direct borné et paginé, relais du site, puis collecte datée dite comme telle), les loyers détectent à chaque affichage une édition plus récente que le tableau annuel, et le simulateur déclenche son relevé en direct à l’ouverture ; aucun chiffre n’est présenté comme actuel sans horodatage ou période visible."
+limite = "Le CORS du relevé direct depuis le navigateur et le déploiement Vercel du relais ne sont pas éprouvés depuis l’environnement de banc sans réseau ; les médianes en direct sont éprouvées sur fixtures aux mêmes gardes que le collecteur, pas de bout en bout sur le flux réel complet."
+
+[[edition]]
+chemin = "couts-vie-chere/contenu.txt"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "ef605c9bb6f9ac01646e6a85934817bdf255f4d8354cbfb880cb151efd1e59b7"
+empreinte_apres = "1d89a28978a7001133c721ad397888d3847b7aad83e1a648e5489687551a0120"
+nature = "fait-source"
+sources = ["data-economie-carburants-records", "data-gouv-loyers-api", "data-economie-carburants-api", "data-gouv-carburants"]
+mesures = []
+constat = "Les carburants sont relevés à chaque affichage (navigateur direct borné et paginé, relais du site, puis collecte datée dite comme telle), les loyers détectent à chaque affichage une édition plus récente que le tableau annuel, et le simulateur déclenche son relevé en direct à l’ouverture ; aucun chiffre n’est présenté comme actuel sans horodatage ou période visible."
+limite = "Le CORS du relevé direct depuis le navigateur et le déploiement Vercel du relais ne sont pas éprouvés depuis l’environnement de banc sans réseau ; les médianes en direct sont éprouvées sur fixtures aux mêmes gardes que le collecteur, pas de bout en bout sur le flux réel complet."
+
+[[edition]]
+chemin = "docs/rd/chiffres-actuels-temps-reel-2026-12-24.md"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "(absente : unite nouvelle)"
+empreinte_apres = "59d38be93c8bc2c9cfd32bf754bcc39ceee29140e6980e15bca21b798ca7088b"
+nature = "fait-source"
+sources = ["data-economie-carburants-records", "data-gouv-loyers-api", "data-economie-carburants-api", "data-gouv-carburants"]
+mesures = []
+constat = "Les carburants sont relevés à chaque affichage (navigateur direct borné et paginé, relais du site, puis collecte datée dite comme telle), les loyers détectent à chaque affichage une édition plus récente que le tableau annuel, et le simulateur déclenche son relevé en direct à l’ouverture ; aucun chiffre n’est présenté comme actuel sans horodatage ou période visible."
+limite = "Le CORS du relevé direct depuis le navigateur et le déploiement Vercel du relais ne sont pas éprouvés depuis l’environnement de banc sans réseau ; les médianes en direct sont éprouvées sur fixtures aux mêmes gardes que le collecteur, pas de bout en bout sur le flux réel complet."
+
+[[edition]]
+chemin = "docs/rd/inventaire-controles.md"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "cd3effdf115b298d5d9bb49a7c47a5049e5d7e501e4d08b157688d1cd6132a64"
+empreinte_apres = "72d7c01204d83ccf9373b273dab8cc6c979e114f44bfe25831351b1fd7e561f7"
+nature = "fait-source"
+sources = ["data-economie-carburants-records", "data-gouv-loyers-api", "data-economie-carburants-api", "data-gouv-carburants"]
+mesures = []
+constat = "Les carburants sont relevés à chaque affichage (navigateur direct borné et paginé, relais du site, puis collecte datée dite comme telle), les loyers détectent à chaque affichage une édition plus récente que le tableau annuel, et le simulateur déclenche son relevé en direct à l’ouverture ; aucun chiffre n’est présenté comme actuel sans horodatage ou période visible."
+limite = "Le CORS du relevé direct depuis le navigateur et le déploiement Vercel du relais ne sont pas éprouvés depuis l’environnement de banc sans réseau ; les médianes en direct sont éprouvées sur fixtures aux mêmes gardes que le collecteur, pas de bout en bout sur le flux réel complet."
+
+[[edition]]
+chemin = "docs/rd/relecture-contenus.toml"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "dfdc4bcf8b62e830ef59c8d51a336a17810489725ef018caad31d4ff5786304f"
+empreinte_apres = "1d13f393b06529ea02722a827fa156e7ba3052b8a32c086af3ded7ab27ebe7a0"
+nature = "fait-source"
+sources = ["data-economie-carburants-records", "data-gouv-loyers-api", "data-economie-carburants-api", "data-gouv-carburants"]
+mesures = []
+constat = "Les carburants sont relevés à chaque affichage (navigateur direct borné et paginé, relais du site, puis collecte datée dite comme telle), les loyers détectent à chaque affichage une édition plus récente que le tableau annuel, et le simulateur déclenche son relevé en direct à l’ouverture ; aucun chiffre n’est présenté comme actuel sans horodatage ou période visible."
+limite = "Le CORS du relevé direct depuis le navigateur et le déploiement Vercel du relais ne sont pas éprouvés depuis l’environnement de banc sans réseau ; les médianes en direct sont éprouvées sur fixtures aux mêmes gardes que le collecteur, pas de bout en bout sur le flux réel complet."
+
+[[edition]]
+chemin = "outils/construire-page-couts.py"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "5cbc3f154a7c4ecc23f1adf5205a399c7e73df925a916882c2f8a20412f86e4a"
+empreinte_apres = "db9c77823ec94c579c1f5fd0f5e7848af21a23cb78b4f92575c3b5600c54eb37"
+nature = "fait-source"
+sources = ["data-economie-carburants-records", "data-gouv-loyers-api", "data-economie-carburants-api", "data-gouv-carburants"]
+mesures = []
+constat = "Les carburants sont relevés à chaque affichage (navigateur direct borné et paginé, relais du site, puis collecte datée dite comme telle), les loyers détectent à chaque affichage une édition plus récente que le tableau annuel, et le simulateur déclenche son relevé en direct à l’ouverture ; aucun chiffre n’est présenté comme actuel sans horodatage ou période visible."
+limite = "Le CORS du relevé direct depuis le navigateur et le déploiement Vercel du relais ne sont pas éprouvés depuis l’environnement de banc sans réseau ; les médianes en direct sont éprouvées sur fixtures aux mêmes gardes que le collecteur, pas de bout en bout sur le flux réel complet."
+
+[[edition]]
+chemin = "outils/construire-simulateur.py"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "746f86c65813fbdaba43a476148c74df75e85ae6790946c1513a6fec0e039a5c"
+empreinte_apres = "111e7ed7577b6ea1ca4557c27f3151843eb3a233c8a1b8da0d6c0cd2d491c95d"
+nature = "fait-source"
+sources = ["data-economie-carburants-records", "data-gouv-loyers-api", "data-economie-carburants-api", "data-gouv-carburants"]
+mesures = []
+constat = "Les carburants sont relevés à chaque affichage (navigateur direct borné et paginé, relais du site, puis collecte datée dite comme telle), les loyers détectent à chaque affichage une édition plus récente que le tableau annuel, et le simulateur déclenche son relevé en direct à l’ouverture ; aucun chiffre n’est présenté comme actuel sans horodatage ou période visible."
+limite = "Le CORS du relevé direct depuis le navigateur et le déploiement Vercel du relais ne sont pas éprouvés depuis l’environnement de banc sans réseau ; les médianes en direct sont éprouvées sur fixtures aux mêmes gardes que le collecteur, pas de bout en bout sur le flux réel complet."
+
+[[edition]]
+chemin = "outils/generer-fonctions-api.py"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "04751f8f407c773fb9404d88ee338b658d8a94fc9c5b5dc4d869a80f99eff3ec"
+empreinte_apres = "05da3d88746df195259879aa44605e38985c9bfcbc15da32c773afe202bee5b6"
+nature = "fait-source"
+sources = ["data-economie-carburants-records", "data-gouv-loyers-api", "data-economie-carburants-api", "data-gouv-carburants"]
+mesures = []
+constat = "Les carburants sont relevés à chaque affichage (navigateur direct borné et paginé, relais du site, puis collecte datée dite comme telle), les loyers détectent à chaque affichage une édition plus récente que le tableau annuel, et le simulateur déclenche son relevé en direct à l’ouverture ; aucun chiffre n’est présenté comme actuel sans horodatage ou période visible."
+limite = "Le CORS du relevé direct depuis le navigateur et le déploiement Vercel du relais ne sont pas éprouvés depuis l’environnement de banc sans réseau ; les médianes en direct sont éprouvées sur fixtures aux mêmes gardes que le collecteur, pas de bout en bout sur le flux réel complet."
+
+[[edition]]
+chemin = "outils/test_carburants_live.py"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "(absente : unite nouvelle)"
+empreinte_apres = "0c2471b91890ffd6ce67fb9f35fb505ad483349e503c6ed99ad88313597ee336"
+nature = "fait-source"
+sources = ["data-economie-carburants-records", "data-gouv-loyers-api", "data-economie-carburants-api", "data-gouv-carburants"]
+mesures = []
+constat = "Les carburants sont relevés à chaque affichage (navigateur direct borné et paginé, relais du site, puis collecte datée dite comme telle), les loyers détectent à chaque affichage une édition plus récente que le tableau annuel, et le simulateur déclenche son relevé en direct à l’ouverture ; aucun chiffre n’est présenté comme actuel sans horodatage ou période visible."
+limite = "Le CORS du relevé direct depuis le navigateur et le déploiement Vercel du relais ne sont pas éprouvés depuis l’environnement de banc sans réseau ; les médianes en direct sont éprouvées sur fixtures aux mêmes gardes que le collecteur, pas de bout en bout sur le flux réel complet."
+
+[[edition]]
+chemin = "outils/verifier-relecture-contenus.py"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "105667b4fb96dfc7beacfad572ea7ff83f36af61595c610297d90de49c6524c7"
+empreinte_apres = "04b03b1889aa2f30cf3aecb18a356b7f4a183efa049a2afb810cf82087bfaac5"
+nature = "fait-source"
+sources = ["data-economie-carburants-records", "data-gouv-loyers-api", "data-economie-carburants-api", "data-gouv-carburants"]
+mesures = []
+constat = "Les carburants sont relevés à chaque affichage (navigateur direct borné et paginé, relais du site, puis collecte datée dite comme telle), les loyers détectent à chaque affichage une édition plus récente que le tableau annuel, et le simulateur déclenche son relevé en direct à l’ouverture ; aucun chiffre n’est présenté comme actuel sans horodatage ou période visible."
+limite = "Le CORS du relevé direct depuis le navigateur et le déploiement Vercel du relais ne sont pas éprouvés depuis l’environnement de banc sans réseau ; les médianes en direct sont éprouvées sur fixtures aux mêmes gardes que le collecteur, pas de bout en bout sur le flux réel complet."
+
+[[edition]]
+chemin = "simulateur/index.html"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "010e5afa7d6ca5ba561226d27e867b71040d9c0d5819615cbb2243151e9d9da8"
+empreinte_apres = "b5793bfc3f9a812bc7602cfe93592318cb5e179291bbdbbff18fc4a360dbc0d0"
+nature = "fait-source"
+sources = ["data-economie-carburants-records", "data-gouv-loyers-api", "data-economie-carburants-api", "data-gouv-carburants"]
+mesures = []
+constat = "Les carburants sont relevés à chaque affichage (navigateur direct borné et paginé, relais du site, puis collecte datée dite comme telle), les loyers détectent à chaque affichage une édition plus récente que le tableau annuel, et le simulateur déclenche son relevé en direct à l’ouverture ; aucun chiffre n’est présenté comme actuel sans horodatage ou période visible."
+limite = "Le CORS du relevé direct depuis le navigateur et le déploiement Vercel du relais ne sont pas éprouvés depuis l’environnement de banc sans réseau ; les médianes en direct sont éprouvées sur fixtures aux mêmes gardes que le collecteur, pas de bout en bout sur le flux réel complet."
+
+[[edition]]
+chemin = "docs/rd/plan-projet-complet-2026-11-11.md"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "20d3ae105392b915bf60f12134f81569ca7020dec8efdca3cf7922811f0e7bb5"
+empreinte_apres = "a2c5ab07aa9fcda051f7ca20cf655b39c446a580dab695cc69b97e948a7e968e"
+nature = "fait-source"
+sources = ["data-economie-carburants-records"]
+mesures = []
+constat = "Les comptes du plan complet du projet sont recalculés après l’ajout des quatre fichiers du lot chiffres actuels en temps réel (749 fichiers : api 18, docs 196, outils 159), la chronologie du décompte nommant ce lot."
+limite = "Le décompte reste un relevé de fichiers présents sur disque, pas une preuve de couverture des besoins ni de validation ; il est tenu par verifier-plan-projet.py et son banc de mutations."
+
+[[edition]]
+chemin = "docs/rd/plan-projet-complet-2026-11-11.toml"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "f9d54400ca236ffda32c04c0a1d256ce02df703c68faed723b377073ef695bf7"
+empreinte_apres = "cf624edc215fe837b79681769203f4bb2d97c526e6ebf64d133e618fce1cb294"
+nature = "fait-source"
+sources = ["data-economie-carburants-records"]
+mesures = []
+constat = "Les comptes du plan complet du projet sont recalculés après l’ajout des quatre fichiers du lot chiffres actuels en temps réel (749 fichiers : api 18, docs 196, outils 159), la chronologie du décompte nommant ce lot."
+limite = "Le décompte reste un relevé de fichiers présents sur disque, pas une preuve de couverture des besoins ni de validation ; il est tenu par verifier-plan-projet.py et son banc de mutations."
+
+[[edition]]
+chemin = "outils/test_etat_rd.py"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "988fdc336e0d57fdf691ccbb033b5d9d20aca1bcdd962ccaca71bac88af4d4c6"
+empreinte_apres = "841c5c1488437bba62b50dace34deb8f25664821891cd3fff16af1ead74ea3ec"
+nature = "proposition"
+sources = []
+mesures = []
+constat = "Le banc de l’état R&D lit l’échéance du portefeuille dans la copie (derniere_revue + cadence) et pose le jour de référence deux jours avant : il vérifie le calcul « dans 2 jour(s) » / « échue » sans dépendre du calendrier du jour où il tourne ; aucun fait externe n’est affirmé."
+limite = "La portée reste celle du banc : sept cas sur copie complète du dépôt, vérifiés en local le 2026-12-24 (7 tests OK) ; la date du portefeuille elle-même n’est pas avancée, la règle du registre interdisant de changer derniere_revue sans revue réellement effectuée."
+
+[[edition]]
+chemin = "docs/rd/eva/memoire.json"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "5fd77d45e1a78641eb5ecdc997decddae23eeae49e8ed4c44280133144c4e927"
+empreinte_apres = "2dae90850446dba554da86f5002a149f9249869e5eebf26c266ca9bdeba0eb37"
+nature = "mesure-interne"
+sources = []
+mesures = ["outils/memoire-eva.py"]
+constat = "La mémoire ÉVA est régénérée après l’ajout des fichiers du lot chiffres actuels en temps réel : 546 entrées, 355 nœuds, 790 arêtes, index de 218347 octets ; --verifier et les bancs test_memoire_eva (10 cas) et test_verifier_plan_eva (9 cas) verts."
+limite = "La régénération suit la règle du dépôt : en dernier, après toute retouche de texte, car une ligne vide retirée après coup la périmerait ; l’index reste un rendu des sources, pas une validation."

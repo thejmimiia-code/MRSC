@@ -984,6 +984,41 @@ def ajouter_adresse_impression(contenu: str) -> str:
     return contenu[: ouverture_html.start()] + balise_annotee + contenu[ouverture_html.end():]
 
 
+SCRIPT_LIVE = r"""
+<script>
+(() => {
+  // Couche d’intégration du site : le moteur démarre sur le contexte servi
+  // (chargerContexte(false)) et ne relève les API publiques qu’au clic du
+  // bouton « Rafraîchir les données ». Sans ce clic, les chiffres affichés
+  // peuvent donc dater du cliché embarqué alors qu’ils se présentent comme
+  // l’instant présent. Le site déclenche ce même relevé automatiquement,
+  // en fond, dès que le contexte initial est rendu : un seul appel, jamais
+  // répété, sans bloquer l’ouverture — le moteur reste utilisable pendant
+  // l’interrogation, et le badge dit ensuite le mode réellement obtenu
+  // (live, mixte ou référence datée).
+  if (window.__mrscLiveAuto) return;
+  window.__mrscLiveAuto = true;
+  const depart = Date.now();
+  const attendre = () => {
+    const badge = document.getElementById("badge-contexte");
+    const pret = Boolean(badge)
+      && !/chargement/.test(badge.textContent || "")
+      && typeof window.rafraichirDonnees === "function";
+    if (pret) {
+      if (!window.__mrscLiveFait) {
+        window.__mrscLiveFait = true;
+        try { window.rafraichirDonnees(); } catch (error) { /* le bouton reste disponible */ }
+      }
+      return;
+    }
+    if (Date.now() - depart < 20000) setTimeout(attendre, 250);
+  };
+  attendre();
+})();
+</script>
+"""
+
+
 def page_complete() -> str:
     scenarios_json = json.dumps(
         {
@@ -1037,6 +1072,7 @@ def page_complete() -> str:
         contenu = (
             contenu[:fermeture_body.start()]
             + SCRIPT_AFFICHAGE
+            + SCRIPT_LIVE
             + "\n"
             + scripts_parcours
             + contenu[fermeture_body.start():]

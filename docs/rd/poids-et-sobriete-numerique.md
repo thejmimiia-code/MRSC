@@ -106,7 +106,7 @@ Un troisième point, relevé en passant : `outils/verifier-poids-pages.py` annon
 
 ### 4.2 ter — La bonne réponse était la géométrie, pas la déclaration `sizes` (22 octobre 2026)
 
-Le signalement a été reformulé : « les images qui ne sont pas au bon ratio, il ne faut pas voir les pixels ». La mesure a montré que le défaut n’était pas la déclaration `sizes` (corrigée au § 4.2 bis) mais la **géométrie du héros sur téléphone**.
+Le signalement portait sur des images au mauvais ratio et sur la pixelisation visible. La mesure a montré que le défaut n’était pas la déclaration `sizes` (corrigée au § 4.2 bis) mais la **géométrie du héros sur téléphone**.
 
 **Le calcul qui tranche.** Le héros imposait `object-fit: cover` dans une boîte de 150 à 180vw de haut. Sur un téléphone de 390 px élargi à 3×, remplir cette boîte demande **3 742 px** de source ; à 430 px, **4 126 px**. Il aurait donc fallu une illustration de plus de 4 000 px de large pour un simple téléphone — aucune variante réaliste ne l’aurait fournie, et le master lui-même (1 672 px) en était très loin.
 

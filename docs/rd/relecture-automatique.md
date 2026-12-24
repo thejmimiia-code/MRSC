@@ -4,11 +4,11 @@
 
 ## 1. La demande et la frontière
 
-Le 7 novembre, la personne a confié à l’agent la relecture de contenu et la vérification des sources sûres : elle ne veut pas « se cogner la lecture de millier de lignes », elle garde le rendu à l’œil pour valider un placement, un style, une construction. Le 9 novembre, elle a demandé que ce soit fait **automatiquement lors de toutes éditions**, « afin d’assurer d’avoir toujours du contenu qui soit propre, pro et sourcé sans erreurs ».
+Le 7 novembre, la personne a confié à l’agent la relecture de contenu et la vérification des sources sûres : elle n’a pas à lire des milliers de lignes, elle garde le rendu à l’œil pour valider un placement, un style, une construction. Le 9 novembre, elle a demandé que ce soit fait automatiquement à chaque édition, afin d’avoir toujours un contenu propre, professionnel, sourcé et sans erreurs.
 
 La réponse n’est pas de transformer un programme en juge de vérité. Un script ne sait pas décider qu’une phrase est exacte, ni fabriquer une expertise de domaine, ni remplacer une relecture humaine consignée. La réponse est de rendre l’étape **obligatoire, immédiate et vérifiable** : aucune édition ne peut être publiée sans être passée par l’agent, et la personne n’a rien à lire pour que ce soit le cas.
 
-Le 10 novembre 2026, la personne a rappelé : « la relecture c’est toi qui doit la faire ». La lecture du contenu et la vérification des sources ne sont donc **jamais** une porte à lui attribuer. `docs/rd/relecture-agent-prototypes.toml` et `docs/rd/relecture-agent-prototypes-2026-11-10.md` consignent la passe effectuée sur les 81 prototypes ; `docs/apprentissage/relectures.toml` reste le registre vide des seules relectures humaines, et la personne garde le jugement du rendu à l’œil.
+Le 10 novembre 2026, la personne a rappelé que la relecture de contenu doit être faite par l’agent. La lecture du contenu et la vérification des sources ne sont donc **jamais** une porte à lui attribuer. `docs/rd/relecture-agent-prototypes.toml` et `docs/rd/relecture-agent-prototypes-2026-11-10.md` consignent la passe effectuée sur les 81 prototypes ; `docs/apprentissage/relectures.toml` reste le registre vide des seules relectures humaines, et la personne garde le jugement du rendu à l’œil.
 
 | Qui | Fait quoi |
 | --- | --- |

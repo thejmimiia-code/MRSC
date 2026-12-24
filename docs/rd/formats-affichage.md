@@ -122,7 +122,7 @@ Le simulateur embarque la même échelle et la même clé, sinon il serait retom
 
 ## 6 bis. Netteté : le rendu 3D et l'encodage (23 octobre 2026)
 
-Deux garde-fous nés du signalement « la version smartphone est pixelisée ». La
+Deux garde-fous nés du signalement d’une version smartphone pixelisée. La
 mesure complète est au § 4.2 quinquies de
 [`poids-et-sobriete-numerique.md`](poids-et-sobriete-numerique.md) ; ici, seule
 la règle vérifiée est rappelée.
@@ -161,8 +161,7 @@ Détail des mesures, des quatre mutations détectées et des deux qui ne le sont
 
 ## 6 ter bis. L'illustration d'« Apprendre » n'est plus agrandie (23 octobre 2026)
 
-Signalement, capture en main : « l'image dans le menu apprendre est moche, on voit
-les pixels ». La mesure a confirmé un défaut net, pas une question de goût.
+Signalement, capture en main : l’image du menu « Apprendre » était pixelisée et peu nette. La mesure a confirmé un défaut net, pas une question de goût.
 
 - **La cause : l'attribut `height` du HTML servait de hauteur.** L'illustration
   porte `width="1672" height="941"` pour réserver sa place, et la feuille
@@ -346,8 +345,7 @@ positionné par rapport à l'en-tête, dont il suit la hauteur mesurée.
 
 Le tableau ci-dessus ne mesurait, sur ordinateur, que l'**en-tête agrandi**
 (1 280 px : panneau à x = 912 ; 1 440 px : x = 1 072). Le cas « en-tête compact
-sur ordinateur » n'avait jamais été relevé — c'est celui du signalement « le menu
-part à gauche sur le mode ordinateur », où « Agrandir » se lit « randir » et
+sur ordinateur » n'avait jamais été relevé — c’est celui du signalement d’un menu partant à gauche sur le mode ordinateur, où « Agrandir » se lit « randir » et
 « Écouter la page » « ter la page ».
 
 **Mesure de la capture** (capture système à 2×, panneau ouvert) : bord gauche de
@@ -381,8 +379,7 @@ déduite de la capture et de la feuille de style, pas re-mesurée. Reste à rele
 une ligne « 1 280 × 900, en-tête compact » dans le tableau ci-dessus.
 
 **Correctif du 30 octobre 2026 — la hauteur n'aurait jamais dû entrer dans la
-requête.** Retour d'usage : « en mode réduit sur aperçu ordinateur depuis un
-smartphone le menu est logé à gauche à moitié visible », capture à l'appui. Le
+requête.** Retour d’usage : en mode réduit, sur aperçu ordinateur depuis un smartphone, le menu était logé à gauche et à moitié visible, capture à l’appui. Le
 panneau ressortait de nouveau par la gauche, libellés rognés (« grandir »,
 « arcours », « ffichage »).
 
@@ -406,11 +403,7 @@ le fait l'utilisateur, puis exige que le panneau et ses lignes restent dans la
 fenêtre. C'est la première fois que ce défaut est **re-mesuré** au lieu d'être
 déduit d'une capture.
 
-**Puis la troisième règle a été jetée (30 octobre 2026).** Retour d'usage, dans
-la même heure : « il faut que ce soit adapté à chaque variable d'affichage, car
-personne ne fait plus de plein écran constant ! Les gens règlent leurs fenêtres
-en fonction de leurs usages et modulent constamment. Donc il faut que la gestion
-soit dynamique et non sur des valeurs fixes. » C'était juste, et cela nommait le
+**Puis la troisième règle a été jetée (30 octobre 2026).** Retour d’usage, dans la même heure : la gestion devait s’adapter à chaque variable d’affichage, de façon dynamique plutôt que sur des valeurs fixes, les fenêtres étant réglées en continu selon les usages. C'était juste, et cela nommait le
 défaut de méthode : depuis le 28 octobre, on empilait des points de rupture —
 `right: 0`, puis `min-width: 761px and min-height: 561px`, puis `min-width:
 921px` — et chacun laissait passer le format qu'on n'avait pas imaginé.
@@ -467,8 +460,7 @@ l'attribut `open` attrape la restauration du navigateur comme un clic.
 
 ## 6 sexies. Finitions du panneau : la qualité se mesure aussi à l'écran (23 octobre 2026)
 
-Retour d'usage après la fusion : « c'est un affichage de haute qualité qu'il faut,
-pas un truc de basse qualité ». Le panneau fonctionnait, mais quatre défauts se
+Retour d’usage après la fusion : la qualité de l’affichage devait être irréprochable. Le panneau fonctionnait, mais quatre défauts se
 voyaient à la capture, aucun à la lecture du code.
 
 | Défaut | Mesure avant | Correction |
@@ -530,9 +522,7 @@ un téléphone réel reste à constater, en particulier les ombres du panneau.
 
 ## 6 septies. Le pied de page, remis d'aplomb puis centré (23 octobre 2026)
 
-Deux signalements, deux passages. Le premier, avec capture : « le bas de page
-est mal présenté, c'est anarchique ». Le second, après publication : « l'affichage
-devrait être centré ! Ce serait plus joli ! ».
+Deux signalements, deux passages. Le premier, avec capture : le bas de page était mal présenté et désordonné. Le second, après publication : l’affichage devait être centré.
 
 ### Premier passage : le point orphelin
 
@@ -651,8 +641,7 @@ sur un écran à très forte densité reste à constater.
 
 ### Quatrième passage : la mention d'impression sur sa propre ligne (25 octobre 2026)
 
-Signalement, capture à l'appui : « la phrase commence juste derrière le point et
-se retrouve coupée » — la mention « Une copie imprimée n'est pas une version
+Signalement, capture à l’appui : une phrase commençait juste derrière un point et se retrouvait coupée — la mention « Une copie imprimée n'est pas une version
 certifiée » s'affichait au milieu d'une ligne centrée, coupée après « Une copie
 imprimée ».
 
@@ -2107,8 +2096,7 @@ navigateur, et trois d'entre elles iraient dans le sens d'un dessin plus pauvre.
 Les sections 30 et 31 laissent sept propositions ouvertes ; la section 33 les
 reprend une par une avec les bandes exactes mesurées, et corrige deux phrases trop
 sûres d'elles. Celles-ci restent la trace de l'état du matin. Elles sont tranchées ici,
-sur la mesure, avec une consigne reçue telle quelle : « dans tous les cas de figure,
-qualité et professionnel ». Ce qui suit n'est donc pas le résultat d'une règle, mais
+sur la mesure, avec une consigne reçue : un rendu de qualité et professionnel, dans tous les cas de figure. Ce qui suit n'est donc pas le résultat d'une règle, mais
 de décisions prises avec ce que la règle a mesuré — et deux d'entre elles retirent un
 dessin au lieu de l'ajuster.
 
@@ -2931,9 +2919,7 @@ contrôle le voit.
 
 ## 17. Le mode réduit est un choix, pas un effet de la fenêtre (5 novembre 2026)
 
-**Retour d'usage :** « j'ai repéré un décrochage du mode réduit dans le menu
-quand on est en vu ordinateur, le mode réduit saute au moment où l'on clic sur
-un élément du menu ». Ce n'est pas le panneau qui se décroche : c'est l'en-tête
+**Retour d’usage :** en vue ordinateur, le mode réduit sautait au clic sur un élément du menu. Ce n'est pas le panneau qui se décroche : c'est l'en-tête
 qui change de hauteur sur la page chargée par le lien.
 
 Le relevé, en Chromium headless sur l'aperçu local :
