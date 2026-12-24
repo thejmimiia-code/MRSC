@@ -94,3 +94,13 @@ moteur, et leur pastille « aucune promesse de temps réel » est conservée.
   https://www.data.gouv.fr/api/1/datasets/resultats-nationaux-des-observatoires-locaux-des-loyers/
 - `data-economie-carburants-api` et `data-gouv-carburants` — fiches et export
   du même flux DGCCRF, déjà au registre.
+
+## Source consultée le même jour pour le bilan ÉVA du site
+
+- `amont-extension-eva` — thejmimiia-code, extension ÉVA du dépôt amont du
+  simulateur (manifeste, protocole 4.2.3) :
+  https://github.com/thejmimiia-code/D-mocratie-et-politique-du-peuple-pour-le-peuple-par-le-peuple/blob/HEAD/extension_eva/manifest.json
+  (extrait daté du 24 décembre 2026 dans
+  `docs/rd/sources-primaires/amont-extension-eva.txt`). C’est la source du
+  paragraphe « extension ÉVA » ajouté le même jour à la section bilan de
+  `eva.html`.

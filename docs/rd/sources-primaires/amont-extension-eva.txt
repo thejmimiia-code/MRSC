@@ -1,0 +1,12 @@
+id = amont-extension-eva
+url = https://github.com/thejmimiia-code/D-mocratie-et-politique-du-peuple-pour-le-peuple-par-le-peuple/blob/HEAD/extension_eva/manifest.json
+date = 2026-12-24
+empreinte = ae3cc8d0995d28cd03c6fbc62c18d81acc7032cc5dfef572ec3e3002631f867e
+---
+Dépôt amont du simulateur (même propriétaire), dossier extension_eva/, consulté le 24 décembre 2026 via l’API GitHub.
+
+manifest.json : protocole « evax_protocol » 4.2.3, identification id « politique.simulateur », nom « Simulateur Macro-Politique & Démocratique », version 1.2.0, auteur « ÉVA_locale & Jean » ; point d’entrée main.py, classe ExtensionSimulateurPolitique ; communication : souscription à « politique.simulation.demande.v1 », publication sur « politique.simulation.reponse.v1 » ; permissions sandbox, chargement paresseux.
+
+CHANGELOG.md du même dépôt, entrée [1.0.0] — 2026-09-20 : « Extension ÉVA (Protocole v4.2.3) : intégration du moteur dans le cerveau cognitif d’ÉVA. » Une entrée ultérieure précise que les scénarios double_mandature et alternance_2032 sont aussi exposés à l’adaptateur ÉVA, « 11 scénarios au total ».
+
+main.py (8 146 octets) : l’extension importe EventBus depuis eva.extensions.bus et retombe sur un bus local autonome quand ce module est absent (« Mode autonome / fallback hors superviseur ÉVA »). Le dépôt ne contient pas de paquet eva/ : le superviseur ÉVA n’y est pas présent.

@@ -15579,3 +15579,87 @@ sources = []
 mesures = ["outils/memoire-eva.py", "outils/verifier-plan-eva.py", "docs/rd/eva/plan.toml"]
 constat = "La section ÉVA du site reçoit un bilan daté du 24 décembre 2026 issu du plan de recherche vérifié : cinq phases faites (mémoire à trois horizons de 546 entrées, graphe de 355 nœuds et 790 arêtes, couverture des branches, refus d’une capacité sans test), un rappel mesuré le jour même (médiane 27,718 ms, maximum 29,938 ms sur dix requêtes, budget 1 500 ms), trois phases bloquées faute de personne ou de décision, deux phases hors de portée avec refus motivé, et les limites des réussites elles-mêmes."
 limite = "Le bilan décrit l’index et les registres du dépôt, pas une pensée ni une capacité d’IA démontrée : l’index retrouve des mots sans comprendre les questions, le résumé est une première phrase, et la continuité repose sur le dépôt et sa copie distante, sans sauvegarde hors dépôt décidée."
+
+[[edition]]
+chemin = "docs/rd/chiffres-actuels-temps-reel-2026-12-24.md"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "59d38be93c8bc2c9cfd32bf754bcc39ceee29140e6980e15bca21b798ca7088b"
+empreinte_apres = "4c6dc9fff2b2942f6dd576cd8643440f3441f8c224bb349f8bff7d1802b3079d"
+nature = "fait-source"
+sources = ["amont-extension-eva"]
+mesures = []
+constat = "Le bilan ÉVA du site gagne ce que les dépôts GitHub du compte contiennent réellement : dans le dépôt amont du simulateur, une extension ÉVA (protocole 4.2.3, manifeste et adaptateur main.py, onze scénarios exposés, bus d’événements d’ÉVA avec repli autonome, banc de tests dédié) — source datée au registre ; la limite correspondante est écrite (le superviseur ÉVA n’est pas dans le dépôt) ; comptes du plan recalculés (750 fichiers) et mémoire régénérée."
+limite = "L’intégration de l’extension au cœur d’ÉVA n’est attestée que par l’adaptateur, son CHANGELOG et ses tests amont, pas par une exécution supervisée observée depuis ce dépôt ; le dépôt nanoGPT du compte ne contient aucun contenu ÉVA (recherche du 24 décembre 2026 : zéro résultat)."
+
+[[edition]]
+chemin = "docs/rd/eva/memoire.json"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "2dae90850446dba554da86f5002a149f9249869e5eebf26c266ca9bdeba0eb37"
+empreinte_apres = "8fb280eec54bbf0f35ed08cf6c5887f742cbbadfd729fec81f561659bf88f7a1"
+nature = "fait-source"
+sources = ["amont-extension-eva"]
+mesures = []
+constat = "Le bilan ÉVA du site gagne ce que les dépôts GitHub du compte contiennent réellement : dans le dépôt amont du simulateur, une extension ÉVA (protocole 4.2.3, manifeste et adaptateur main.py, onze scénarios exposés, bus d’événements d’ÉVA avec repli autonome, banc de tests dédié) — source datée au registre ; la limite correspondante est écrite (le superviseur ÉVA n’est pas dans le dépôt) ; comptes du plan recalculés (750 fichiers) et mémoire régénérée."
+limite = "L’intégration de l’extension au cœur d’ÉVA n’est attestée que par l’adaptateur, son CHANGELOG et ses tests amont, pas par une exécution supervisée observée depuis ce dépôt ; le dépôt nanoGPT du compte ne contient aucun contenu ÉVA (recherche du 24 décembre 2026 : zéro résultat)."
+
+[[edition]]
+chemin = "docs/rd/plan-projet-complet-2026-11-11.md"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "a2c5ab07aa9fcda051f7ca20cf655b39c446a580dab695cc69b97e948a7e968e"
+empreinte_apres = "175ef02ffedcec90bb13f9cd7660428df095e795bcfeea60b67ea5cfa6af7ff6"
+nature = "fait-source"
+sources = ["amont-extension-eva"]
+mesures = []
+constat = "Le bilan ÉVA du site gagne ce que les dépôts GitHub du compte contiennent réellement : dans le dépôt amont du simulateur, une extension ÉVA (protocole 4.2.3, manifeste et adaptateur main.py, onze scénarios exposés, bus d’événements d’ÉVA avec repli autonome, banc de tests dédié) — source datée au registre ; la limite correspondante est écrite (le superviseur ÉVA n’est pas dans le dépôt) ; comptes du plan recalculés (750 fichiers) et mémoire régénérée."
+limite = "L’intégration de l’extension au cœur d’ÉVA n’est attestée que par l’adaptateur, son CHANGELOG et ses tests amont, pas par une exécution supervisée observée depuis ce dépôt ; le dépôt nanoGPT du compte ne contient aucun contenu ÉVA (recherche du 24 décembre 2026 : zéro résultat)."
+
+[[edition]]
+chemin = "docs/rd/plan-projet-complet-2026-11-11.toml"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "cf624edc215fe837b79681769203f4bb2d97c526e6ebf64d133e618fce1cb294"
+empreinte_apres = "af380d379657ebb31f9567f567262ef3deb5f83dd5b040433e7e6f4f4656c9ac"
+nature = "fait-source"
+sources = ["amont-extension-eva"]
+mesures = []
+constat = "Le bilan ÉVA du site gagne ce que les dépôts GitHub du compte contiennent réellement : dans le dépôt amont du simulateur, une extension ÉVA (protocole 4.2.3, manifeste et adaptateur main.py, onze scénarios exposés, bus d’événements d’ÉVA avec repli autonome, banc de tests dédié) — source datée au registre ; la limite correspondante est écrite (le superviseur ÉVA n’est pas dans le dépôt) ; comptes du plan recalculés (750 fichiers) et mémoire régénérée."
+limite = "L’intégration de l’extension au cœur d’ÉVA n’est attestée que par l’adaptateur, son CHANGELOG et ses tests amont, pas par une exécution supervisée observée depuis ce dépôt ; le dépôt nanoGPT du compte ne contient aucun contenu ÉVA (recherche du 24 décembre 2026 : zéro résultat)."
+
+[[edition]]
+chemin = "docs/rd/relecture-contenus.toml"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "1d13f393b06529ea02722a827fa156e7ba3052b8a32c086af3ded7ab27ebe7a0"
+empreinte_apres = "4121647948aead81c62161bfc4a636c6790262692110c9a32010318fade9d5f0"
+nature = "fait-source"
+sources = ["amont-extension-eva"]
+mesures = []
+constat = "Le bilan ÉVA du site gagne ce que les dépôts GitHub du compte contiennent réellement : dans le dépôt amont du simulateur, une extension ÉVA (protocole 4.2.3, manifeste et adaptateur main.py, onze scénarios exposés, bus d’événements d’ÉVA avec repli autonome, banc de tests dédié) — source datée au registre ; la limite correspondante est écrite (le superviseur ÉVA n’est pas dans le dépôt) ; comptes du plan recalculés (750 fichiers) et mémoire régénérée."
+limite = "L’intégration de l’extension au cœur d’ÉVA n’est attestée que par l’adaptateur, son CHANGELOG et ses tests amont, pas par une exécution supervisée observée depuis ce dépôt ; le dépôt nanoGPT du compte ne contient aucun contenu ÉVA (recherche du 24 décembre 2026 : zéro résultat)."
+
+[[edition]]
+chemin = "eva.html"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "a6e522aa4a522adac9aeb0c365a72c23ab598432877724c8b8b009571b0bc08a"
+empreinte_apres = "bf68a7c792a2046b69379bc807e8653a5d8ea7632cd70d54780f9b2886ed93ec"
+nature = "fait-source"
+sources = ["amont-extension-eva"]
+mesures = []
+constat = "Le bilan ÉVA du site gagne ce que les dépôts GitHub du compte contiennent réellement : dans le dépôt amont du simulateur, une extension ÉVA (protocole 4.2.3, manifeste et adaptateur main.py, onze scénarios exposés, bus d’événements d’ÉVA avec repli autonome, banc de tests dédié) — source datée au registre ; la limite correspondante est écrite (le superviseur ÉVA n’est pas dans le dépôt) ; comptes du plan recalculés (750 fichiers) et mémoire régénérée."
+limite = "L’intégration de l’extension au cœur d’ÉVA n’est attestée que par l’adaptateur, son CHANGELOG et ses tests amont, pas par une exécution supervisée observée depuis ce dépôt ; le dépôt nanoGPT du compte ne contient aucun contenu ÉVA (recherche du 24 décembre 2026 : zéro résultat)."
+
+[[edition]]
+chemin = "outils/verifier-relecture-contenus.py"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "04b03b1889aa2f30cf3aecb18a356b7f4a183efa049a2afb810cf82087bfaac5"
+empreinte_apres = "9ea1057074bfce494af34a90ada2b36b784ea17318fbd2eb9ffe46811deb9845"
+nature = "fait-source"
+sources = ["amont-extension-eva"]
+mesures = []
+constat = "Le bilan ÉVA du site gagne ce que les dépôts GitHub du compte contiennent réellement : dans le dépôt amont du simulateur, une extension ÉVA (protocole 4.2.3, manifeste et adaptateur main.py, onze scénarios exposés, bus d’événements d’ÉVA avec repli autonome, banc de tests dédié) — source datée au registre ; la limite correspondante est écrite (le superviseur ÉVA n’est pas dans le dépôt) ; comptes du plan recalculés (750 fichiers) et mémoire régénérée."
+limite = "L’intégration de l’extension au cœur d’ÉVA n’est attestée que par l’adaptateur, son CHANGELOG et ses tests amont, pas par une exécution supervisée observée depuis ce dépôt ; le dépôt nanoGPT du compte ne contient aucun contenu ÉVA (recherche du 24 décembre 2026 : zéro résultat)."

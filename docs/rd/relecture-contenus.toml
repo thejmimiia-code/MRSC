@@ -741,6 +741,17 @@ permet = "Prouver la forme JSON des enregistrements relevés à chaque affichage
 limites = "Un appel limité à trois lignes ne prouve ni la pagination complète (1 000 lignes par page suivies jusqu’à `total_count`), ni les délais de réponse, ni l’en-tête CORS attendu par le relevé direct depuis le navigateur. Le volume annoncé peut varier d’un relevé à l’autre sans que le schéma change ; seuls les refus écrits du banc gardent le relevé honnête."
 
 [[source]]
+id = "amont-extension-eva"
+extrait = "docs/rd/sources-primaires/amont-extension-eva.txt"
+editeur = "thejmimiia-code"
+titre = "Extension ÉVA du simulateur — manifeste et adaptateur du dépôt amont (protocole 4.2.3)"
+url = "https://github.com/thejmimiia-code/D-mocratie-et-politique-du-peuple-pour-le-peuple-par-le-peuple/blob/HEAD/extension_eva/manifest.json"
+consulte_le = 2026-12-24
+ancre = "politique.simulateur"
+permet = "Prouver que le moteur du simulateur est emballé comme extension ÉVA dans le dépôt amont du projet (protocole 4.2.3, adaptateur au bus d’événements, onze scénarios exposés, repli autonome quand le superviseur ÉVA est absent), et dater cette intégration par le CHANGELOG du même dépôt."
+limites = "Le dépôt amont ne contient pas le superviseur ÉVA lui-même (aucun paquet eva/) : l’intégration au « cœur cognitif » n’est attestée que par l’adaptateur, son CHANGELOG et un banc de tests situé dans ce même dépôt, pas par une exécution supervisée observée depuis le site. La copie du simulateur intégrée au site MRSC (8 octobre 2026) ne contient pas ce dossier."
+
+[[source]]
 id = "data-gouv-loyers-api"
 extrait = "docs/rd/sources-primaires/data-gouv-loyers-api.txt"
 editeur = "data.gouv.fr — Observatoires Locaux des Loyers"
