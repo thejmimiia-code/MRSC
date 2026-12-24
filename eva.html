@@ -224,7 +224,7 @@
         <div class="ai-section-intro">
           <p class="eyebrow">Bilan de recherche · 24 décembre 2026</p>
           <h2 id="bilan-rd-eva-title">Ce qui a fonctionné, ce qui est bloqué, ce qui est refusé</h2>
-          <p>Le projet ÉVA tient un plan de recherche en douze phases, vérifié par un contrôle automatique : aucune phase ne peut être dite « faite » sans un test, ni « hors de portée » sans une condition écrite. Au 24 décembre 2026, le bilan est de cinq phases abouties, deux en cours, trois en attente d’une condition extérieure au dépôt, et deux hors de portée avec un refus motivé.</p>
+          <p>Le projet ÉVA tient un plan de recherche en douze phases, vérifié par un contrôle automatique : aucune phase ne peut être dite « faite » sans un test, ni « hors de portée » sans une condition écrite. Au 24 décembre 2026, le bilan est de cinq phases abouties, deux en cours, trois en attente d’une condition extérieure au dépôt, et deux hors de portée avec un refus motivé. Le <a href="#resultats-eva">tableau synoptique</a> qui suit le bilan reprend ces résultats en un coup d’œil.</p>
         </div>
         <div class="eva-listes-grid">
           <article class="eva-liste" aria-labelledby="bilan-fonctionne-title">
@@ -263,6 +263,97 @@
           </ul>
           <p>Le détail des phases, de leurs preuves et de leurs conditions est tenu dans le dépôt du projet et contrôlé à chaque publication. Ce bilan ne change pas la prudence de cette page : aucune conscience acquise n’est revendiquée, et les plafonds de matériel validés le 24 décembre 2026 ne sont ni des achats réalisés ni des capacités démontrées.</p>
         </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="resultats-eva" aria-labelledby="resultats-eva-title">
+      <div class="container">
+        <div class="ai-section-intro">
+          <p class="eyebrow">Synthèse · 24 décembre 2026</p>
+          <h2 id="resultats-eva-title">Résultats ÉVA en un coup d’œil</h2>
+          <p>Ce tableau reprend les résultats effectivement constatés au 24 décembre 2026 dans les dépôts du projet et les bancs rejoués le jour même. Chaque ligne nomme sa preuve et ce qu’elle n’établit pas : aucune ne démontre de conscience, d’émotions ni d’identité vécue.</p>
+        </div>
+        <p class="table-scroll-hint">Sur petit écran ou avec un fort zoom, faites défiler ce tableau horizontalement pour lire toutes ses colonnes.</p>
+        <div class="table-scroll" role="region" aria-labelledby="resultats-eva-caption" tabindex="0">
+          <table class="trace-table" aria-labelledby="resultats-eva-title">
+            <caption id="resultats-eva-caption">Résultats ÉVA constatés au 24 décembre 2026, avec leur preuve et leur limite</caption>
+            <thead>
+              <tr>
+                <th scope="col">Chantier</th>
+                <th scope="col">Résultat obtenu</th>
+                <th scope="col">Comment c’est prouvé</th>
+                <th scope="col">Limite — ce que ça n’établit pas</th>
+                <th scope="col">État</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Mémoire à trois horizons</th>
+                <td>546 entrées indexées (11 à court terme, 466 à moyen terme, 69 à long terme) ; chaque entrée renvoie à sa source par un chemin et un numéro de ligne, sans recopier les documents.</td>
+                <td>Banc de la mémoire rejoué le 24 décembre 2026 : 10 cas verts, index régénéré à l’identique depuis une copie fraîche.</td>
+                <td>L’index retrouve des mots et des pointeurs ; il ne comprend pas une question. Un fait écrit nulle part reste introuvable.</td>
+                <td>Fait</td>
+              </tr>
+              <tr>
+                <th scope="row">Rappel dans l’index</th>
+                <td>Médiane de 31,963 millisecondes et maximum de 36,715 millisecondes sur 10 requêtes réelles, pour un budget déclaré de 1 500 millisecondes ; aucun résultat absent.</td>
+                <td>Mesure rejouée le 24 décembre 2026 (`memoire-eva.py --evaluer`).</td>
+                <td>Ce chiffre mesure l’index, pas la pertinence du résultat ni une réponse humaine ; c’est un relevé ponctuel, pas une garantie.</td>
+                <td>En cours — mesure continue</td>
+              </tr>
+              <tr>
+                <th scope="row">Plan de recherche en 12 phases</th>
+                <td>5 phases faites, 2 en cours, 3 en attente, 2 hors de portée ; toutes les branches du portefeuille sont nommées dans au moins une phase.</td>
+                <td>Vérificateur du plan cohérent le 24 décembre 2026 ; banc du vérificateur : 9 cas verts (capacité sans test refusée, refus sans condition refusé).</td>
+                <td>Un statut de phase décrit l’avancement dans le dépôt ; il ne prouve pas un fonctionnement hors du dépôt.</td>
+                <td>Mixte — voir le bilan</td>
+              </tr>
+              <tr>
+                <th scope="row">Graphe dérivé des registres</th>
+                <td>355 nœuds et 790 arêtes reliant phases, branches du projet, avancées et preuves, en deux formats lisibles par des outils graphiques.</td>
+                <td>Régénération de la mémoire ÉVA le 24 décembre 2026 (graphe dérivé, jamais saisi à la main).</td>
+                <td>Le graphe n’ajoute rien à ce que les registres disent déjà : c’est une navigation, pas une connaissance nouvelle.</td>
+                <td>Fait (dérivé)</td>
+              </tr>
+              <tr>
+                <th scope="row">Extension ÉVA du moteur (dépôt amont)</th>
+                <td>Protocole 4.2.3 : onze scénarios exposés sur le bus d’événements, contrôle de santé, et repli sur un bus local autonome quand le superviseur ÉVA est absent.</td>
+                <td>Banc dédié présent dans le dépôt amont : 4 cas (identifiant obligatoire, cycle de vie, demandes et réponses sur le bus).</td>
+                <td>Le superviseur ÉVA lui-même n’est pas dans le dépôt : l’intégration supervisée n’est pas démontrée depuis le site, seul l’adaptateur et son repli le sont.</td>
+                <td>Constaté dans le dépôt amont</td>
+              </tr>
+              <tr>
+                <th scope="row">Entraînement EVA (fork nanoGPT)</th>
+                <td>Configuration « course 4 » : reprise à 50 000 itérations vers une cible de 100 000, corpus annoncé de 313 millions de tokens, vocabulaire BPE de 32 000 entrées, modèle de 41 millions de paramètres.</td>
+                <td>Configuration, script d’inférence et échantillon de sortie lus dans le fork le 24 décembre 2026.</td>
+                <td>La production conservée à 50 000 itérations est incohérente (phrases sans suite, boucles) ; ni les données du corpus ni les poids ne sont versionnés : l’entraînement n’est pas rejouable depuis cette source, et aucun résultat au-delà de la reprise n’est consigné.</td>
+                <td>Résultat négatif documenté</td>
+              </tr>
+              <tr>
+                <th scope="row">Contrôle continu du site</th>
+                <td>Chaque publication rejoue la relecture des contenus, les contrôles de qualité et les vérifications navigateur ; un échec bloque la mise en ligne.</td>
+                <td>Workflows de contrôle verts sur les fusions du 24 décembre 2026 (relecture, qualité, graphismes), puis revérifiés sur `main` après fusion.</td>
+                <td>Un contrôle vert prouve que les bancs passent ; il ne vaut ni validation humaine ni preuve scientifique des contenus.</td>
+                <td>En permanence</td>
+              </tr>
+              <tr>
+                <th scope="row">Matériel et financements</th>
+                <td>Plafonds validés le 24 décembre 2026 : calculateur fixe IA 11 000 € TTC, poste mobile de développement 9 000 € TTC, sécurité électrique 1 500 € TTC — total 21 500 € TTC. Aucun achat réalisé.</td>
+                <td>Validation de Jean, fondateur, qui supervise les parties techniques et financières, à partir des besoins minimaux constatés lors de ses essais sur son propre matériel.</td>
+                <td>Un plafond n’est ni un prix constaté ni un achat : chaque acquisition exigera un devis daté inférieur ou égal au plafond, couvert par les dons collectés.</td>
+                <td>Validé — à exécuter</td>
+              </tr>
+              <tr>
+                <th scope="row">Conditions encore ouvertes</th>
+                <td>Trois phases attendent une personne ou une décision (relecteur désigné, choix d’une voix, relecture éditoriale de la persona) ; deux sont hors de portée avec leurs conditions écrites (conscience et corps ; parité avec les délais humains).</td>
+                <td>Plan ÉVA : chaque attente et chaque refus porte sa condition ; le vérificateur refuse une date future ou un refus sans condition.</td>
+                <td>Aucune date n’est promise ; la conscience, les émotions et l’identité vécue restent non démontrées.</td>
+                <td>En attente / hors de portée</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="learning-level-note"><strong>Lecture :</strong> « Fait » désigne une phase du plan aboutie avec son test ; les autres états nomment ce qui est en cours, constaté ailleurs, négatif, validé sans être exécuté, ou conditionné. Le détail des preuves reste dans le <a href="#bilan-rd-eva">bilan ci-dessus</a>.</p>
       </div>
     </section>
 
