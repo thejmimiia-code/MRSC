@@ -10,9 +10,7 @@ exécutable : `outils/verifier-relecture-contenus.py`, câblée dans la CI et
 
 Le 7 novembre 2026, après la mise en ligne des six apparences, la consigne a été
 explicite : la relecture est à faire par une **nouvelle étape de vérification**,
-avec vérifications des sources sûres, parce que la personne ne va pas « se cogner
-la lecture de millier de lignes ». Elle peut en revanche « voir un rendu à l'œil
-pour valider un placement, un style, une construction ».
+avec vérifications des sources sûres, parce que la personne n’a pas à lire des milliers de lignes. Elle peut en revanche valider un placement, un style, une construction sur le rendu à l'œil.
 
 La frontière est donc celle-ci, et elle est gardée par le contrôle :
 

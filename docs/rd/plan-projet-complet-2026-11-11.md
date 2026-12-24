@@ -1,6 +1,6 @@
 # Plan complet du projet M.R.S.C. — R&D, innovation et prospective
 
-**Lot du 11 novembre 2026, 16 h 48 UTC. Demande reprise mot pour mot : « continues et fais toute la R et D, l’innovation et la prospective, avec un plan complet sur l’ensemble du projet ».** Ce document n’est ni une décision, ni une validation, ni une clôture : c’est une carte datée, attribuée à l’agent, gardée par `outils/verifier-plan-projet.py` et par `outils/test_mutations_plan_projet.py`. Il complète `docs/rd/plan-complet-rd-innovation-prospective.md`, qui cartographiait les 19 initiatives et sept chantiers sans encore couvrir la totalité des fichiers du dépôt.
+**Lot du 11 novembre 2026, 16 h 48 UTC. Demande : poursuivre la R et D, l’innovation et la prospective, avec un plan complet sur l’ensemble du projet.** Ce document n’est ni une décision, ni une validation, ni une clôture : c’est une carte datée, attribuée à l’agent, gardée par `outils/verifier-plan-projet.py` et par `outils/test_mutations_plan_projet.py`. Il complète `docs/rd/plan-complet-rd-innovation-prospective.md`, qui cartographiait les 19 initiatives et sept chantiers sans encore couvrir la totalité des fichiers du dépôt.
 
 ## 1. Portée, méthode et demande
 

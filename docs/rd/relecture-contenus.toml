@@ -14,7 +14,7 @@
 [meta]
 version = 1
 date_relecture = 2026-11-07
-dates_lots = [2026-11-07, 2026-11-12, 2026-11-14, 2026-11-16]
+dates_lots = [2026-11-07, 2026-11-12, 2026-11-14, 2026-11-16, 2026-12-24]
 auteur = "agent"
 lot = "apparences-du-7-novembre-2026-et-declaration-fraudes-du-12-novembre-2026-et-cout-de-la-vie-du-14-novembre-2026"
 statut = "relu-par-agent-sources-confrontees"
@@ -730,12 +730,23 @@ permet = "Prouver la forme réelle des données collectées — une ligne par st
 limites = "Un appel de contrôle sur une ligne ne prouve pas la stabilité du schéma : un champ renommé ferait refuser la collecte, pas produire un chiffre faux, mais l’outil ne teste que le champ département. Les prix absents (`null`) ne sont pas distingués d’un carburant non vendu par la station."
 
 [[source]]
+id = "data-economie-carburants-records"
+extrait = "docs/rd/sources-primaires/data-economie-carburants-records.txt"
+editeur = "DGCCRF / data.economie.gouv.fr"
+titre = "Prix des carburants — enregistrements de la plateforme Opendatasoft (API explore v2.1)"
+url = "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/prix-des-carburants-en-france-flux-instantane-v2/records"
+consulte_le = 2026-12-24
+ancre = "code_departement"
+permet = "Prouver la forme JSON des enregistrements relevés à chaque affichage — `total_count` et lignes par station avec `code_departement` et prix — ainsi que le volume annoncé par la source le jour du relevé (9 853 stations)."
+limites = "Un appel limité à trois lignes ne prouve ni la pagination complète (1 000 lignes par page suivies jusqu’à `total_count`), ni les délais de réponse, ni l’en-tête CORS attendu par le relevé direct depuis le navigateur. Le volume annoncé peut varier d’un relevé à l’autre sans que le schéma change ; seuls les refus écrits du banc gardent le relevé honnête."
+
+[[source]]
 id = "data-gouv-loyers-api"
 extrait = "docs/rd/sources-primaires/data-gouv-loyers-api.txt"
 editeur = "data.gouv.fr — Observatoires Locaux des Loyers"
 titre = "Résultats nationaux des observatoires locaux des loyers — réponse de l’API du jeu de données"
 url = "https://www.data.gouv.fr/api/1/datasets/resultats-nationaux-des-observatoires-locaux-des-loyers/"
-consulte_le = 2026-11-14
+consulte_le = 2026-12-24
 ancre = "Base_OP_2025_Nationale.csv"
 permet = "Prouver que la licence est ouverte, qu’une ressource nationale par année existe, et que le collecteur peut la trouver par son intitulé plutôt que par une adresse écrite en dur — l’adresse du fichier change à chaque millésime."
 limites = "La réponse décrit la fiche, pas les loyers : elle ne dit ni combien de territoires sont observés, ni si la ressource de l’année est complète. Un intitulé de ressource reformulé ferait refuser la collecte — c’est voulu, mais cela signifie qu’un millésime peut manquer sans qu’aucun chiffre ne soit faux."

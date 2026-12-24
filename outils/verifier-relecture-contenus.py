@@ -61,6 +61,7 @@ RAPPORTS = (
     RAPPORT,
     RACINE / "docs" / "rd" / "relecture-fraudes-declaration-2026-11-12.md",
     RACINE / "docs" / "rd" / "relecture-couts-vie-chere-2026-11-14.md",
+    RACINE / "docs" / "rd" / "chiffres-actuels-temps-reel-2026-12-24.md",
 )
 JS = RACINE / "assets" / "js" / "site.js"
 CSS = RACINE / "assets" / "css" / "site.css"

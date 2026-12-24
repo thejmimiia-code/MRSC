@@ -228,11 +228,141 @@
     gazole: "Gazole", sp95: "SP95", sp98: "SP98", e10: "SP95-E10", e85: "E85", gplc: "GPLc"
   };
 
+  // Le flux des prix des carburants (DGCCRF) est rafraîchi toutes les dix
+  // minutes : un fichier collecté il y a des semaines ne doit jamais être
+  // présenté comme le prix du jour. À chaque affichage, la page relève donc
+  // le flux en direct — ou via le relais du site quand il existe — et ne
+  // retombe sur la dernière collecte que si la source ne répond pas, en la
+  // datant comme telle. La pagination suit `total_count` annoncé par la
+  // source, par pages de 1 000 lignes bornées en nombre et en délai, avec
+  // les mêmes gardes que le collecteur du dépôt (prix plausibles entre
+  // 0,50 et 3,50 €/L, au moins 3 000 stations et 50 départements couverts).
+  var SOURCE_CARBURANTS = "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/prix-des-carburants-en-france-flux-instantane-v2/records";
+  var SOURCE_LOYERS_API = "https://www.data.gouv.fr/api/1/datasets/resultats-nationaux-des-observatoires-locaux-des-loyers/";
+  var RELAIS_CARBURANTS = "api/carburants-live";
+  var COLONNES_CARBURANTS = {
+    gazole_prix: "gazole", sp95_prix: "sp95", sp98_prix: "sp98",
+    e10_prix: "e10", e85_prix: "e85", gplc_prix: "gplc"
+  };
+  var PRIX_MIN = 0.5;
+  var PRIX_MAX = 3.5;
+  var MIN_STATIONS_DIRECT = 3000;
+  var MIN_DEPARTEMENTS_DIRECT = 50;
+  var PAGE_DIRECT = 1000;
+  var MAX_PAGES_DIRECT = 15;
+  var DELAI_DIRECT_MS = 8000;
+  var carburantsMode = null;
+
+  function requeteBornee(url) {
+    if (typeof AbortController === "undefined") {
+      return fetch(url).then(function (reponse) {
+        if (!reponse.ok) throw new Error(String(reponse.status));
+        return reponse.json();
+      });
+    }
+    var controleur = new AbortController();
+    var minuteur = setTimeout(function () { controleur.abort(); }, DELAI_DIRECT_MS);
+    return fetch(url, { signal: controleur.signal })
+      .then(function (reponse) {
+        if (!reponse.ok) throw new Error(String(reponse.status));
+        return reponse.json();
+      })
+      .then(
+        function (donnees) { clearTimeout(minuteur); return donnees; },
+        function (erreur) { clearTimeout(minuteur); throw erreur; }
+      );
+  }
+
+  function heureFr(iso) {
+    if (!iso || iso.length < 16) return "";
+    return iso.slice(11, 16);
+  }
+
+  function medianesDirect(lignes) {
+    var valeurs = {};
+    var actives = 0;
+    lignes.forEach(function (ligne) {
+      if (!ligne || typeof ligne !== "object") return;
+      var dep = String(ligne.code_departement || "").trim();
+      if (!/^(\d{2}|2[AB])$/.test(dep)) return;
+      var active = false;
+      Object.keys(COLONNES_CARBURANTS).forEach(function (colonne) {
+        var brut = ligne[colonne];
+        if (typeof brut !== "number" || !isFinite(brut)) return;
+        if (brut < PRIX_MIN || brut > PRIX_MAX) return;
+        active = true;
+        var nom = COLONNES_CARBURANTS[colonne];
+        if (!valeurs[dep]) valeurs[dep] = {};
+        if (!valeurs[dep][nom]) valeurs[dep][nom] = [];
+        valeurs[dep][nom].push(brut);
+      });
+      if (active) actives += 1;
+    });
+    var departements = {};
+    Object.keys(valeurs).forEach(function (dep) {
+      Object.keys(valeurs[dep]).forEach(function (nom) {
+        var prix = valeurs[dep][nom].slice().sort(function (a, b) { return a - b; });
+        var milieu = Math.floor(prix.length / 2);
+        var med = prix.length % 2 ? prix[milieu] : (prix[milieu - 1] + prix[milieu]) / 2;
+        if (!departements[dep]) departements[dep] = {};
+        departements[dep][nom] = {
+          mediane: Math.round(med * 1000) / 1000,
+          stations: prix.length
+        };
+      });
+    });
+    if (Object.keys(departements).length < MIN_DEPARTEMENTS_DIRECT) return null;
+    return { departements: departements, stations: actives };
+  }
+
+  function releverCarburantsDirect() {
+    var lignes = [];
+    var total = null;
+    function page(offset) {
+      var url = SOURCE_CARBURANTS + "?limit=" + PAGE_DIRECT + "&offset=" + offset +
+        "&order_by=code_departement&select=code_departement," +
+        Object.keys(COLONNES_CARBURANTS).join(",");
+      return requeteBornee(url).then(function (charge) {
+        if (!charge || !Array.isArray(charge.results)) throw new Error("format inattendu");
+        if (typeof charge.total_count === "number") total = charge.total_count;
+        lignes = lignes.concat(charge.results);
+        var suivant = offset + charge.results.length;
+        if (!charge.results.length || (total !== null && suivant >= total)) return lignes;
+        if (suivant / PAGE_DIRECT >= MAX_PAGES_DIRECT) throw new Error("flux trop long");
+        return page(suivant);
+      });
+    }
+    return page(0).then(function (toutes) {
+      var calcul = medianesDirect(toutes);
+      if (!calcul || calcul.stations < MIN_STATIONS_DIRECT) {
+        throw new Error("relevé trop pauvre");
+      }
+      return {
+        departements: calcul.departements,
+        releve_le: new Date().toISOString(),
+        source: { stations: calcul.stations }
+      };
+    });
+  }
+
   function chargerCarburants() {
     if (!carburantsDemande) {
-      carburantsDemande = charger(DOSSIER + "carburants.json")
-        .then(function (donnees) { carburants = donnees; })
-        .catch(function () { carburants = null; });
+      carburantsDemande = releverCarburantsDirect()
+        .then(function (donnees) { carburants = donnees; carburantsMode = "direct"; })
+        .catch(function () {
+          return requeteBornee(RELAIS_CARBURANTS).then(function (donnees) {
+            if (!donnees || !donnees.departements || !donnees.releve_le) {
+              throw new Error("relais sans relevé");
+            }
+            carburants = donnees; carburantsMode = "relais";
+          });
+        })
+        .catch(function () {
+          return charger(DOSSIER + "carburants.json").then(function (donnees) {
+            carburants = donnees; carburantsMode = "collecte";
+          });
+        })
+        .catch(function () { carburants = null; carburantsMode = null; });
     }
     return carburantsDemande;
   }
@@ -262,9 +392,56 @@
       ligne.appendChild(valeur);
       liste.appendChild(ligne);
     });
-    note.textContent =
-      "Médiane des prix affichés par les stations du département (DGCCRF, Licence Ouverte 2.0), collecte du " +
-      dateFr(carburants.collecte_le) + ". Le prix payé dépend de la station choisie, pas du département.";
+    if (carburantsMode === "direct" || carburantsMode === "relais") {
+      var nStations = carburants.source && carburants.source.stations
+        ? nombre(carburants.source.stations) : null;
+      note.textContent =
+        "Prix relevés à l’affichage de cette page, le " +
+        dateFr(carburants.releve_le) + " à " + heureFr(carburants.releve_le) +
+        " (flux DGCCRF, Licence Ouverte 2.0" +
+        (nStations ? ", " + nStations + " stations" : "") +
+        (carburantsMode === "relais" ? ", via le relais du site" : "") +
+        ") : médiane des prix affichés par les stations du département. " +
+        "Le prix payé dépend de la station choisie, pas du département.";
+    } else {
+      note.textContent =
+        "La source en direct n’a pas répondu à cet affichage : médianes de la dernière collecte du site, le " +
+        dateFr(carburants.collecte_le) + " — ce ne sont pas les prix du jour. " +
+        "Le prix payé dépend de la station choisie, pas du département. (DGCCRF, Licence Ouverte 2.0)";
+    }
+  }
+
+  // Les loyers publiés ici sont une édition annuelle : ils ne sont jamais
+  // présentés comme les loyers d’aujourd’hui. Si la source en publie une
+  // plus récente, la page le dit à chaque affichage plutôt que de laisser
+  // croire que le tableau est à jour.
+  function verifierNouveauteLoyers() {
+    var bloc = document.querySelector("[data-loyers-annee]");
+    var note = document.querySelector("[data-loyers-nouveaute]");
+    if (!bloc || !note) return;
+    var anneeAffichee = parseInt(bloc.getAttribute("data-loyers-annee"), 10);
+    if (isNaN(anneeAffichee)) return;
+    requeteBornee(SOURCE_LOYERS_API)
+      .then(function (jeu) {
+        var plusRecente = null;
+        ((jeu && jeu.resources) || []).forEach(function (ressource) {
+          var m = /(\d{4})/.exec(ressource.title || "");
+          if (!m) return;
+          var an = parseInt(m[1], 10);
+          if (!plusRecente || an > plusRecente.annee) {
+            plusRecente = { annee: an, titre: ressource.title, modifiee: ressource.last_modified };
+          }
+        });
+        if (plusRecente && plusRecente.annee > anneeAffichee) {
+          note.textContent =
+            "Une édition plus récente est publiée par la source (« " + plusRecente.titre + " »" +
+            (plusRecente.modifiee ? ", ressource modifiée le " + dateFr(plusRecente.modifiee) : "") +
+            ") : le tableau ci-dessus reste celui de " + anneeAffichee +
+            ", la collecte du site la reprendra à son prochain passage.";
+          note.hidden = false;
+        }
+      })
+      .catch(function () { /* Rien : le tableau daté reste affiché tel quel. */ });
   }
 
   function chargerEtatRevenus() {

@@ -26,7 +26,7 @@ RACINE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RACINE))
 
 #: Fonctions propres au site (pas des routes du moteur) : ni générées, ni signalées.
-FONCTIONS_DU_SITE: tuple[str, ...] = ("verifier-source",)
+FONCTIONS_DU_SITE: tuple[str, ...] = ("verifier-source", "carburants-live")
 
 #: Routes du moteur à exposer (voir `simulateur/dashboard.py`, do_GET/do_POST).
 ROUTES: tuple[str, ...] = (
