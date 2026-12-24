@@ -15747,3 +15747,207 @@ sources = ["amont-extension-eva", "amont-nanogpt-eva"]
 mesures = []
 constat = "La page ÉVA reçoit une présentation complète de la recherche datée du 24 décembre 2026, fondée sur les tests réellement exécutés : bancs de la mémoire (10 cas) et du vérificateur du plan (9 cas) rejoués le jour même, rappel mesuré (médiane 31,963 ms, maximum 36,715 ms, budget 1 500 ms), banc amont de l’extension ÉVA (4 cas, dépôt amont), entraînement EVA du fork nanoGPT (configuration, échantillon incohérent à 50 000 itérations), et les propositions fixées de matériels et moyens (paliers A/B/C et moyens immatériels, sans aucun montant). Les aspirations à long terme (autonomie fonctionnelle élargie, multimodalité) sont présentées comme des directions non démontrées ; conscience, émotions et identité vécue restent déclarées non démontrées, la persona comme fiction de conception."
 limite = "Aucun secret ni information sensible ne figure dans la présentation : ni données d’entraînement, ni poids de modèles, ni procédures internes non publiées — seuls des faits déjà publics dans les dépôts du projet (configurations, manifestes, échantillons, registres) sont repris, avec leurs limites."
+
+[[edition]]
+chemin = "docs/rd/chiffres-actuels-temps-reel-2026-12-24.md"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "0ee5a2d2fd762f752d6c80c02c0ca0ebbe6d26e22b41ec7fd0149e7735cb5c58"
+empreinte_apres = "1cc2706c44f59c601596dc43d016c8d62bfd32e30a13b59d2a2bb2c192740621"
+nature = "fait-source"
+sources = ["nvidia-dgx-spark"]
+mesures = ["outils/verifier-integration.py", "outils/verifier-plan-site.py", "outils/verifier-plan-projet.py", "outils/memoire-eva.py", "outils/verifier-relecture-contenus.py"]
+constat = "Le 24 décembre 2026, Jean, fondateur, qui supervise les parties techniques et financières du projet, déclare avoir validé la liste de matériel à partir des besoins minimaux constatés lors de ses essais sur son propre matériel : calculateur fixe IA de type NVIDIA DGX Spark (plafond 11 000 € TTC, caractéristiques constructeur de la fiche officielle relue le jour même), poste mobile de développement de type MacBook Pro (9 000 € TTC), alimentations de sécurité (1 500 € TTC), total 21 500 € TTC. Les pages publient ces plafonds — dépenser moins est préférable, chaque achat exige un devis daté couvert par les dons collectés — et les critères de dons de matériel d’occasion (NVIDIA série 30 ou plus récente, 12 Go de VRAM, 32 Go de RAM, Intel Core i5 de 2020 ou plus récent), avec validation écrite par courriel avant tout envoi. Les mentions « à relire » et « non validé » qui visaient le matériel et le budget sont retirées des sections concernées ; page d’accueil, registre de transparence, note interne de matériel et rapport daté sont alignés. Garde-fous amendés en conséquence (page ÉVA, accueil, transparence, repères du plan du site, banc de mutation réancré, domaine et éditeur NVIDIA admis avec justification datée) et compteurs recalculés : plan complet à 752 fichiers, redondance « position » mesurée à 0, mémoire ÉVA régénérée (546 entrées, corpus 2457529 octets)."
+limite = "La validation porte sur la liste de matériel, les plafonds et les critères de dons ; elle ne vaut ni devis, ni achat, ni mesure de performance. Les caractéristiques du DGX Spark restent des déclarations constructeur : aucun prix européen n’en est tiré, le plafond reste à confronter à un devis daté. La relecture éditoriale de la persona, la voix et les phases en attente du plan ÉVA ne sont pas couvertes par cette validation technique et financière."
+
+[[edition]]
+chemin = "docs/rd/eva/memoire.json"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "9c2e3bfebcc9c23ece79dd6146efe53795004f56a434c8a5a215620c726f36d0"
+empreinte_apres = "2ddc9fcaef716dcb801966d8dafa60bdc9a36e9707577b7cf5bf1305812ec010"
+nature = "fait-source"
+sources = ["nvidia-dgx-spark"]
+mesures = ["outils/verifier-integration.py", "outils/verifier-plan-site.py", "outils/verifier-plan-projet.py", "outils/memoire-eva.py", "outils/verifier-relecture-contenus.py"]
+constat = "Le 24 décembre 2026, Jean, fondateur, qui supervise les parties techniques et financières du projet, déclare avoir validé la liste de matériel à partir des besoins minimaux constatés lors de ses essais sur son propre matériel : calculateur fixe IA de type NVIDIA DGX Spark (plafond 11 000 € TTC, caractéristiques constructeur de la fiche officielle relue le jour même), poste mobile de développement de type MacBook Pro (9 000 € TTC), alimentations de sécurité (1 500 € TTC), total 21 500 € TTC. Les pages publient ces plafonds — dépenser moins est préférable, chaque achat exige un devis daté couvert par les dons collectés — et les critères de dons de matériel d’occasion (NVIDIA série 30 ou plus récente, 12 Go de VRAM, 32 Go de RAM, Intel Core i5 de 2020 ou plus récent), avec validation écrite par courriel avant tout envoi. Les mentions « à relire » et « non validé » qui visaient le matériel et le budget sont retirées des sections concernées ; page d’accueil, registre de transparence, note interne de matériel et rapport daté sont alignés. Garde-fous amendés en conséquence (page ÉVA, accueil, transparence, repères du plan du site, banc de mutation réancré, domaine et éditeur NVIDIA admis avec justification datée) et compteurs recalculés : plan complet à 752 fichiers, redondance « position » mesurée à 0, mémoire ÉVA régénérée (546 entrées, corpus 2457529 octets)."
+limite = "La validation porte sur la liste de matériel, les plafonds et les critères de dons ; elle ne vaut ni devis, ni achat, ni mesure de performance. Les caractéristiques du DGX Spark restent des déclarations constructeur : aucun prix européen n’en est tiré, le plafond reste à confronter à un devis daté. La relecture éditoriale de la persona, la voix et les phases en attente du plan ÉVA ne sont pas couvertes par cette validation technique et financière."
+
+[[edition]]
+chemin = "docs/rd/materiel-spark-serveur-dons.md"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "42ebe8bb0e595717cacb8918b3e05b90fa67bf17c323383904621ce618420fe7"
+empreinte_apres = "ad1b82ce07328644eefb06e1330bce9190a13c5b357106b2bbc5f68e14a3bff8"
+nature = "fait-source"
+sources = ["nvidia-dgx-spark"]
+mesures = ["outils/verifier-integration.py", "outils/verifier-plan-site.py", "outils/verifier-plan-projet.py", "outils/memoire-eva.py", "outils/verifier-relecture-contenus.py"]
+constat = "Le 24 décembre 2026, Jean, fondateur, qui supervise les parties techniques et financières du projet, déclare avoir validé la liste de matériel à partir des besoins minimaux constatés lors de ses essais sur son propre matériel : calculateur fixe IA de type NVIDIA DGX Spark (plafond 11 000 € TTC, caractéristiques constructeur de la fiche officielle relue le jour même), poste mobile de développement de type MacBook Pro (9 000 € TTC), alimentations de sécurité (1 500 € TTC), total 21 500 € TTC. Les pages publient ces plafonds — dépenser moins est préférable, chaque achat exige un devis daté couvert par les dons collectés — et les critères de dons de matériel d’occasion (NVIDIA série 30 ou plus récente, 12 Go de VRAM, 32 Go de RAM, Intel Core i5 de 2020 ou plus récent), avec validation écrite par courriel avant tout envoi. Les mentions « à relire » et « non validé » qui visaient le matériel et le budget sont retirées des sections concernées ; page d’accueil, registre de transparence, note interne de matériel et rapport daté sont alignés. Garde-fous amendés en conséquence (page ÉVA, accueil, transparence, repères du plan du site, banc de mutation réancré, domaine et éditeur NVIDIA admis avec justification datée) et compteurs recalculés : plan complet à 752 fichiers, redondance « position » mesurée à 0, mémoire ÉVA régénérée (546 entrées, corpus 2457529 octets)."
+limite = "La validation porte sur la liste de matériel, les plafonds et les critères de dons ; elle ne vaut ni devis, ni achat, ni mesure de performance. Les caractéristiques du DGX Spark restent des déclarations constructeur : aucun prix européen n’en est tiré, le plafond reste à confronter à un devis daté. La relecture éditoriale de la persona, la voix et les phases en attente du plan ÉVA ne sont pas couvertes par cette validation technique et financière."
+
+[[edition]]
+chemin = "docs/rd/plan-projet-complet-2026-11-11.md"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "86a2663d2109620c2ff3963036690ed808e87de8c9e95a0f2daabd9bfacdb2c9"
+empreinte_apres = "551c0ad7d9e3a8a2da5fb829da3b5f2598171f0a72582ad8342dcc5c63d8379c"
+nature = "fait-source"
+sources = ["nvidia-dgx-spark"]
+mesures = ["outils/verifier-integration.py", "outils/verifier-plan-site.py", "outils/verifier-plan-projet.py", "outils/memoire-eva.py", "outils/verifier-relecture-contenus.py"]
+constat = "Le 24 décembre 2026, Jean, fondateur, qui supervise les parties techniques et financières du projet, déclare avoir validé la liste de matériel à partir des besoins minimaux constatés lors de ses essais sur son propre matériel : calculateur fixe IA de type NVIDIA DGX Spark (plafond 11 000 € TTC, caractéristiques constructeur de la fiche officielle relue le jour même), poste mobile de développement de type MacBook Pro (9 000 € TTC), alimentations de sécurité (1 500 € TTC), total 21 500 € TTC. Les pages publient ces plafonds — dépenser moins est préférable, chaque achat exige un devis daté couvert par les dons collectés — et les critères de dons de matériel d’occasion (NVIDIA série 30 ou plus récente, 12 Go de VRAM, 32 Go de RAM, Intel Core i5 de 2020 ou plus récent), avec validation écrite par courriel avant tout envoi. Les mentions « à relire » et « non validé » qui visaient le matériel et le budget sont retirées des sections concernées ; page d’accueil, registre de transparence, note interne de matériel et rapport daté sont alignés. Garde-fous amendés en conséquence (page ÉVA, accueil, transparence, repères du plan du site, banc de mutation réancré, domaine et éditeur NVIDIA admis avec justification datée) et compteurs recalculés : plan complet à 752 fichiers, redondance « position » mesurée à 0, mémoire ÉVA régénérée (546 entrées, corpus 2457529 octets)."
+limite = "La validation porte sur la liste de matériel, les plafonds et les critères de dons ; elle ne vaut ni devis, ni achat, ni mesure de performance. Les caractéristiques du DGX Spark restent des déclarations constructeur : aucun prix européen n’en est tiré, le plafond reste à confronter à un devis daté. La relecture éditoriale de la persona, la voix et les phases en attente du plan ÉVA ne sont pas couvertes par cette validation technique et financière."
+
+[[edition]]
+chemin = "docs/rd/plan-projet-complet-2026-11-11.toml"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "69efb6cde3aad4e7f5a27de9981e91dea1cb08702b20dbe6b9afa022c0068eb6"
+empreinte_apres = "1b1efcbb901866a5b3a01140134ac416bfe3980cfa1b36e50c3ee835633a4661"
+nature = "fait-source"
+sources = ["nvidia-dgx-spark"]
+mesures = ["outils/verifier-integration.py", "outils/verifier-plan-site.py", "outils/verifier-plan-projet.py", "outils/memoire-eva.py", "outils/verifier-relecture-contenus.py"]
+constat = "Le 24 décembre 2026, Jean, fondateur, qui supervise les parties techniques et financières du projet, déclare avoir validé la liste de matériel à partir des besoins minimaux constatés lors de ses essais sur son propre matériel : calculateur fixe IA de type NVIDIA DGX Spark (plafond 11 000 € TTC, caractéristiques constructeur de la fiche officielle relue le jour même), poste mobile de développement de type MacBook Pro (9 000 € TTC), alimentations de sécurité (1 500 € TTC), total 21 500 € TTC. Les pages publient ces plafonds — dépenser moins est préférable, chaque achat exige un devis daté couvert par les dons collectés — et les critères de dons de matériel d’occasion (NVIDIA série 30 ou plus récente, 12 Go de VRAM, 32 Go de RAM, Intel Core i5 de 2020 ou plus récent), avec validation écrite par courriel avant tout envoi. Les mentions « à relire » et « non validé » qui visaient le matériel et le budget sont retirées des sections concernées ; page d’accueil, registre de transparence, note interne de matériel et rapport daté sont alignés. Garde-fous amendés en conséquence (page ÉVA, accueil, transparence, repères du plan du site, banc de mutation réancré, domaine et éditeur NVIDIA admis avec justification datée) et compteurs recalculés : plan complet à 752 fichiers, redondance « position » mesurée à 0, mémoire ÉVA régénérée (546 entrées, corpus 2457529 octets)."
+limite = "La validation porte sur la liste de matériel, les plafonds et les critères de dons ; elle ne vaut ni devis, ni achat, ni mesure de performance. Les caractéristiques du DGX Spark restent des déclarations constructeur : aucun prix européen n’en est tiré, le plafond reste à confronter à un devis daté. La relecture éditoriale de la persona, la voix et les phases en attente du plan ÉVA ne sont pas couvertes par cette validation technique et financière."
+
+[[edition]]
+chemin = "docs/rd/plan-site-complet-2026-11-11.md"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "522a7b7bf8f0dcd0c04b7c3746000fc92afe42027d0c86b2baa8dd577f838517"
+empreinte_apres = "aebc911a86ab0f34c0016afa229fe557229e91dfcd46d2cd16d62f42aaf6ce07"
+nature = "fait-source"
+sources = ["nvidia-dgx-spark"]
+mesures = ["outils/verifier-integration.py", "outils/verifier-plan-site.py", "outils/verifier-plan-projet.py", "outils/memoire-eva.py", "outils/verifier-relecture-contenus.py"]
+constat = "Le 24 décembre 2026, Jean, fondateur, qui supervise les parties techniques et financières du projet, déclare avoir validé la liste de matériel à partir des besoins minimaux constatés lors de ses essais sur son propre matériel : calculateur fixe IA de type NVIDIA DGX Spark (plafond 11 000 € TTC, caractéristiques constructeur de la fiche officielle relue le jour même), poste mobile de développement de type MacBook Pro (9 000 € TTC), alimentations de sécurité (1 500 € TTC), total 21 500 € TTC. Les pages publient ces plafonds — dépenser moins est préférable, chaque achat exige un devis daté couvert par les dons collectés — et les critères de dons de matériel d’occasion (NVIDIA série 30 ou plus récente, 12 Go de VRAM, 32 Go de RAM, Intel Core i5 de 2020 ou plus récent), avec validation écrite par courriel avant tout envoi. Les mentions « à relire » et « non validé » qui visaient le matériel et le budget sont retirées des sections concernées ; page d’accueil, registre de transparence, note interne de matériel et rapport daté sont alignés. Garde-fous amendés en conséquence (page ÉVA, accueil, transparence, repères du plan du site, banc de mutation réancré, domaine et éditeur NVIDIA admis avec justification datée) et compteurs recalculés : plan complet à 752 fichiers, redondance « position » mesurée à 0, mémoire ÉVA régénérée (546 entrées, corpus 2457529 octets)."
+limite = "La validation porte sur la liste de matériel, les plafonds et les critères de dons ; elle ne vaut ni devis, ni achat, ni mesure de performance. Les caractéristiques du DGX Spark restent des déclarations constructeur : aucun prix européen n’en est tiré, le plafond reste à confronter à un devis daté. La relecture éditoriale de la persona, la voix et les phases en attente du plan ÉVA ne sont pas couvertes par cette validation technique et financière."
+
+[[edition]]
+chemin = "docs/rd/plan-site-complet-2026-11-11.toml"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "ee941fc020d11264bf7665153a50e2c5f81908b5462b67cfaeeb1474199893a4"
+empreinte_apres = "3c4af9c649081a1d3607e9b91950c64641c95780d17bcf8925d8679cfc3b82fe"
+nature = "fait-source"
+sources = ["nvidia-dgx-spark"]
+mesures = ["outils/verifier-integration.py", "outils/verifier-plan-site.py", "outils/verifier-plan-projet.py", "outils/memoire-eva.py", "outils/verifier-relecture-contenus.py"]
+constat = "Le 24 décembre 2026, Jean, fondateur, qui supervise les parties techniques et financières du projet, déclare avoir validé la liste de matériel à partir des besoins minimaux constatés lors de ses essais sur son propre matériel : calculateur fixe IA de type NVIDIA DGX Spark (plafond 11 000 € TTC, caractéristiques constructeur de la fiche officielle relue le jour même), poste mobile de développement de type MacBook Pro (9 000 € TTC), alimentations de sécurité (1 500 € TTC), total 21 500 € TTC. Les pages publient ces plafonds — dépenser moins est préférable, chaque achat exige un devis daté couvert par les dons collectés — et les critères de dons de matériel d’occasion (NVIDIA série 30 ou plus récente, 12 Go de VRAM, 32 Go de RAM, Intel Core i5 de 2020 ou plus récent), avec validation écrite par courriel avant tout envoi. Les mentions « à relire » et « non validé » qui visaient le matériel et le budget sont retirées des sections concernées ; page d’accueil, registre de transparence, note interne de matériel et rapport daté sont alignés. Garde-fous amendés en conséquence (page ÉVA, accueil, transparence, repères du plan du site, banc de mutation réancré, domaine et éditeur NVIDIA admis avec justification datée) et compteurs recalculés : plan complet à 752 fichiers, redondance « position » mesurée à 0, mémoire ÉVA régénérée (546 entrées, corpus 2457529 octets)."
+limite = "La validation porte sur la liste de matériel, les plafonds et les critères de dons ; elle ne vaut ni devis, ni achat, ni mesure de performance. Les caractéristiques du DGX Spark restent des déclarations constructeur : aucun prix européen n’en est tiré, le plafond reste à confronter à un devis daté. La relecture éditoriale de la persona, la voix et les phases en attente du plan ÉVA ne sont pas couvertes par cette validation technique et financière."
+
+[[edition]]
+chemin = "docs/rd/relecture-contenus.toml"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "ea30c87577b605f19f20a5736a88a44c3810ea37c0291123903c7ba9eaa09591"
+empreinte_apres = "d5e09b08c3da5cd1db341d90d3058dd1c1218e10c52ad8da4a58a9bb0b321b9b"
+nature = "fait-source"
+sources = ["nvidia-dgx-spark"]
+mesures = ["outils/verifier-integration.py", "outils/verifier-plan-site.py", "outils/verifier-plan-projet.py", "outils/memoire-eva.py", "outils/verifier-relecture-contenus.py"]
+constat = "Le 24 décembre 2026, Jean, fondateur, qui supervise les parties techniques et financières du projet, déclare avoir validé la liste de matériel à partir des besoins minimaux constatés lors de ses essais sur son propre matériel : calculateur fixe IA de type NVIDIA DGX Spark (plafond 11 000 € TTC, caractéristiques constructeur de la fiche officielle relue le jour même), poste mobile de développement de type MacBook Pro (9 000 € TTC), alimentations de sécurité (1 500 € TTC), total 21 500 € TTC. Les pages publient ces plafonds — dépenser moins est préférable, chaque achat exige un devis daté couvert par les dons collectés — et les critères de dons de matériel d’occasion (NVIDIA série 30 ou plus récente, 12 Go de VRAM, 32 Go de RAM, Intel Core i5 de 2020 ou plus récent), avec validation écrite par courriel avant tout envoi. Les mentions « à relire » et « non validé » qui visaient le matériel et le budget sont retirées des sections concernées ; page d’accueil, registre de transparence, note interne de matériel et rapport daté sont alignés. Garde-fous amendés en conséquence (page ÉVA, accueil, transparence, repères du plan du site, banc de mutation réancré, domaine et éditeur NVIDIA admis avec justification datée) et compteurs recalculés : plan complet à 752 fichiers, redondance « position » mesurée à 0, mémoire ÉVA régénérée (546 entrées, corpus 2457529 octets)."
+limite = "La validation porte sur la liste de matériel, les plafonds et les critères de dons ; elle ne vaut ni devis, ni achat, ni mesure de performance. Les caractéristiques du DGX Spark restent des déclarations constructeur : aucun prix européen n’en est tiré, le plafond reste à confronter à un devis daté. La relecture éditoriale de la persona, la voix et les phases en attente du plan ÉVA ne sont pas couvertes par cette validation technique et financière."
+
+[[edition]]
+chemin = "eva.html"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "f9ef9b4db56d6cc1c7a80c4affca9ee18b5153b52d77a5e21a1041f702ccde4b"
+empreinte_apres = "78dfb3ab6cd6801e42b4e8e785fd4a3ea17cbe9df56172ebdf25ea6514280060"
+nature = "fait-source"
+sources = ["nvidia-dgx-spark"]
+mesures = ["outils/verifier-integration.py", "outils/verifier-plan-site.py", "outils/verifier-plan-projet.py", "outils/memoire-eva.py", "outils/verifier-relecture-contenus.py"]
+constat = "Le 24 décembre 2026, Jean, fondateur, qui supervise les parties techniques et financières du projet, déclare avoir validé la liste de matériel à partir des besoins minimaux constatés lors de ses essais sur son propre matériel : calculateur fixe IA de type NVIDIA DGX Spark (plafond 11 000 € TTC, caractéristiques constructeur de la fiche officielle relue le jour même), poste mobile de développement de type MacBook Pro (9 000 € TTC), alimentations de sécurité (1 500 € TTC), total 21 500 € TTC. Les pages publient ces plafonds — dépenser moins est préférable, chaque achat exige un devis daté couvert par les dons collectés — et les critères de dons de matériel d’occasion (NVIDIA série 30 ou plus récente, 12 Go de VRAM, 32 Go de RAM, Intel Core i5 de 2020 ou plus récent), avec validation écrite par courriel avant tout envoi. Les mentions « à relire » et « non validé » qui visaient le matériel et le budget sont retirées des sections concernées ; page d’accueil, registre de transparence, note interne de matériel et rapport daté sont alignés. Garde-fous amendés en conséquence (page ÉVA, accueil, transparence, repères du plan du site, banc de mutation réancré, domaine et éditeur NVIDIA admis avec justification datée) et compteurs recalculés : plan complet à 752 fichiers, redondance « position » mesurée à 0, mémoire ÉVA régénérée (546 entrées, corpus 2457529 octets)."
+limite = "La validation porte sur la liste de matériel, les plafonds et les critères de dons ; elle ne vaut ni devis, ni achat, ni mesure de performance. Les caractéristiques du DGX Spark restent des déclarations constructeur : aucun prix européen n’en est tiré, le plafond reste à confronter à un devis daté. La relecture éditoriale de la persona, la voix et les phases en attente du plan ÉVA ne sont pas couvertes par cette validation technique et financière."
+
+[[edition]]
+chemin = "index.html"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "e912f205ede41e15bd0abd6b1b0577a38011e42b63262a74d6c80cbb317a6613"
+empreinte_apres = "1ab33b09732488acc685360df474be794a385a98aaf9168386b8f2bce0516505"
+nature = "fait-source"
+sources = ["nvidia-dgx-spark"]
+mesures = ["outils/verifier-integration.py", "outils/verifier-plan-site.py", "outils/verifier-plan-projet.py", "outils/memoire-eva.py", "outils/verifier-relecture-contenus.py"]
+constat = "Le 24 décembre 2026, Jean, fondateur, qui supervise les parties techniques et financières du projet, déclare avoir validé la liste de matériel à partir des besoins minimaux constatés lors de ses essais sur son propre matériel : calculateur fixe IA de type NVIDIA DGX Spark (plafond 11 000 € TTC, caractéristiques constructeur de la fiche officielle relue le jour même), poste mobile de développement de type MacBook Pro (9 000 € TTC), alimentations de sécurité (1 500 € TTC), total 21 500 € TTC. Les pages publient ces plafonds — dépenser moins est préférable, chaque achat exige un devis daté couvert par les dons collectés — et les critères de dons de matériel d’occasion (NVIDIA série 30 ou plus récente, 12 Go de VRAM, 32 Go de RAM, Intel Core i5 de 2020 ou plus récent), avec validation écrite par courriel avant tout envoi. Les mentions « à relire » et « non validé » qui visaient le matériel et le budget sont retirées des sections concernées ; page d’accueil, registre de transparence, note interne de matériel et rapport daté sont alignés. Garde-fous amendés en conséquence (page ÉVA, accueil, transparence, repères du plan du site, banc de mutation réancré, domaine et éditeur NVIDIA admis avec justification datée) et compteurs recalculés : plan complet à 752 fichiers, redondance « position » mesurée à 0, mémoire ÉVA régénérée (546 entrées, corpus 2457529 octets)."
+limite = "La validation porte sur la liste de matériel, les plafonds et les critères de dons ; elle ne vaut ni devis, ni achat, ni mesure de performance. Les caractéristiques du DGX Spark restent des déclarations constructeur : aucun prix européen n’en est tiré, le plafond reste à confronter à un devis daté. La relecture éditoriale de la persona, la voix et les phases en attente du plan ÉVA ne sont pas couvertes par cette validation technique et financière."
+
+[[edition]]
+chemin = "outils/relire-contenus.py"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "28d54363d3bcb86fb5644b5d03899fedd0884239b8e62b4d6c9945fb9db9a608"
+empreinte_apres = "fa93ac59a0fa105d22af8805f5edca9dbf5a44fade3674fa0ac6e0bc9c1f24ce"
+nature = "fait-source"
+sources = ["nvidia-dgx-spark"]
+mesures = ["outils/verifier-integration.py", "outils/verifier-plan-site.py", "outils/verifier-plan-projet.py", "outils/memoire-eva.py", "outils/verifier-relecture-contenus.py"]
+constat = "Le 24 décembre 2026, Jean, fondateur, qui supervise les parties techniques et financières du projet, déclare avoir validé la liste de matériel à partir des besoins minimaux constatés lors de ses essais sur son propre matériel : calculateur fixe IA de type NVIDIA DGX Spark (plafond 11 000 € TTC, caractéristiques constructeur de la fiche officielle relue le jour même), poste mobile de développement de type MacBook Pro (9 000 € TTC), alimentations de sécurité (1 500 € TTC), total 21 500 € TTC. Les pages publient ces plafonds — dépenser moins est préférable, chaque achat exige un devis daté couvert par les dons collectés — et les critères de dons de matériel d’occasion (NVIDIA série 30 ou plus récente, 12 Go de VRAM, 32 Go de RAM, Intel Core i5 de 2020 ou plus récent), avec validation écrite par courriel avant tout envoi. Les mentions « à relire » et « non validé » qui visaient le matériel et le budget sont retirées des sections concernées ; page d’accueil, registre de transparence, note interne de matériel et rapport daté sont alignés. Garde-fous amendés en conséquence (page ÉVA, accueil, transparence, repères du plan du site, banc de mutation réancré, domaine et éditeur NVIDIA admis avec justification datée) et compteurs recalculés : plan complet à 752 fichiers, redondance « position » mesurée à 0, mémoire ÉVA régénérée (546 entrées, corpus 2457529 octets)."
+limite = "La validation porte sur la liste de matériel, les plafonds et les critères de dons ; elle ne vaut ni devis, ni achat, ni mesure de performance. Les caractéristiques du DGX Spark restent des déclarations constructeur : aucun prix européen n’en est tiré, le plafond reste à confronter à un devis daté. La relecture éditoriale de la persona, la voix et les phases en attente du plan ÉVA ne sont pas couvertes par cette validation technique et financière."
+
+[[edition]]
+chemin = "outils/test_mutations_integration.py"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "3d5bbf20c28c9da9a4d364ef045fe57ac5eac8a5272ee94ceb40002f7fee457b"
+empreinte_apres = "3e4ff3514142a875651a4889186144b17dd490eb7d92b6d087fd97d1fc1749ca"
+nature = "fait-source"
+sources = ["nvidia-dgx-spark"]
+mesures = ["outils/verifier-integration.py", "outils/verifier-plan-site.py", "outils/verifier-plan-projet.py", "outils/memoire-eva.py", "outils/verifier-relecture-contenus.py"]
+constat = "Le 24 décembre 2026, Jean, fondateur, qui supervise les parties techniques et financières du projet, déclare avoir validé la liste de matériel à partir des besoins minimaux constatés lors de ses essais sur son propre matériel : calculateur fixe IA de type NVIDIA DGX Spark (plafond 11 000 € TTC, caractéristiques constructeur de la fiche officielle relue le jour même), poste mobile de développement de type MacBook Pro (9 000 € TTC), alimentations de sécurité (1 500 € TTC), total 21 500 € TTC. Les pages publient ces plafonds — dépenser moins est préférable, chaque achat exige un devis daté couvert par les dons collectés — et les critères de dons de matériel d’occasion (NVIDIA série 30 ou plus récente, 12 Go de VRAM, 32 Go de RAM, Intel Core i5 de 2020 ou plus récent), avec validation écrite par courriel avant tout envoi. Les mentions « à relire » et « non validé » qui visaient le matériel et le budget sont retirées des sections concernées ; page d’accueil, registre de transparence, note interne de matériel et rapport daté sont alignés. Garde-fous amendés en conséquence (page ÉVA, accueil, transparence, repères du plan du site, banc de mutation réancré, domaine et éditeur NVIDIA admis avec justification datée) et compteurs recalculés : plan complet à 752 fichiers, redondance « position » mesurée à 0, mémoire ÉVA régénérée (546 entrées, corpus 2457529 octets)."
+limite = "La validation porte sur la liste de matériel, les plafonds et les critères de dons ; elle ne vaut ni devis, ni achat, ni mesure de performance. Les caractéristiques du DGX Spark restent des déclarations constructeur : aucun prix européen n’en est tiré, le plafond reste à confronter à un devis daté. La relecture éditoriale de la persona, la voix et les phases en attente du plan ÉVA ne sont pas couvertes par cette validation technique et financière."
+
+[[edition]]
+chemin = "outils/verifier-integration.py"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "c54c2546ef803051462195ea7de94a9d5fa695de042c02d36493f121f1efd722"
+empreinte_apres = "3f8d86cabe4d62a77cab22bd8ce28fa2a2440e6535f057d280b5784e1ce0cf86"
+nature = "fait-source"
+sources = ["nvidia-dgx-spark"]
+mesures = ["outils/verifier-integration.py", "outils/verifier-plan-site.py", "outils/verifier-plan-projet.py", "outils/memoire-eva.py", "outils/verifier-relecture-contenus.py"]
+constat = "Le 24 décembre 2026, Jean, fondateur, qui supervise les parties techniques et financières du projet, déclare avoir validé la liste de matériel à partir des besoins minimaux constatés lors de ses essais sur son propre matériel : calculateur fixe IA de type NVIDIA DGX Spark (plafond 11 000 € TTC, caractéristiques constructeur de la fiche officielle relue le jour même), poste mobile de développement de type MacBook Pro (9 000 € TTC), alimentations de sécurité (1 500 € TTC), total 21 500 € TTC. Les pages publient ces plafonds — dépenser moins est préférable, chaque achat exige un devis daté couvert par les dons collectés — et les critères de dons de matériel d’occasion (NVIDIA série 30 ou plus récente, 12 Go de VRAM, 32 Go de RAM, Intel Core i5 de 2020 ou plus récent), avec validation écrite par courriel avant tout envoi. Les mentions « à relire » et « non validé » qui visaient le matériel et le budget sont retirées des sections concernées ; page d’accueil, registre de transparence, note interne de matériel et rapport daté sont alignés. Garde-fous amendés en conséquence (page ÉVA, accueil, transparence, repères du plan du site, banc de mutation réancré, domaine et éditeur NVIDIA admis avec justification datée) et compteurs recalculés : plan complet à 752 fichiers, redondance « position » mesurée à 0, mémoire ÉVA régénérée (546 entrées, corpus 2457529 octets)."
+limite = "La validation porte sur la liste de matériel, les plafonds et les critères de dons ; elle ne vaut ni devis, ni achat, ni mesure de performance. Les caractéristiques du DGX Spark restent des déclarations constructeur : aucun prix européen n’en est tiré, le plafond reste à confronter à un devis daté. La relecture éditoriale de la persona, la voix et les phases en attente du plan ÉVA ne sont pas couvertes par cette validation technique et financière."
+
+[[edition]]
+chemin = "outils/verifier-plan-site.py"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "7f8d10abbf9544020007c866db6ee5f4c3862b09308c2c7a04a6c2209e4a723a"
+empreinte_apres = "579d69578b3ff518f63159a9eb12f48fcf9bbdefd425c7cd349a649fcecfd5f5"
+nature = "fait-source"
+sources = ["nvidia-dgx-spark"]
+mesures = ["outils/verifier-integration.py", "outils/verifier-plan-site.py", "outils/verifier-plan-projet.py", "outils/memoire-eva.py", "outils/verifier-relecture-contenus.py"]
+constat = "Le 24 décembre 2026, Jean, fondateur, qui supervise les parties techniques et financières du projet, déclare avoir validé la liste de matériel à partir des besoins minimaux constatés lors de ses essais sur son propre matériel : calculateur fixe IA de type NVIDIA DGX Spark (plafond 11 000 € TTC, caractéristiques constructeur de la fiche officielle relue le jour même), poste mobile de développement de type MacBook Pro (9 000 € TTC), alimentations de sécurité (1 500 € TTC), total 21 500 € TTC. Les pages publient ces plafonds — dépenser moins est préférable, chaque achat exige un devis daté couvert par les dons collectés — et les critères de dons de matériel d’occasion (NVIDIA série 30 ou plus récente, 12 Go de VRAM, 32 Go de RAM, Intel Core i5 de 2020 ou plus récent), avec validation écrite par courriel avant tout envoi. Les mentions « à relire » et « non validé » qui visaient le matériel et le budget sont retirées des sections concernées ; page d’accueil, registre de transparence, note interne de matériel et rapport daté sont alignés. Garde-fous amendés en conséquence (page ÉVA, accueil, transparence, repères du plan du site, banc de mutation réancré, domaine et éditeur NVIDIA admis avec justification datée) et compteurs recalculés : plan complet à 752 fichiers, redondance « position » mesurée à 0, mémoire ÉVA régénérée (546 entrées, corpus 2457529 octets)."
+limite = "La validation porte sur la liste de matériel, les plafonds et les critères de dons ; elle ne vaut ni devis, ni achat, ni mesure de performance. Les caractéristiques du DGX Spark restent des déclarations constructeur : aucun prix européen n’en est tiré, le plafond reste à confronter à un devis daté. La relecture éditoriale de la persona, la voix et les phases en attente du plan ÉVA ne sont pas couvertes par cette validation technique et financière."
+
+[[edition]]
+chemin = "outils/verifier-relecture-contenus.py"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "9ea1057074bfce494af34a90ada2b36b784ea17318fbd2eb9ffe46811deb9845"
+empreinte_apres = "8a119337b9e992f90994f17a75efc696051ceb51bbd8f4870890124c329fe1b4"
+nature = "fait-source"
+sources = ["nvidia-dgx-spark"]
+mesures = ["outils/verifier-integration.py", "outils/verifier-plan-site.py", "outils/verifier-plan-projet.py", "outils/memoire-eva.py", "outils/verifier-relecture-contenus.py"]
+constat = "Le 24 décembre 2026, Jean, fondateur, qui supervise les parties techniques et financières du projet, déclare avoir validé la liste de matériel à partir des besoins minimaux constatés lors de ses essais sur son propre matériel : calculateur fixe IA de type NVIDIA DGX Spark (plafond 11 000 € TTC, caractéristiques constructeur de la fiche officielle relue le jour même), poste mobile de développement de type MacBook Pro (9 000 € TTC), alimentations de sécurité (1 500 € TTC), total 21 500 € TTC. Les pages publient ces plafonds — dépenser moins est préférable, chaque achat exige un devis daté couvert par les dons collectés — et les critères de dons de matériel d’occasion (NVIDIA série 30 ou plus récente, 12 Go de VRAM, 32 Go de RAM, Intel Core i5 de 2020 ou plus récent), avec validation écrite par courriel avant tout envoi. Les mentions « à relire » et « non validé » qui visaient le matériel et le budget sont retirées des sections concernées ; page d’accueil, registre de transparence, note interne de matériel et rapport daté sont alignés. Garde-fous amendés en conséquence (page ÉVA, accueil, transparence, repères du plan du site, banc de mutation réancré, domaine et éditeur NVIDIA admis avec justification datée) et compteurs recalculés : plan complet à 752 fichiers, redondance « position » mesurée à 0, mémoire ÉVA régénérée (546 entrées, corpus 2457529 octets)."
+limite = "La validation porte sur la liste de matériel, les plafonds et les critères de dons ; elle ne vaut ni devis, ni achat, ni mesure de performance. Les caractéristiques du DGX Spark restent des déclarations constructeur : aucun prix européen n’en est tiré, le plafond reste à confronter à un devis daté. La relecture éditoriale de la persona, la voix et les phases en attente du plan ÉVA ne sont pas couvertes par cette validation technique et financière."
+
+[[edition]]
+chemin = "transparence.html"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "c9c2b75b21699c54a68860a957ad3c90d34546f031d5c87a3533d16f2527c95d"
+empreinte_apres = "11f7f35cebe416e6ce4d5a8ad2dd544bc9f3bff8ad2e3b1c92fcd8ba4d28ff4c"
+nature = "fait-source"
+sources = ["nvidia-dgx-spark"]
+mesures = ["outils/verifier-integration.py", "outils/verifier-plan-site.py", "outils/verifier-plan-projet.py", "outils/memoire-eva.py", "outils/verifier-relecture-contenus.py"]
+constat = "Le 24 décembre 2026, Jean, fondateur, qui supervise les parties techniques et financières du projet, déclare avoir validé la liste de matériel à partir des besoins minimaux constatés lors de ses essais sur son propre matériel : calculateur fixe IA de type NVIDIA DGX Spark (plafond 11 000 € TTC, caractéristiques constructeur de la fiche officielle relue le jour même), poste mobile de développement de type MacBook Pro (9 000 € TTC), alimentations de sécurité (1 500 € TTC), total 21 500 € TTC. Les pages publient ces plafonds — dépenser moins est préférable, chaque achat exige un devis daté couvert par les dons collectés — et les critères de dons de matériel d’occasion (NVIDIA série 30 ou plus récente, 12 Go de VRAM, 32 Go de RAM, Intel Core i5 de 2020 ou plus récent), avec validation écrite par courriel avant tout envoi. Les mentions « à relire » et « non validé » qui visaient le matériel et le budget sont retirées des sections concernées ; page d’accueil, registre de transparence, note interne de matériel et rapport daté sont alignés. Garde-fous amendés en conséquence (page ÉVA, accueil, transparence, repères du plan du site, banc de mutation réancré, domaine et éditeur NVIDIA admis avec justification datée) et compteurs recalculés : plan complet à 752 fichiers, redondance « position » mesurée à 0, mémoire ÉVA régénérée (546 entrées, corpus 2457529 octets)."
+limite = "La validation porte sur la liste de matériel, les plafonds et les critères de dons ; elle ne vaut ni devis, ni achat, ni mesure de performance. Les caractéristiques du DGX Spark restent des déclarations constructeur : aucun prix européen n’en est tiré, le plafond reste à confronter à un devis daté. La relecture éditoriale de la persona, la voix et les phases en attente du plan ÉVA ne sont pas couvertes par cette validation technique et financière."
+
+[[edition]]
+chemin = "eva.html"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "78dfb3ab6cd6801e42b4e8e785fd4a3ea17cbe9df56172ebdf25ea6514280060"
+empreinte_apres = "f8fc70ef900e28149b371161650007ff8e4ff0101a176d51c4ac12a15db48d22"
+nature = "fait-source"
+sources = ["nvidia-dgx-spark"]
+mesures = ["outils/verifier-integration.py", "outils/verifier-plan-site.py", "outils/verifier-plan-projet.py", "outils/memoire-eva.py", "outils/verifier-relecture-contenus.py"]
+constat = "Retouches de cohérence du même lot du 24 décembre 2026 : les titres de la section des listes et le libellé du lien vers la section matériel sont alignés sur la validation par Jean, fondateur — besoins minimaux issus de ses essais, enveloppes maximales de 21 500 € TTC, pas de commande — sans changer les plafonds ni les critères de dons publiés."
+limite = "Ces retouches de titres ne couvrent ni la relecture éditoriale de la persona, ni les phases en attente du plan ÉVA, ni aucun devis ou prix : les plafonds restent à confronter à un devis daté avant tout achat."

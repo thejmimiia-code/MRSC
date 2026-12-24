@@ -111,6 +111,11 @@ DOMAINES_SURS = {
     # API Mélodi de l’INSEE : expose en accès libre (Licence Ouverte 2.0) le
     # catalogue et l’archive CSV directe des revenus localisés (FiLoSoFi).
     "api.insee.fr",
+    # Lot du 24 décembre 2026 : la fiche officielle du constructeur est la seule
+    # source primaire des spécifications déclarées du DGX Spark (mémoire
+    # unifiée, bande passante, alimentation) ; elle est lue avec un extrait daté
+    # et ses limites, jamais comme un prix ni comme une mesure M.R.S.C.
+    "www.nvidia.com", "nvidia.com",
 }
 DOMAINES_PROPRES = {"thejmimiia-code.github.io"}
 #: Hôtes qui ne servent que des **fichiers** de jeux de données dont la fiche est

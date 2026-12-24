@@ -1,0 +1,18 @@
+id = nvidia-dgx-spark
+url = https://www.nvidia.com/en-us/products/workstations/dgx-spark/
+date = 2026-12-24
+empreinte = 07bb5937f7753851ed138ae49e7e4258240026ab543786e15aeb73031e5dede2
+---
+Page constructeur NVIDIA DGX Spark, consultée le 24 décembre 2026.
+
+Le constructeur décrit le DGX Spark comme un ordinateur de bureau compact destiné aux agents locaux, avec le supercalculateur GB10 Grace Blackwell.
+
+Caractéristiques déclarées dans les spécifications officielles :
+- mémoire système unifiée cohérente : 64 Go LPDDR5X (via des partenaires OEM) ou 128 Go LPDDR5x ;
+- interface mémoire 256-bit et bande passante mémoire de 273 Go/s ;
+- stockage jusqu’à 4 To NVMe M.2 avec auto-chiffrement ;
+- alimentation de 240 watts ; TDP GB10 de 140 W ;
+- dimensions 150 mm × 150 mm × 50,5 mm, poids 1,2 kg ;
+- système d’exploitation NVIDIA DGX OS ; pile logicielle IA préchargée selon la page.
+
+La page annonce aussi des performances théoriques et des tailles de modèles possibles : ce sont des déclarations constructeur, pas des mesures M.R.S.C. La fiche ne donne pas de prix européen applicable à l’association : le plafond publié doit donc rester vérifié sur un devis daté avant tout achat.

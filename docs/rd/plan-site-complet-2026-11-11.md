@@ -54,7 +54,7 @@ L’audit est **recalculé** sur le `<main>` de `index.html` à chaque lancement
 | `sources` | Mention des sources, limites et statut | 26 | 15 | Une seule promesse dans l’ouverture et une seule liste de sources en fin de parcours ; les cartes ne répètent plus la promesse. La réécriture statutaire retire la dernière reprise : seuil abaissé de 16 à 15. |
 | `invitation` | Invitation à écrire ou à poser une question | 7 | 5 | Une phrase dans l’ouverture et une section « Participer » ; les invitations de la section association et de l’ancienne section « Participer » sont retirées. |
 | `predit` | Le simulateur ne prédit pas | 3 | 1 | Une seule mise au point dans l’ouverture ; les deux reformulations du simulateur sont retirées. |
-| `position` | Le dossier / ÉVA ne sont pas une position votée | 4 | 1 | Une seule réserve, dans la section ÉVA ; les trois reformulations du dossier IA sont retirées. |
+| `position` | Le dossier / ÉVA ne sont pas une position votée | 4 | 0 | Une seule réserve, dans la section ÉVA ; les trois reformulations du dossier IA sont retirées. Le 24 décembre 2026, Jean, fondateur, valide la liste de matériel et les enveloppes maximales : la réserve disparaît de la section ÉVA et le compte mesuré tombe à 0. |
 | `dossier` | Le dossier sur l’intelligence artificielle | 9 | 4 | Présenté une fois dans l’ouverture, puis uniquement par des libellés de destination. |
 | `fiches` | Les fiches d’apprentissage | 14 | 8 | Présentées une fois dans l’ouverture, puis uniquement par des gestes et des destinations. |
 | `simulateur` | Le simulateur | 17 | 9 | Présenté une fois dans l’ouverture, puis uniquement par des gestes et des destinations. |

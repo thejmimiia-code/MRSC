@@ -1080,10 +1080,9 @@ def fichiers_du_site() -> None:
                 "ÉVA signifie « Entité Virtuelle Autonome »",
                 "Recherche en cours",
                 "Matériel et financements nécessaires.",
-                "Le budget et les besoins précis restent à définir",
-                "ne constitue pas une position officielle de l’association",
+                "Les enveloppes maximales de matériel sont validées par Jean, fondateur",
                 'href="eva.html"',
-                "proposition de présentation (à relire)",
+                "Lire la présentation ÉVA",
                 "href=\"transparence.html#rd-innovation\"",
             )
         ),
@@ -1096,23 +1095,33 @@ def fichiers_du_site() -> None:
     )
     eva = (RACINE / "eva.html").read_text(encoding="utf-8")
     eva_texte = unescape(eva)
+    # 24 décembre 2026 : Jean, fondateur, qui supervise les parties techniques
+    # et financières, valide la liste de matériel établie à partir de ses essais
+    # sur son propre matériel. La page publie donc des enveloppes maximales et
+    # des spécifications constructeur (Go explicitement autorisés pour ces seuls
+    # faits datés) ; le contrôle refuse toujours les chiffres de jetons ou de
+    # paramètres, et exige que plafond, achat et capacité démontrée ne soient
+    # pas confondus.
     verifier(
-        "La page ÉVA reste une proposition générale, non technique et non validée",
+        "La page ÉVA présente les enveloppes validées sans confondre plafond, achat et capacité démontrée",
         all(
             terme in eva_texte
             for terme in (
-                "proposition de rédaction préparée avec l’aide d’une IA",
-                "à relire et à valider avant toute communication officielle",
+                "rédaction préparée avec l’aide d’une IA",
+                "Jean, fondateur, qui supervise les parties techniques et financières",
                 "Aucune conscience acquise n’est revendiquée",
-                "Cette proposition ne constitue pas une position officielle de l’association",
-                "la proposition prévoit du matériel adapté",
+                "le projet prévoit du matériel adapté",
                 "des financements pour l’acquérir",
                 "ne publie pas de données personnelles",
                 "procédés internes détaillés",
-                "Cette proposition ne présente aucun budget",
+                "21\u202f500 € TTC",
+                "11\u202f000 € TTC",
+                "9\u202f000 € TTC",
+                "1\u202f500 € TTC",
+                "Dépenser moins que les plafonds est préférable",
             )
         )
-        and not re.search(r"\b\d+\s*(?:Go|To|jetons?|milliards?\s+de\s+paramètres)\b", eva_texte, re.IGNORECASE),
+        and not re.search(r"\b\d+\s*(?:jetons?|milliards?\s+de\s+paramètres)\b", eva_texte, re.IGNORECASE),
     )
     verifier(
         "La page ÉVA est liée, indexée, publiée et servie en aperçu local",
@@ -1146,14 +1155,13 @@ def fichiers_du_site() -> None:
         ),
     )
     verifier(
-        "Le registre de transparence identifie ÉVA comme proposition IA à relire",
+        "Le registre de transparence identifie ÉVA comme une présentation dont le matériel est validé",
         all(
             terme in transparence_texte
             for terme in (
-                "Proposition de présentation du projet, de ses limites et des moyens nécessaires",
-                "Texte préparé avec l’aide d’une IA et à relire",
-                "Besoins, budget et détails techniques non validés pour publication",
-                "Proposition à valider",
+                "Présentation du projet, de ses limites et des moyens nécessaires",
+                "Texte préparé avec l’aide d’une IA",
+                "Matériel et enveloppes maximales validés par Jean, fondateur",
             )
         )
         and 'href="eva.html"' in transparence,

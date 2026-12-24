@@ -71,9 +71,9 @@ id = "position"
 libelle = "Le dossier / ÉVA ne sont pas une position votée"
 motif = "(?i)(?:position votée|position officielle|décisions de l’association)"
 avant = 4
-apres = 1
-seuil = 1
-decision = "Une seule réserve, dans la section ÉVA ; les trois reformulations du dossier IA sont retirées."
+apres = 0
+seuil = 0
+decision = "Une seule réserve, dans la section ÉVA ; les trois reformulations du dossier IA sont retirées. Le 24 décembre 2026, la réserve de position officielle disparaît de la section ÉVA de l’accueil : Jean, fondateur, a validé la liste de matériel et les enveloppes maximales, et le compte comme le seuil descendent à 0, mesurés. Les objectifs restent présentés comme des pistes de recherche, pas comme des fonctions acquises."
 
 [[redondance]]
 id = "dossier"
