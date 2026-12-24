@@ -15543,3 +15543,39 @@ sources = []
 mesures = ["outils/memoire-eva.py"]
 constat = "La mémoire ÉVA est régénérée après l’ajout des fichiers du lot chiffres actuels en temps réel : 546 entrées, 355 nœuds, 790 arêtes, index de 218347 octets ; --verifier et les bancs test_memoire_eva (10 cas) et test_verifier_plan_eva (9 cas) verts."
 limite = "La régénération suit la règle du dépôt : en dernier, après toute retouche de texte, car une ligne vide retirée après coup la périmerait ; l’index reste un rendu des sources, pas une validation."
+
+[[edition]]
+chemin = "eva.html"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "aa042ed52c4d0032969c4b307552c3b2b98c3b0a974900da24d4e6f5e97d26ca"
+empreinte_apres = "a6e522aa4a522adac9aeb0c365a72c23ab598432877724c8b8b009571b0bc08a"
+nature = "mesure-interne"
+sources = []
+mesures = ["outils/memoire-eva.py", "outils/verifier-plan-eva.py", "docs/rd/eva/plan.toml"]
+constat = "La section ÉVA du site reçoit un bilan daté du 24 décembre 2026 issu du plan de recherche vérifié : cinq phases faites (mémoire à trois horizons de 546 entrées, graphe de 355 nœuds et 790 arêtes, couverture des branches, refus d’une capacité sans test), un rappel mesuré le jour même (médiane 27,718 ms, maximum 29,938 ms sur dix requêtes, budget 1 500 ms), trois phases bloquées faute de personne ou de décision, deux phases hors de portée avec refus motivé, et les limites des réussites elles-mêmes."
+limite = "Le bilan décrit l’index et les registres du dépôt, pas une pensée ni une capacité d’IA démontrée : l’index retrouve des mots sans comprendre les questions, le résumé est une première phrase, et la continuité repose sur le dépôt et sa copie distante, sans sauvegarde hors dépôt décidée."
+
+[[edition]]
+chemin = "index.html"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "aa437ba47a40006125d1c789d18d35d87263b7730c906ccb617fe5c8040d7544"
+empreinte_apres = "e912f205ede41e15bd0abd6b1b0577a38011e42b63262a74d6c80cbb317a6613"
+nature = "mesure-interne"
+sources = []
+mesures = ["outils/memoire-eva.py", "outils/verifier-plan-eva.py", "docs/rd/eva/plan.toml"]
+constat = "La section ÉVA du site reçoit un bilan daté du 24 décembre 2026 issu du plan de recherche vérifié : cinq phases faites (mémoire à trois horizons de 546 entrées, graphe de 355 nœuds et 790 arêtes, couverture des branches, refus d’une capacité sans test), un rappel mesuré le jour même (médiane 27,718 ms, maximum 29,938 ms sur dix requêtes, budget 1 500 ms), trois phases bloquées faute de personne ou de décision, deux phases hors de portée avec refus motivé, et les limites des réussites elles-mêmes."
+limite = "Le bilan décrit l’index et les registres du dépôt, pas une pensée ni une capacité d’IA démontrée : l’index retrouve des mots sans comprendre les questions, le résumé est une première phrase, et la continuité repose sur le dépôt et sa copie distante, sans sauvegarde hors dépôt décidée."
+
+[[edition]]
+chemin = "transparence.html"
+date = 2026-12-24
+auteur = "agent"
+empreinte_avant = "3f7ab309cd6c87027b86c1f7bb918b8b2b0934a6c3c388d5013351a66fa1d84a"
+empreinte_apres = "c9c2b75b21699c54a68860a957ad3c90d34546f031d5c87a3533d16f2527c95d"
+nature = "mesure-interne"
+sources = []
+mesures = ["outils/memoire-eva.py", "outils/verifier-plan-eva.py", "docs/rd/eva/plan.toml"]
+constat = "La section ÉVA du site reçoit un bilan daté du 24 décembre 2026 issu du plan de recherche vérifié : cinq phases faites (mémoire à trois horizons de 546 entrées, graphe de 355 nœuds et 790 arêtes, couverture des branches, refus d’une capacité sans test), un rappel mesuré le jour même (médiane 27,718 ms, maximum 29,938 ms sur dix requêtes, budget 1 500 ms), trois phases bloquées faute de personne ou de décision, deux phases hors de portée avec refus motivé, et les limites des réussites elles-mêmes."
+limite = "Le bilan décrit l’index et les registres du dépôt, pas une pensée ni une capacité d’IA démontrée : l’index retrouve des mots sans comprendre les questions, le résumé est une première phrase, et la continuité repose sur le dépôt et sa copie distante, sans sauvegarde hors dépôt décidée."

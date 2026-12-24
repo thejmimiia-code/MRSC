@@ -3479,10 +3479,10 @@ urls = ["https://thejmimiia-code.github.io/MRSC/documents.html", "https://www.jo
 
 [[unite]]
 chemin = "eva.html"
-empreinte = "aa042ed52c4d0032969c4b307552c3b2b98c3b0a974900da24d4e6f5e97d26ca"
+empreinte = "a6e522aa4a522adac9aeb0c365a72c23ab598432877724c8b8b009571b0bc08a"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-11-14
+date_derniere_relecture = 2026-12-24
 urls = ["https://thejmimiia-code.github.io/MRSC/eva.html", "https://www.nvidia.com/en-us/products/workstations/dgx-spark/"]
 
 [[unite]]
@@ -3495,10 +3495,10 @@ urls = ["https://thejmimiia-code.github.io/MRSC/ia-societe.html", "https://www.a
 
 [[unite]]
 chemin = "index.html"
-empreinte = "aa437ba47a40006125d1c789d18d35d87263b7730c906ccb617fe5c8040d7544"
+empreinte = "e912f205ede41e15bd0abd6b1b0577a38011e42b63262a74d6c80cbb317a6613"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-11-14
+date_derniere_relecture = 2026-12-24
 urls = ["https://thejmimiia-code.github.io/MRSC/", "https://thejmimiia-code.github.io/MRSC/assets/images/logo-mrsc.jpg", "https://schema.org", "https://thejmimiia-code.github.io/MRSC/#organization", "https://thejmimiia-code.github.io/MRSC/#website", "https://thejmimiia-code.github.io/MRSC/#homepage"]
 
 [[unite]]
@@ -4918,10 +4918,10 @@ urls = ["https://thejmimiia-code.github.io/MRSC/</loc", "https://thejmimiia-code
 
 [[unite]]
 chemin = "transparence.html"
-empreinte = "3f7ab309cd6c87027b86c1f7bb918b8b2b0934a6c3c388d5013351a66fa1d84a"
+empreinte = "c9c2b75b21699c54a68860a957ad3c90d34546f031d5c87a3533d16f2527c95d"
 etat = "relu-par-agent"
 apostrophes = 1
-date_derniere_relecture = 2026-11-14
+date_derniere_relecture = 2026-12-24
 urls = ["https://thejmimiia-code.github.io/MRSC/transparence.html", "https://www.arcom.fr/sites/default/files/2025-03/Barometre-du-numerique-edition-2025.pdf", "https://www.ilo.org/publications/generative-ai-and-jobs-2025-update", "https://www.iea.org/reports/energy-and-ai/executive-summary", "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026", "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics", "https://www.oecd.org/en/topics/ai-and-work.html", "https://www.who.int/news/item/18-01-2024-who-releases-ai-ethics-and-governance-guidance-for-large-multi-modal-models", "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai", "https://www.education.gouv.fr/bo/15/Hebdo17/MENE1506516D.htm", "https://www.certificat-clea.fr/employeurs/le-socle/", "https://www.anlci.gouv.fr/comment-agir/je-me-forme/", "https://www.w3.org/TR/WCAG22/", "https://github.com/thejmimiia-code/MRSC/blob/main/docs/rd-innovation-continue.md", "https://github.com/thejmimiia-code/MRSC/tree/main/.agents/skills", "https://github.com/thejmimiia-code/MRSC/blob/main/docs/rd/portefeuille.toml", "https://github.com/thejmimiia-code/MRSC/blob/main/docs/rd/prospective-2027-2030.md", "https://www.journal-officiel.gouv.fr/publications/assoc/pdf/2016/0015/JOAFE_PDF_Unitaire_20160015_01361.pdf", "https://github.com/thejmimiia-code/D-mocratie-et-politique-du-peuple-pour-le-peuple-par-le-peuple", "https://www.google.com/maps/d/embed?mid=1dTEwwCHGfOHOujnofRVhdsW4NPU&amp;hl=fr&amp;ll=0%2C0&amp;z=5#", "https://thejmimiia-code.github.io/MRSC/", "https://github.com/thejmimiia-code/MRSC", "https://github.com/thejmimiia-code/MRSC/blob/main/LICENCE", "https://github.com/thejmimiia-code/MRSC/blob/main/docs/rd/journal.md", "https://github.com/thejmimiia-code/MRSC/blob/main/docs/rd/avancees.md", "https://github.com/thejmimiia-code/MRSC/blob/main/docs/apprentissage/sources-refusees.md", "https://github.com/thejmimiia-code/MRSC/blob/main/docs/rd/confrontations-sources.md", "https://github.com/thejmimiia-code/MRSC/blob/main/docs/rd/protocole-essais-usage.md", "https://github.com/thejmimiia-code/MRSC/blob/main/docs/apprentissage/relectures.toml", "https://github.com/thejmimiia-code/MRSC/blob/main/AGENTS.md", "https://github.com/thejmimiia-code/MRSC/issues/new?template=proposition-rd.yml", "https://github.com/thejmimiia-code/MRSC/blob/main/docs/rd/veille-2026-10-17.md", "https://github.com/thejmimiia-code/MRSC/blob/main/docs/rd/decision-prospective.md", "https://github.com/thejmimiia-code/MRSC/blob/main/docs/rd/ligne-graphique.md", "https://github.com/thejmimiia-code/MRSC/blob/main/docs/rd/poids-et-sobriete-numerique.md", "https://github.com/thejmimiia-code/MRSC/blob/main/docs/rd/inclusion-lecture-vocale.md", "https://github.com/thejmimiia-code/MRSC/blob/main/docs/rd/inclusion-criteres-wcag-22.md", "https://github.com/thejmimiia-code/MRSC/blob/main/docs/rd/accessibilite-2026-10-17.md"]
 
 [[unite]]
