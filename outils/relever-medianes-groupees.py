@@ -35,8 +35,8 @@ from __future__ import annotations
 import argparse
 import importlib.util
 import json
+import subprocess
 import sys
-import urllib.request
 from datetime import UTC, datetime
 from pathlib import Path
 
@@ -70,29 +70,38 @@ UA_RELEVE = (
 
 
 def lire_json_releve(module, url: str) -> dict:
-    """La lecture bornée du relais, avec deux écarts assumés pour ce relevé.
+    """La lecture bornée du relais, transportée par curl, pour ce relevé.
 
-    Le premier essai en CI (25 décembre 2026, job 51858776929) a reçu un
-    403 de l’API avec l’UA descriptive du relais ; les virgules arrivaient
-    en %2C. Ce chargeur présente donc un UA de navigateur et laisse les
-    virgules littérales, dans les bornes du relais (délai, octets, refus
-    nommé). Le relais en production n’est pas modifié par ce lot : si son
-    UA est aussi refusé depuis son hébergeur, la fiche retombe sur la
+    Trois essais en CI le 25 décembre 2026 : urllib reçoit un 403 de l’API
+    depuis les runners (UA descriptive du relais, puis UA de navigateur,
+    virgules en %2C puis littérales — toujours 403), tandis que curl sur le
+    même runner répond 200 sur un code seul comme sur cinq codes joints
+    (sonde du workflow). Le refus suit donc le transport Python, pas la
+    requête. Ce chargeur appelle curl — mêmes bornes que le relais (délai,
+    octets, refus nommé), virgules littérales — et laisse le calcul au
+    relais, inchangé. Le relais en production n’est pas modifié par ce lot :
+    s’il prend aussi un 403 depuis son hébergeur, la fiche retombe sur la
     collecte datée, comme prévu — à éprouver sur l’hébergement servi.
     """
-    requete = urllib.request.Request(
+    commande = [
+        "curl", "-sS", "-f",
+        "--max-time", str(int(module.DELAI)),
+        "-A", UA_RELEVE,
+        "-H", "Accept: application/json",
         url.replace("%2C", ","),
-        headers={
-            "User-Agent": UA_RELEVE,
-            "Accept": "application/json",
-            "Accept-Language": "fr-FR,fr;q=0.9",
-        },
-    )
+    ]
     try:
-        with urllib.request.urlopen(requete, timeout=module.DELAI) as reponse:  # noqa: S310
-            contenu = reponse.read(module.MAX_OCTETS + 1)
-    except (urllib.error.URLError, OSError) as erreur:
+        retour = subprocess.run(
+            commande, capture_output=True, timeout=module.DELAI + 10, check=False
+        )
+    except (OSError, subprocess.TimeoutExpired) as erreur:
         raise module.Refus(f"source injoignable : {erreur}") from erreur
+    if retour.returncode != 0:
+        detail = retour.stderr.decode("utf-8", "replace").strip()[:200]
+        raise module.Refus(
+            f"source injoignable : curl code {retour.returncode} {detail}".rstrip()
+        )
+    contenu = retour.stdout
     if len(contenu) > module.MAX_OCTETS:
         raise module.Refus("réponse de la source trop volumineuse")
     try:

@@ -20,10 +20,9 @@ Usage :
 from __future__ import annotations
 
 import importlib.util
-import io
 import json
+import subprocess
 import unittest
-import urllib.request
 from unittest import mock
 from pathlib import Path
 
@@ -101,35 +100,31 @@ class TestReleverGroupe(unittest.TestCase):
                 "75056", chargeur=chargeur_muets, annee_min=2025
             )
 
-    def test_chargeur_releve_virgules_litterales_et_ua_navigateur(self) -> None:
-        # Le premier essai CI a pris un 403 avec l’UA descriptive du relais
-        # et des virgules en %2C : le chargeur du relevé présente un UA de
-        # navigateur et laisse les virgules littérales, dans les bornes du
-        # relais. On le prouve sur la requête réellement construite.
+    def test_chargeur_releve_curl_virgules_litterales_et_ua_navigateur(self) -> None:
+        # Trois essais CI le 25 décembre 2026 : urllib prend un 403 de l’API
+        # depuis les runners (deux UA essayés), curl répond 200 sur le même
+        # runner. Le chargeur du relevé passe donc par curl, virgules
+        # littérales et UA de navigateur, dans les bornes du relais. On le
+        # prouve sur la commande réellement construite.
         relais = self.lanceur.charger_module()
         url = relais.url_page(relais.codes_pour("75056"), "appartements", 2025, 1)
         charge = {"count": 0, "results": []}
-
-        class Reponse(io.BytesIO):
-            def __enter__(self):
-                return self
-
-            def __exit__(self, *args):
-                self.close()
-
         captor = {}
 
-        def fausse_ouverture(requete, timeout=None):
-            captor["url"] = requete.full_url
-            captor["ua"] = requete.get_header("User-agent")
-            return Reponse(json.dumps(charge).encode("utf-8"))
+        def faux_curl(commande, capture_output=True, timeout=None, check=False):
+            captor["commande"] = commande
+            return subprocess.CompletedProcess(
+                commande, 0, stdout=json.dumps(charge).encode("utf-8"), stderr=b""
+            )
 
-        with mock.patch.object(urllib.request, "urlopen", fausse_ouverture):
+        with mock.patch.object(self.lanceur.subprocess, "run", faux_curl):
             rendu = self.lanceur.lire_json_releve(relais, url)
         self.assertEqual(rendu, charge)
-        self.assertIn("code_insee=75101,75102", captor["url"])
-        self.assertNotIn("%2C", captor["url"])
-        self.assertTrue(captor["ua"].startswith("Mozilla/5.0"))
+        commande = captor["commande"]
+        self.assertEqual(commande[0], "curl")
+        self.assertIn("code_insee=75101,75102", commande[-1])
+        self.assertNotIn("%2C", commande[-1])
+        self.assertTrue(commande[commande.index("-A") + 1].startswith("Mozilla/5.0"))
 
     def test_page_sans_total_refusee(self) -> None:
         relais = self.lanceur.charger_module()
