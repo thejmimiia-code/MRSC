@@ -83,19 +83,31 @@ def lire_json_releve(module, url: str) -> dict:
     s’il prend aussi un 403 depuis son hébergeur, la fiche retombe sur la
     collecte datée, comme prévu — à éprouver sur l’hébergement servi.
     """
-    commande = [
-        "curl", "-sS", "-f",
-        "--max-time", str(int(module.DELAI)),
-        "-A", UA_RELEVE,
-        "-H", "Accept: application/json",
-        url.replace("%2C", ","),
-    ]
-    try:
-        retour = subprocess.run(
-            commande, capture_output=True, timeout=module.DELAI + 10, check=False
-        )
-    except (OSError, subprocess.TimeoutExpired) as erreur:
-        raise module.Refus(f"source injoignable : {erreur}") from erreur
+    # Le délai par page du relais (15 s) ne suffit pas depuis les runners :
+    # une page de 200 lignes peut prendre près d’une minute. Trois essais,
+    # 180 s chacun — un refus après trois échecs reste un refus nommé.
+    retour = None
+    for essai in range(3):
+        commande = [
+            "curl", "-sS", "-f",
+            "--max-time", "180",
+            "-A", UA_RELEVE,
+            "-H", "Accept: application/json",
+            url.replace("%2C", ","),
+        ]
+        try:
+            retour = subprocess.run(
+                commande, capture_output=True, timeout=200, check=False
+            )
+        except (OSError, subprocess.TimeoutExpired) as erreur:
+            if essai == 2:
+                raise module.Refus(f"source injoignable : {erreur}") from erreur
+            continue
+        if retour.returncode == 0:
+            break
+        if retour.returncode not in (28, 7, 56) or essai == 2:
+            break
+    assert retour is not None
     if retour.returncode != 0:
         detail = retour.stderr.decode("utf-8", "replace").strip()[:200]
         raise module.Refus(
@@ -163,7 +175,8 @@ def relever_commune(code: str, chargeur=None, annee_min: int | None = None) -> d
         annee_min = datetime.now(UTC).year - 1
     if chargeur is None:
         def chargeur(codes_, type_bien, page):  # noqa: F811
-            return lire_json_releve(module, module.url_page(codes_, type_bien, annee_min, page))
+            url = module.url_page(codes_, type_bien, annee_min, page)
+            return lire_json_releve(module, url.replace("page_size=500", "page_size=200"))
 
     codes = module.codes_pour(code)
     lignes_par_type: dict[str, list] = {type_bien: [] for type_bien in module.PREFIXES}
