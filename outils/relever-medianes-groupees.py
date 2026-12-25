@@ -186,7 +186,13 @@ def relever_commune(code: str, chargeur=None, annee_min: int | None = None) -> d
             lignes, total = _paginer(module, chargeur, code_seul, type_bien)
             lignes_par_type[type_bien].extend(lignes)
             lignes_serveur[type_bien] += total
-    if sum(lignes_serveur.values()) > module.MAX_LIGNES:
+    # Plafond propre au lanceur, pas celui du relais : les plafonds du
+    # relais (20 000 lignes par type, 40 000 au total) refusent Paris
+    # regroupé — environ 40 000 lignes d’appartements depuis 2025 — ce qui
+    # est un constat de la relecture, pas une panne du lanceur. Ici on borne
+    # seulement à ce qu’un job peut paginer (250 000 lignes), et le refus
+    # reste nommé si la source dépasse même cela.
+    if sum(lignes_serveur.values()) > 250_000:
         raise module.Refus("le relevé dépasse le plafond de lignes lu : rien n’est publié")
 
     resultat = module.calculer(
