@@ -1854,6 +1854,10 @@ async function main() {
     try {
       await ouvrirCarte(page, '?commune=75056');
       await attendre(page, () => !document.querySelector('[data-couts-fiche]').hidden, { timeout: 45000 });
+      // Depuis le 25 décembre 2026, les prix de la fiche sont relevés en direct :
+      // la fiche s’affiche avant la réponse, le calcul de surface attend la
+      // médiane relevée (ou le repli daté sur la collecte si la source ne répond pas).
+      await attendre(page, () => /Prix relevés à l’affichage|dernière collecte/.test(document.querySelector('[data-couts-source]').textContent), { timeout: 120000 });
       assert.equal(await page.$eval('[data-couts-mensualite]', (element) => element.value), '', 'aucune mensualité arbitraire ne doit être présaisie');
       assert.equal(await page.$eval('[data-couts-taux]', (element) => element.value), '', 'aucun taux arbitraire ne doit être présaisi');
       assert.equal(await page.$eval('[data-couts-duree]', (element) => element.value), '', 'aucune durée arbitraire ne doit être présaisie');

@@ -116,6 +116,10 @@ DOMAINES_SURS = {
     # unifiée, bande passante, alimentation) ; elle est lue avec un extrait daté
     # et ses limites, jamais comme un prix ni comme une mesure M.R.S.C.
     "www.nvidia.com", "nvidia.com",
+    # Lot du 25 décembre 2026 : l’API Données foncières du Cerema sert les
+    # mutations DVF+ open data que la fiche communale relève à chaque
+    # affichage ; son extrait daté prouve la forme des réponses, pas les prix.
+    "apidf.cerema.dev",
 }
 DOMAINES_PROPRES = {"thejmimiia-code.github.io"}
 #: Hôtes qui ne servent que des **fichiers** de jeux de données dont la fiche est

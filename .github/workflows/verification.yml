@@ -513,6 +513,7 @@ jobs:
           python3 outils/construire-page-couts.py --verifier
           python3 outils/test_collecte_revenus.py
           python3 outils/test_carburants_live.py
+          python3 outils/test_prix_vente_live.py
 
   graphismes:
     runs-on: ubuntu-24.04

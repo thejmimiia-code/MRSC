@@ -1,0 +1,10 @@
+id = cerema-api-dvf-mutations
+url = https://apidf.cerema.dev/dvf_opendata/mutations/
+date = 2026-12-25
+empreinte = 082a59f0a850c9cfb6b80c121257c490f4cef56e5e22aa4220d9e9cf3e18fb12
+---
+Réponses de l’API Données foncières du Cerema (DVF+ open data), lues le 25 décembre 2026.
+Appel « /dvf_opendata/mutations/?code_insee=01053&anneemut_min=2025&page_size=2 » : `{"count":1247,"next":"…page=2&page_size=2","previous":null,"results":[{… "datemut":"2025-05-07","libnatmut":"Vente","valeurfonc":"138000.00","l_codinsee":["01053"],"sbati":"113.00","codtypbien":"121","libtypbien":"UN APPARTEMENT"}, {… "datemut":"2025-10-06","valeurfonc":"130000.00","sbati":"54.00","codtypbien":"121"}]}`.
+Le filtre « codtypbien=12&idnatmut=1&sbati_min=9&valeurfonc_min=1000 » annonce count 690 pour la même commune ; « codtypbien=11 » annonce count 169, avec par exemple `"codtypbien":"111","libtypbien":"UNE MAISON","valeurfonc":"185000.00","sbati":"93.00"`.
+Le paramètre « code_insee » se répète : « code_insee=75101&code_insee=75102&codtypbien=121 » annonce count 572, alors que « code_insee=75056 » annonce count 0 — Paris est servi par arrondissements.
+C’est cette adresse que la page « Coût de la vie » et son relais interrogent à chaque affichage, par pages de 500 mutations en suivant `count`. Un appel avec le paramètre « fields » a rendu les enregistrements complets : ce paramètre ne réduit pas la réponse sur cette porte.

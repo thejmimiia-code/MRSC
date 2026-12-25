@@ -6,15 +6,19 @@
  *  - aucun chiffre inventé : une commune sans prix n'affiche pas de prix, et la
  *    page dit pourquoi (département non collecté, hors champ de DVF, aucune
  *    vente enregistrée, ou moins de cinq ventes) ;
- *  - aucune requête vers un service tiers : tout vient de fichiers du dépôt ;
- *  - la carte se pilote au clavier autant qu'à la souris.
+ *  - les prix de vente et les carburants sont relevés à chaque affichage sur
+ *    leur source publique (API Données foncières du Cerema pour DVF+,
+ *    flux DGCCRF pour les carburants), directement ou via le relais du site ;
+ *    si la source ne répond pas, la dernière collecte du dépôt est affichée
+ *    comme telle, datée — jamais présentée comme le prix du jour ;
+ *  - le fond de carte, les communes et l’index viennent de fichiers du dépôt ;
+ *  - la carte se pilote au clavier autant qu’à la souris.
  */
 (function () {
   "use strict";
 
   var DOSSIER = "assets/data/vie-chere/";
   var SEUIL_VENTES = 5;
-  var COULEUR_VIDE = "#dbe2ec";
   var ECHELLE_X = Math.cos((46.5 * Math.PI) / 180);
   // Le zoom s'arrêtait à 1,5 degré, soit environ 165 km : la carte ne pouvait
   // pas descendre jusqu'à une ville, alors que la page promet « qu'on agrandit
@@ -59,6 +63,9 @@
   var revenusDemandes = {};
   var departementOuvert = null;
   var donneesDepartement = null;
+  var dateCollecteSafe = null;
+  var prixAffiche = null;
+  var prixEnCours = false;
   var communeChoisie = null;
   var vue = { x: 0, y: 0, largeur: 100 };
   var bornes = null;
@@ -147,10 +154,6 @@
       trace.setAttribute("d", departement.p.map(chemin).join(""));
       trace.setAttribute("class", "couts-departement");
       trace.setAttribute("data-dep", departement.c);
-      trace.setAttribute("fill", COULEUR_VIDE);
-      trace.setAttribute("stroke", "#ffffff");
-      trace.setAttribute("stroke-width", "0.6");
-      trace.setAttribute("vector-effect", "non-scaling-stroke");
       var titre = document.createElementNS("http://www.w3.org/2000/svg", "title");
       titre.textContent = departement.n + " (" + departement.c + ")";
       trace.appendChild(titre);
@@ -210,12 +213,14 @@
     cadrer(x1, y1, x2, y2);
   }
 
+  // Le remplissage des départements vit dans la feuille de style (voiles de
+  // `--blue` par opacité) : le script ne fait que marquer le département
+  // ouvert, et le thème clair comme sombre gardent leur contraste.
   function colorer() {
     var traces = groupe.querySelectorAll(".couts-departement");
     for (var i = 0; i < traces.length; i++) {
       var actif = traces[i].getAttribute("data-dep") === departementOuvert;
       traces[i].classList.toggle("est-ouvert", actif);
-      traces[i].setAttribute("fill", actif ? "#b9cdec" : COULEUR_VIDE);
     }
   }
 
@@ -253,7 +258,7 @@
   var DELAI_DIRECT_MS = 8000;
   var carburantsMode = null;
 
-  function requeteBornee(url) {
+  function requeteBornee(url, delaiMs) {
     if (typeof AbortController === "undefined") {
       return fetch(url).then(function (reponse) {
         if (!reponse.ok) throw new Error(String(reponse.status));
@@ -261,7 +266,7 @@
       });
     }
     var controleur = new AbortController();
-    var minuteur = setTimeout(function () { controleur.abort(); }, DELAI_DIRECT_MS);
+    var minuteur = setTimeout(function () { controleur.abort(); }, delaiMs || DELAI_DIRECT_MS);
     return fetch(url, { signal: controleur.signal })
       .then(function (reponse) {
         if (!reponse.ok) throw new Error(String(reponse.status));
@@ -442,6 +447,269 @@
         }
       })
       .catch(function () { /* Rien : le tableau daté reste affiché tel quel. */ });
+  }
+
+  // Les prix de vente relevés à chaque affichage — API Données foncières
+  // du Cerema (DVF+ open data, DGFiP, Licence Ouverte 2.0).
+  //
+  // La collecte figée du dépôt (fichiers `d-*.json`, novembre 2026) reste le
+  // fond de carte et le repli daté, mais elle ne doit plus passer pour le prix
+  // du moment : à chaque fiche, la page interroge la même base DVF que celle
+  // du collecteur, par code INSEE, puis recalcule les médianes au m² avec les
+  // mêmes gardes que `outils/collecter-vie-chere.py` — ventes seulement
+  // (`libnatmut` égal à « Vente » : les ventes en l’état futur d’achèvement
+  // restent hors champ, comme dans la collecte), appartements et maisons
+  // seulement (préfixes 12 et 11 du code de typologie `codtypbien`),
+  // valeur d’au moins 1 000 €, surface bâtie d’au moins 9 m², prix au m²
+  // plausible entre 300 et 30 000 €, mutation d’une seule commune. Une ligne
+  // vaut une mutation : DVF+ agrège déjà les lots d’une même vente, donc la
+  // surface est celle de la mutation entière. Sous cinq ventes comptées,
+  // aucune médiane n’est publiée pour ce type.
+  //
+  // Fenêtre : toutes les mutations publiées depuis le 1er janvier de l’année
+  // précédente. DVF est une édition semestrielle de la DGFiP (avril et
+  // octobre) : le relevé donne les dernières ventes publiées, jamais des
+  // prix du jour inventés à partir d’annonces. La date extrême des ventes
+  // comptées est affichée dans la note de la fiche.
+  //
+  // Paris, Lyon et Marseille sont vendus par arrondissement dans DVF : leurs
+  // codes sont interrogés ensemble et réunis sous la commune, comme le fait
+  // le collecteur. Le direct navigateur suit la pagination annoncée
+  // (`count`, pages de 500) bornée en pages ; au-delà du plafond direct, une
+  // grande ville passe par le relais du site (`api/prix-vente-live`), qui
+  // applique les mêmes gardes. Si ni le direct ni le relais ne répondent,
+  // la fiche retombe sur la collecte du dépôt, datée comme telle.
+  var SOURCE_PRIX_VENTE = "https://apidf.cerema.dev/dvf_opendata/mutations/";
+  var RELAIS_PRIX_VENTE = "api/prix-vente-live";
+  var PAGE_PRIX_VENTE = 500;
+  var MAX_PAGES_PRIX_VENTE = 40;
+  var PLAFOND_DIRECT_PRIX = 12000;
+  var DELAI_RELAI_PRIX_MS = 45000;
+  var PRIX_M2_MIN = 300;
+  var PRIX_M2_MAX = 30000;
+  var SURFACE_MIN_PRIX = 9;
+  var VALEUR_MIN_PRIX = 1000;
+  var prixDemandes = {};
+
+  function codesRegionPour(code) {
+    var codes = [];
+    var debut = null;
+    var fin = null;
+    if (code === "75056") { debut = 75101; fin = 75120; }
+    else if (code === "69123") { debut = 69381; fin = 69389; }
+    else if (code === "13055") { debut = 13201; fin = 13216; }
+    if (debut === null) return [code];
+    for (var n = debut; n <= fin; n++) codes.push(String(n));
+    return codes;
+  }
+
+  function urlPrixVente(codes, type, anneeMin, page) {
+    var morceaux = codes.map(function (code) { return "code_insee=" + code; });
+    morceaux.push("anneemut_min=" + anneeMin);
+    morceaux.push("codtypbien=" + (type === "maisons" ? "11" : "12"));
+    morceaux.push("idnatmut=1");
+    morceaux.push("sbati_min=9");
+    morceaux.push("valeurfonc_min=1000");
+    morceaux.push("page_size=" + PAGE_PRIX_VENTE);
+    morceaux.push("page=" + page);
+    return SOURCE_PRIX_VENTE + "?" + morceaux.join("&");
+  }
+
+  function medianeDe(liste) {
+    if (!liste.length) return null;
+    var triee = liste.slice().sort(function (a, b) { return a - b; });
+    var milieu = Math.floor(triee.length / 2);
+    return triee.length % 2 ? triee[milieu] : (triee[milieu - 1] + triee[milieu]) / 2;
+  }
+
+  function calculerPrixVente(code, codes, lignesParType, anneeMin, releveLe, mode) {
+    var acceptes = {};
+    codes.forEach(function (c) { acceptes[c] = true; });
+    var plusTot = null;
+    var plusTard = null;
+    var resultat = {
+      commune: code,
+      releve_le: releveLe,
+      mode: mode,
+      fenetre: { annee_min: anneeMin, du: null, au: null },
+      appartements: null,
+      maisons: null
+    };
+    ["appartements", "maisons"].forEach(function (type) {
+      var prefixes = type === "appartements" ? "12" : "11";
+      var prix = [];
+      (lignesParType[type] || []).forEach(function (ligne) {
+        if (!ligne || typeof ligne !== "object") return;
+        if (String(ligne.libnatmut || "").toLowerCase() !== "vente") return;
+        if (String(ligne.codtypbien || "").indexOf(prefixes) !== 0) return;
+        var communesLigne = ligne.l_codinsee;
+        if (!Array.isArray(communesLigne) || communesLigne.length !== 1) return;
+        if (!acceptes[String(communesLigne[0])]) return;
+        var valeur = parseFloat(ligne.valeurfonc);
+        var surface = parseFloat(ligne.sbati);
+        if (!isFinite(valeur) || !isFinite(surface)) return;
+        if (valeur < VALEUR_MIN_PRIX || surface < SURFACE_MIN_PRIX) return;
+        var prixM2 = valeur / surface;
+        if (prixM2 < PRIX_M2_MIN || prixM2 > PRIX_M2_MAX) return;
+        prix.push(prixM2);
+        var jour = String(ligne.datemut || "");
+        if (/^\d{4}-\d{2}-\d{2}$/.test(jour)) {
+          if (!plusTot || jour < plusTot) plusTot = jour;
+          if (!plusTard || jour > plusTard) plusTard = jour;
+        }
+      });
+      var med = medianeDe(prix);
+      resultat[type] = {
+        mediane: med === null ? null : Math.round(med),
+        ventes: prix.length
+      };
+    });
+    resultat.fenetre.du = plusTot;
+    resultat.fenetre.au = plusTard;
+    return resultat;
+  }
+
+  function releverPrixVenteDirect(code) {
+    var codes = codesRegionPour(code);
+    var anneeMin = new Date().getFullYear() - 1;
+    var lignesParType = { appartements: [], maisons: [] };
+    var totaux = {};
+    function chargeValidee(charge) {
+      if (!charge || !Array.isArray(charge.results) || typeof charge.count !== "number") {
+        throw new Error("format inattendu");
+      }
+      return charge;
+    }
+    function premierePage(type) {
+      return requeteBornee(urlPrixVente(codes, type, anneeMin, 1)).then(function (charge) {
+        chargeValidee(charge);
+        totaux[type] = charge.count;
+        lignesParType[type] = lignesParType[type].concat(charge.results);
+      });
+    }
+    function pagesSuivantes(type) {
+      var dernieres = Math.ceil((totaux[type] || 0) / PAGE_PRIX_VENTE);
+      if (dernieres > MAX_PAGES_PRIX_VENTE) throw new Error("pagination trop longue");
+      function page(numero) {
+        if (numero > dernieres) return Promise.resolve();
+        return requeteBornee(urlPrixVente(codes, type, anneeMin, numero))
+          .then(function (charge) {
+            chargeValidee(charge);
+            lignesParType[type] = lignesParType[type].concat(charge.results);
+            return page(numero + 1);
+          });
+      }
+      return page(2);
+    }
+    // Les deux premières pages disent le volume total : une très grande
+    // ville ne se télécharge pas ligne à ligne dans le navigateur, elle
+    // passe par le relais, qui borne et met en cache son propre relevé.
+    return premierePage("appartements")
+      .then(function () { return premierePage("maisons"); })
+      .then(function () {
+        if ((totaux.appartements || 0) + (totaux.maisons || 0) > PLAFOND_DIRECT_PRIX) {
+          throw new Error("volume trop grand pour le navigateur");
+        }
+        return pagesSuivantes("appartements");
+      })
+      .then(function () { return pagesSuivantes("maisons"); })
+      .then(function () {
+        return calculerPrixVente(
+          code, codes, lignesParType, anneeMin, new Date().toISOString(), "direct"
+        );
+      });
+  }
+
+  function validerReleveRelai(charge, code) {
+    if (!charge || charge.commune !== code || !charge.releve_le || !charge.fenetre) {
+      throw new Error("relais sans relevé");
+    }
+    ["appartements", "maisons"].forEach(function (type) {
+      var bloc = charge[type];
+      if (!bloc || typeof bloc.ventes !== "number") throw new Error("relais incomplet");
+      if (bloc.mediane !== null && typeof bloc.mediane !== "number") {
+        throw new Error("relais incomplet");
+      }
+    });
+    charge.mode = "relais";
+    return charge;
+  }
+
+  function chargerPrixVente(code) {
+    if (!prixDemandes[code]) {
+      prixDemandes[code] = releverPrixVenteDirect(code)
+        .catch(function () {
+          return requeteBornee(RELAIS_PRIX_VENTE + "?commune=" + code, DELAI_RELAI_PRIX_MS)
+            .then(function (charge) { return validerReleveRelai(charge, code); });
+        })
+        .catch(function () { return null; });
+    }
+    return prixDemandes[code];
+  }
+
+  function textePrixType(bloc, modeDirect) {
+    if (!bloc) return modeDirect ? "relevé en direct…" : "aucune donnée publiée";
+    if (!bloc.ventes) {
+      return modeDirect ? "aucune vente comptée en direct" : "aucune donnée publiée";
+    }
+    if (bloc.mediane === null || bloc.ventes < SEUIL_VENTES) {
+      return "médiane non publiée — " + nombre(bloc.ventes) + " vente(s)";
+    }
+    return euros(bloc.mediane) + " (" + nombre(bloc.ventes) + " ventes)";
+  }
+
+  function afficherPrixVente(commune, releve) {
+    var celluleAppart = panneau.querySelector("[data-couts-appartements]");
+    var celluleMaisons = panneau.querySelector("[data-couts-maisons]");
+    var celluleVentes = panneau.querySelector("[data-couts-ventes]");
+    var source = panneau.querySelector("[data-couts-source]");
+    prixEnCours = false;
+    if (releve) {
+      prixAffiche = { appartements: releve.appartements, maisons: releve.maisons };
+      celluleAppart.textContent = textePrixType(releve.appartements, true);
+      celluleMaisons.textContent = textePrixType(releve.maisons, true);
+      celluleVentes.textContent =
+        nombre(releve.appartements.ventes + releve.maisons.ventes) + " vente(s) comptée(s) en direct";
+      var fenetre = releve.fenetre || {};
+      var periode = fenetre.du && fenetre.au
+        ? "ventes du " + dateFr(fenetre.du) + " au " + dateFr(fenetre.au)
+        : "ventes publiées depuis " + (fenetre.annee_min || "");
+      source.textContent =
+        "Prix relevés à l’affichage de cette page, le " + dateFr(releve.releve_le) +
+        " à " + heureFr(releve.releve_le) +
+        " (API Données foncières du Cerema, DVF+ open data d’après la DGFiP, Licence Ouverte 2.0" +
+        (releve.mode === "relais" ? ", via le relais du site" : "") +
+        ") : médiane des prix au m², " + periode +
+        " — une ligne par mutation, ventes seulement, surfaces d’au moins 9 m². " +
+        "Sous " + SEUIL_VENTES + " ventes comptées, aucune médiane n’est publiée. " +
+        "DVF est une édition semestrielle de la DGFiP : ce sont les dernières ventes publiées, pas des prix du jour.";
+    } else {
+      // Repli : la collecte du dépôt, datée comme telle — jamais présentée
+      // comme le prix du jour, et soumise au même seuil de cinq ventes.
+      prixAffiche = {
+        appartements: commune.pa ? { mediane: commune.pa, ventes: commune.na || 0 } : null,
+        maisons: commune.pm ? { mediane: commune.pm, ventes: commune.nm || 0 } : null
+      };
+      celluleAppart.textContent = textePrixType(prixAffiche.appartements, false);
+      celluleMaisons.textContent = textePrixType(prixAffiche.maisons, false);
+      celluleVentes.textContent =
+        nombre((commune.na || 0) + (commune.nm || 0)) + " vente(s) dans la dernière collecte";
+      var dateCollecte = donneesDepartement && donneesDepartement.collecte
+        ? dateFr(donneesDepartement.collecte)
+        : (dateCollecteSafe ? dateFr(dateCollecteSafe) : "date inconnue");
+      if (!commune.pa && !commune.pm) {
+        source.textContent =
+          "Aucun prix publié pour cette commune : la source en direct n’a pas répondu à cet affichage " +
+          "et la dernière collecte du site (le " + dateCollecte + ") ne comptait aucune vente exploitable. " +
+          "Le site ne comble pas ce trou par une estimation.";
+      } else {
+        source.textContent =
+          "La source en direct n’a pas répondu à cet affichage : médianes de la dernière collecte du site, le " +
+          dateCollecte + " — ce ne sont pas les prix du jour. (DVF, DGFiP, Licence Ouverte 2.0 ; " +
+          "sous " + SEUIL_VENTES + " ventes, aucune médiane n’est publiée.)";
+      }
+    }
+    calculerSurface();
   }
 
   function chargerEtatRevenus() {
@@ -679,6 +947,8 @@
   function viderFiche() {
     fiche.hidden = true;
     vide.hidden = false;
+    prixAffiche = null;
+    prixEnCours = false;
     resultat.textContent = "—";
   }
 
@@ -690,23 +960,22 @@
     panneau.querySelector("[data-couts-nom]").textContent = commune.n + " (" + commune.c + ")";
     panneau.querySelector("[data-couts-population]").textContent =
       commune.p ? nombre(commune.p) + " habitants" : "non communiquée";
-    panneau.querySelector("[data-couts-appartements]").textContent =
-      commune.pa ? euros(commune.pa) + " (" + nombre(commune.na) + " ventes)" : "aucune donnée publiée";
-    panneau.querySelector("[data-couts-maisons]").textContent =
-      commune.pm ? euros(commune.pm) + " (" + nombre(commune.nm) + " ventes)" : "aucune donnée publiée";
-    panneau.querySelector("[data-couts-ventes]").textContent =
-      nombre((commune.na || 0) + (commune.nm || 0)) + " vente(s) de logement";
-    var source = panneau.querySelector("[data-couts-source]");
-    if (!commune.pa && !commune.pm) {
-      source.textContent =
-        "Aucun prix publié pour cette commune : aucune vente exploitable dans la collecte, " +
-        "ou département hors du champ de DVF. Le site ne comble pas ce trou par une estimation.";
-    } else {
-      source.textContent =
-        "Médiane des ventes enregistrées (DVF, DGFiP), arrondie à l’euro. " +
-        "Sous " + SEUIL_VENTES + " ventes, une médiane ne décrit pas une commune : elle est alors signalée par son nombre de ventes.";
-    }
+    // Les prix de la fiche ne viennent plus du fichier collecté : ils sont
+    // relevés en direct à cet affichage (voir `chargerPrixVente`). En
+    // attendant la réponse, la fiche le dit au lieu de montrer un ancien
+    // chiffre comme s’il venait d’être lu.
+    prixAffiche = null;
+    prixEnCours = true;
+    panneau.querySelector("[data-couts-appartements]").textContent = "relevé en direct…";
+    panneau.querySelector("[data-couts-maisons]").textContent = "relevé en direct…";
+    panneau.querySelector("[data-couts-ventes]").textContent = "relevé en direct…";
+    panneau.querySelector("[data-couts-source]").textContent =
+      "Relevé des prix de vente en direct (API Données foncières du Cerema, DVF+)…";
     calculerSurface();
+    chargerPrixVente(commune.c).then(function (releve) {
+      if (!communeChoisie || communeChoisie.c !== commune.c) return;
+      afficherPrixVente(commune, releve);
+    });
     chargerCarburants().then(afficherCarburants);
     afficherRevenus(commune);
     if (reglages.cadrer !== false && commune.x != null && commune.y != null) {
@@ -746,13 +1015,31 @@
     return Number(element.value);
   }
 
+  function prixPourSurface() {
+    if (!prixAffiche) return null;
+    var types = [["appartements", prixAffiche.appartements], ["maisons", prixAffiche.maisons]];
+    for (var i = 0; i < types.length; i++) {
+      var bloc = types[i][1];
+      if (bloc && bloc.mediane !== null && bloc.mediane !== undefined &&
+          bloc.ventes >= SEUIL_VENTES) {
+        return { prix: bloc.mediane, type: types[i][0] };
+      }
+    }
+    return null;
+  }
+
   function calculerSurface() {
     if (!communeChoisie) return;
-    var prix = communeChoisie.pa || communeChoisie.pm;
-    if (!prix) {
+    if (prixEnCours) {
+      resultat.textContent = "Le prix de vente est relevé en direct : la surface se calculera sur la médiane relevée.";
+      return;
+    }
+    var choixPrix = prixPourSurface();
+    if (!choixPrix) {
       resultat.textContent = "Pas de prix publié ici : aucune surface ne peut être calculée sans inventer un prix.";
       return;
     }
+    var prix = choixPrix.prix;
     var mensualiteSaisie = nombreSaisi(mensualite);
     var tauxSaisi = nombreSaisi(taux);
     var dureeSaisie = nombreSaisi(duree);
@@ -782,7 +1069,7 @@
       ? mensualiteSaisie * nombreMois
       : mensualiteSaisie * (1 - Math.pow(1 + tauxMensuel, -nombreMois)) / tauxMensuel;
     var surface = Math.floor(capacite / prix);
-    var type = communeChoisie.pa ? "appartements" : "maisons";
+    var type = choixPrix.type;
     var surfaceTexte = surface > 0 ? "environ " + surface + " m²" : "moins de 1 m²";
     resultat.textContent =
       "Avec " + mensualiteSaisie.toLocaleString("fr-FR") + " € par mois pendant " +
@@ -1215,11 +1502,14 @@
   function etatDeLaCollecte() {
     return charger(DOSSIER + "_etat.json")
       .then(function (etat) {
+        dateCollecteSafe = etat.collecte;
         var couverture = etat.couverture || {};
         etatCollecte.textContent =
           "Collecte du " + etat.collecte + " : " + nombre(couverture.communes || 0) +
           " communes, dont " + nombre(couverture.communes_avec_prix || 0) +
-          " avec un prix de vente publié. Sources : DVF (DGFiP) et découpage administratif de l’État.";
+          " avec un prix de vente publié. Sources : DVF (DGFiP) et découpage administratif de l’État. " +
+          "Les points de la carte marquent cette collecte ; la fiche de chaque commune relève les prix " +
+          "en direct à l’affichage, et dit quand elle retombe sur cette collecte datée.";
       })
       .catch(function () {
         etatCollecte.textContent =

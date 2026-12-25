@@ -10,9 +10,9 @@
 
 | Mesure | Valeur |
 | --- | ---: |
-| Avancées consignées | 121 |
-| Période couverte | du 2026-10-20 au 2026-12-24 |
-| Contrôles exécutables cités | 140 |
+| Avancées consignées | 122 |
+| Période couverte | du 2026-10-20 au 2026-12-25 |
+| Contrôles exécutables cités | 141 |
 | Initiatives du portefeuille concernées | 17 |
 
 Ces nombres mesurent la traçabilité du registre, pas la valeur des avancées. Une entrée peut être parfaitement traçable et se révéler fausse plus tard : c'est le contrôle qui la contredira.
@@ -2992,6 +2992,32 @@ Initiatives liées : `cout-de-la-vie-et-carte`, `sources-fermees-et-registre-des
 **Suite.** Appliquer la même vigilance aux conteneurs défilants nommés existants (simulateur, tableaux d’audit) : vérifier, page par page, qu’aucun repère `region` ne partage le nom accessible de la section qui l’enveloppe — ou, à défaut, consigner l’exception avec sa raison.
 
 Initiatives liées : `documentation-rd-eva`, `optimisation-du-site`.
+
+### `prix-de-vente-releves-a-chaque-affichage` — Les prix de vente se relèvent à chaque affichage, et un panneau aux couleurs en dur devient invisible en thème sombre
+
+*Consignée le 2026-12-25.*
+
+**Constat.** La fiche communale affichait les médianes d’une collecte figée du 15 novembre 2026 comme si elles étaient le prix du moment, et le bloc de styles `.couts-*` écrivait ses panneaux en couleurs claires en dur pendant que les valeurs héritaient de `--ink` : en apparence sombre, le texte devenait presque blanc sur fond resté blanc. Les deux défauts étaient invisibles aux contrôles existants, qui vérifiaient les comptes de la collecte et les jetons du thème, jamais la rencontre entre les deux.
+
+**Ce que cela change.** À chaque affichage, la fiche relève l’API Données foncières du Cerema (DVF+ open data) par code INSEE et recalcule les médianes avec les gardes du collecteur, seuil de cinq ventes compris ; un relais du site (`api/prix-vente-live.py`, cache d’une heure) prend le relais pour les gros volumes, et la collecte datée ne sert plus que de repli nommé. DVF étant semestriel, le relevé donne les dernières ventes publiées, avec leurs dates extrêmes affichées. Le bloc `.couts-*` est recâblé sur les jetons du thème et les remplissages de la carte sont des voiles de `--blue` posés par la feuille : plus aucune couleur claire en dur ne peut rencontrer un texte de thème sombre.
+
+**Preuves dans le dépôt :**
+
+- `api/prix-vente-live.py`
+- `outils/test_prix_vente_live.py`
+- `assets/js/carte-vie-chere.js`
+- `assets/css/site.css`
+- `couts-vie-chere/contenu.txt`
+- `couts-vie-chere.html`
+- `docs/rd/prix-vente-direct-2026-12-25.md`
+
+**Contrôle qui la maintient :** `python3 outils/test_prix_vente_live.py && python3 outils/construire-page-couts.py --verifier && python3 outils/verifier-apparences.py && python3 outils/verifier-integration.py`
+
+**Limite — ce que cela ne prouve pas.** Aucun essai navigateur n’a été fait dans ce lot : le CORS du relevé direct depuis un navigateur et le rendu réel en apparence sombre restent à éprouver, et les bancs tournent sur des fixtures plutôt que sur la source réelle de bout en bout. Le relevé en direct ne rend pas DVF quotidien : la base reste une édition semestrielle de la DGFiP, et une médiane relevée peut différer de celle de la collecte parce que DVF+ compte une ligne par mutation là où le fichier brut compte par ligne de lot.
+
+**Suite.** Éprouver la fiche dans un navigateur réel, en clair et en sombre, puis relire les médianes relevées de Paris, Lyon et d’une commune rurale contre les fichiers DVF publiés ; si le CORS direct est refusé partout, documenter le relais comme le chemin nominal sur l’hébergement qui le sert.
+
+Initiatives liées : `cout-de-la-vie-et-carte`.
 
 ## 3. Ce que ce registre ne dit pas
 
