@@ -10,9 +10,9 @@
 
 | Mesure | Valeur |
 | --- | ---: |
-| Avancées consignées | 124 |
+| Avancées consignées | 125 |
 | Période couverte | du 2026-10-20 au 2026-12-25 |
-| Contrôles exécutables cités | 141 |
+| Contrôles exécutables cités | 142 |
 | Initiatives du portefeuille concernées | 17 |
 
 Ces nombres mesurent la traçabilité du registre, pas la valeur des avancées. Une entrée peut être parfaitement traçable et se révéler fausse plus tard : c'est le contrôle qui la contredira.
@@ -3037,6 +3037,30 @@ Initiatives liées : `coordination-de-tous-les-agents`.
 **Limite — ce que cela ne prouve pas.** Les lignes ont été transcrites depuis l’outil de lecture web de l’atelier puis recalculées en machine : une erreur de transcription reste possible, bornée aux lignes citées. Les médianes regroupées d’appartements de Paris et de Lyon n’ont pas été relues — la requête corrigée à vingt codes a été refusée deux fois par l’outil de lecture — et l’en-tête CORS de l’API depuis un navigateur reste non isolé.
 
 **Suite.** Relire les médianes regroupées d’appartements de Paris et de Lyon par le relais déployé sur son hébergeur ou par un essai navigateur qui pagine la requête corrigée ; vérifier que le volume regroupé de Paris emprunte le relais plutôt que le plafond du relevé direct.
+
+Initiatives liées : `cout-de-la-vie-et-carte`.
+
+### `medianes-regroupees-relevees-en-ci-code-par-code` — Les médianes regroupées se relèvent en CI, code par code — et Paris regroupé dépasse les plafonds du relais
+
+*Consignée le 2026-12-25.*
+
+**Constat.** La suite du lot du 25 décembre demandait les médianes regroupées d’appartements de Paris et de Lyon, que la requête corrigée à vingt codes joints n’avait pas livrées (refusée deux fois par l’outil de lecture) et que le volume de Paris semblait devoir refuser au relais. Le calcul du relais tourne maintenant en CI avec réseau : chaque code INSEE est interrogé séparément, les lignes sont réunies et le même `calculer` inchangé produit les médianes — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m². Trois obstacles d’accès sont prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, une liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, des pages de 500 lignes trop lentes pour le délai de 15 s du relais.
+
+**Ce que cela change.** Le lanceur `outils/relever-medianes-groupees.py` (banc de 4 cas) et le job `.github/workflows/releve-medianes.yml` relèvent Paris, Lyon et Marseille code par code par curl, pages de 200 lignes, et commitent le JSON daté du relevé sur la branche du lot ; le relais de production n’est pas modifié. Le rapport daté consigne les médianes, les volumes serveur et les trois constats d’accès. Le relevé tranche le périmètre de la fiche : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) et celui du direct navigateur (12 000 lignes), donc la fiche de Paris retombe sur la collecte datée ; Lyon (10 663 lignes au total) et Marseille (18 682) tiendraient les plafonds du relais si les listes de neuf et seize codes joints passent sur l’hébergement servi.
+
+**Preuves dans le dépôt :**
+
+- `outils/relever-medianes-groupees.py`
+- `outils/test_relever_medianes_groupees.py`
+- `.github/workflows/releve-medianes.yml`
+- `docs/rd/releve-medianes-groupees.json`
+- `docs/rd/releve-medianes-groupees-2026-12-25.md`
+
+**Contrôle qui la maintient :** `python3 outils/test_relever_medianes_groupees.py && python3 outils/test_prix_vente_live.py && python3 outils/verifier-workflows.py && python3 outils/verifier-relecture-contenus.py`
+
+**Limite — ce que cela ne prouve pas.** Le relevé est exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé. Le refus des longues listes de codes joints est prouvé depuis les runners (20 codes refusés, 1 et 5 acceptés) ; le seuil entre 5 et 20 codes n’est pas connu et le comportement du relais joint-codes sur l’hébergement servi reste à éprouver pour Lyon (9 codes) et Marseille (16). DVF est une édition semestrielle : fenêtre relevée du 2 janvier 2025 au 30 juin 2026, dernières ventes publiées et non prix du jour.
+
+**Suite.** Éprouver le relais déployé sur son hébergement servi (Lyon à neuf codes joints, Marseille à seize) ; pour Paris regroupé, décider en connaissance des 46 294 lignes serveur d’appartements entre un relais code par code aux plafonds relevés et une collecte datée assumée dans la fiche ; relancer le relevé à l’édition DVF suivante.
 
 Initiatives liées : `cout-de-la-vie-et-carte`.
 

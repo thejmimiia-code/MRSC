@@ -16923,3 +16923,207 @@ sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
 mesures = []
 constat = "Relecture du 25 décembre 2026 des médianes relevées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/relecture-mediane-carte-2026-12-25.md) : à Marboz, commune à code unique, le direct converge avec la collecte (maisons 1 808 €/m² des deux côtés, appartements 2 506 contre 2 462) ; le paramètre « code_insee » répété ne gardant que sa dernière valeur (75120 seul = 3 021, exactement la requête répétée sur vingt arrondissements, contre 3 494 par virgule), les codes sont joints par des virgules dans un seul paramètre, dans le script de la carte et dans le relais, et le banc exige désormais un seul paramètre « code_insee » dans la requête analysée ; extrait de source amendé d’un addendum daté, inventaire resynchronisé (674 unités), plan complet à 757 fichiers, mémoire régénérée (556 entrées). Correctif du même lot après le rouge du job graphismes en CI : l’essai d’habillage des commandes relit la couleur de fond jusqu’à stabilité au lieu d’attendre un délai fixe de 320 ms pendant la transition de 0,15 s."
 limite = "Les lignes lues ont été transcrites depuis l’outil de lecture web de l’atelier puis recalculées en machine : une erreur de transcription reste possible sur les lignes citées. Les médianes regroupées d’appartements de Paris et de Lyon n’ont pas été relues (la requête corrigée à vingt codes a été refusée deux fois par l’outil de lecture) et l’en-tête CORS de l’API depuis un navigateur reste non isolé. DVF reste une édition semestrielle : le relevé donne les dernières ventes publiées."
+
+[[edition]]
+chemin = ".github/workflows/releve-medianes.yml"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "(absente : unite nouvelle)"
+empreinte_apres = "a7645af88d45cf20fdb48e75e45a8ae7795c60796b48b9a71b9da8b3863e23ef"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."
+
+[[edition]]
+chemin = "docs/rd/avancees.md"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "8c22fe4a5db9429dc641f5206f0459da1aa90a64dd391366e71d61c53e60a40d"
+empreinte_apres = "b4252513018339ee98ead1894564bbb7f233ed8b141113de35ae5f641881d55b"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."
+
+[[edition]]
+chemin = "docs/rd/avancees.toml"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "5f82f1d6feb9c4bcb0548d5b01cf443e3a906af947feafa3f562ba1110437e49"
+empreinte_apres = "1c82d2e832dc21bd484635af73f5a1d261e7d1d5a9e01584e69473e2c641d785"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."
+
+[[edition]]
+chemin = "docs/rd/eva/graphe.dot"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "e5269f796ead8fcd541d9e8c3961ade2aa672f88550c638e63fbe82dcf731358"
+empreinte_apres = "73813000fe76b6eb7c388ed0100879f452740313397fd78355a54895d603b5ce"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."
+
+[[edition]]
+chemin = "docs/rd/eva/memoire.json"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "f5dbe0454030179fe8828ac4e1f63f1d07571b9426807ddf6b149f04f3df2f59"
+empreinte_apres = "e081fb66e462b3702c2caf336b47a97ba09716a46e2e89c062e9b4b116a73a5e"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."
+
+[[edition]]
+chemin = "docs/rd/eva/plan.md"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "1848bfcbb2908e48308e9bb56105db6b5723af4f403f65af85dc250c04ec1620"
+empreinte_apres = "964ef109a601d4ec137635241f0fb1b0c614965fb11269ba6d83b10b0a4636cb"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."
+
+[[edition]]
+chemin = "docs/rd/inventaire-controles.md"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "526df1243a16bdb28cb7a7e09a2ec171a9c2913e478313577427dd38a86606bc"
+empreinte_apres = "2c0f6f233a738df651934c3bf8638b53570f03c6e1ede239732897a720b0f603"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."
+
+[[edition]]
+chemin = "docs/rd/journal.md"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "8043327c121359cca0328cced67189335194334025481630c66457a747d3fde0"
+empreinte_apres = "95103d7e0d159b213a190938d45e7c0fa2218512e3b2078382d18eb42df103fe"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."
+
+[[edition]]
+chemin = "docs/rd/plan-projet-complet-2026-11-11.md"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "d73b6e228057c991ee09533a03c7d3fb6db408e834db763a25405842f519bad9"
+empreinte_apres = "7b897fdf42d6f79ade0be98ad0c9d18d1f37252744f66bf9ac17323a8ecedba2"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."
+
+[[edition]]
+chemin = "docs/rd/plan-projet-complet-2026-11-11.toml"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "f6b660fd4f36d5f01678c6ca8d094799045021e32d43e80298050150c1212681"
+empreinte_apres = "ab54025a27bfb98b26a518afb628aca8bc0a9542e917de2cfae53450aee2fe6c"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."
+
+[[edition]]
+chemin = "docs/rd/portefeuille.toml"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "2bbcbb765a07584b8cb0c14701a051368d6cbf2dfac240782d03489e33bfdce4"
+empreinte_apres = "c5a94ad33cf682629e12475070525c25ba419d556aa0f410ab637cb47196fac8"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."
+
+[[edition]]
+chemin = "docs/rd/releve-medianes-groupees-2026-12-25.md"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "(absente : unite nouvelle)"
+empreinte_apres = "a870daceb5096066093d33da0e56309093286ee60697debaa3a54c91b5cfe845"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."
+
+[[edition]]
+chemin = "docs/rd/releve-medianes-groupees.json"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "(absente : unite nouvelle)"
+empreinte_apres = "2483af4cac142b681a433c45331dc4b8a2d614b7586cb9f1ac401901a9736978"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."
+
+[[edition]]
+chemin = "eva.html"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "da11f2c168c00179fe1b62d82ed379f84d03284e6fa80a9a7927dd44ec1ba6d5"
+empreinte_apres = "a16afe58b8adacd5bdd69a9bcd64abcc6c39620cb32ccb6dfcf3ef1ed6f651c7"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."
+
+[[edition]]
+chemin = "outils/relever-medianes-groupees.py"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "(absente : unite nouvelle)"
+empreinte_apres = "2e935a317c27aaefd8378b94a6a792bc7bc0e69eb9814079dfdc528e99275d8e"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."
+
+[[edition]]
+chemin = "outils/test_relever_medianes_groupees.py"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "(absente : unite nouvelle)"
+empreinte_apres = "44c3d5584f49ea45f3246be1adf1456f8f8404e9ae50313e9464d9190cf4ba7b"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."
+
+[[edition]]
+chemin = "outils/verifier-relecture-contenus.py"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "d5f0dc9077346241bc10f5e5f4c3616167f4316010a63cf753f6da0171ea06f8"
+empreinte_apres = "e62bb5da0e682625ae0a4d1dcbd677b09aa7fc6fe42de63afe79fff78c3dcf53"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."

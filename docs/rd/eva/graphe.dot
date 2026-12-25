@@ -7,6 +7,7 @@ digraph memoire {
   ".github/workflows/deploy-pages.yml" [shape=plaintext, label=".github/workflows/deploy-pages.yml"];
   ".github/workflows/maj-simulateur.yml" [shape=plaintext, label=".github/workflows/maj-simulateur.yml"];
   ".github/workflows/relecture-contenus.yml" [shape=plaintext, label=".github/workflows/relecture-contenus.yml"];
+  ".github/workflows/releve-medianes.yml" [shape=plaintext, label=".github/workflows/releve-medianes.yml"];
   ".github/workflows/verification.yml" [shape=plaintext, label=".github/workflows/verification.yml"];
   "AGENTS.md" [shape=plaintext, label="AGENTS.md"];
   "api/prix-vente-live.py" [shape=plaintext, label="api/prix-vente-live.py"];
@@ -66,6 +67,7 @@ digraph memoire {
   "avancee:la-presentation-de-lassociation-devient-un-parcours" [shape=note, label="avancee:la-presentation-de-lassociation-devient-un-parcours"];
   "avancee:la-relecture-de-contenu-est-une-etape-executable-pas-une-lecture-a-faire-valider" [shape=note, label="avancee:la-relecture-de-contenu-est-une-etape-executable-pas-une-lecture-a-faire-valider"];
   "avancee:le-reseau-se-teste-sur-la-boucle-locale" [shape=note, label="avancee:le-reseau-se-teste-sur-la-boucle-locale"];
+  "avancee:medianes-regroupees-relevees-en-ci-code-par-code" [shape=note, label="avancee:medianes-regroupees-relevees-en-ci-code-par-code"];
   "avancee:memoire-a-trois-horizons" [shape=note, label="avancee:memoire-a-trois-horizons"];
   "avancee:memoire-index-regenerer-en-dernier" [shape=note, label="avancee:memoire-index-regenerer-en-dernier"];
   "avancee:mesure-servie-reverifiee" [shape=note, label="avancee:mesure-servie-reverifiee"];
@@ -217,6 +219,7 @@ digraph memoire {
   "docs/rd/releve-affichages-2026-11-06.json" [shape=plaintext, label="docs/rd/releve-affichages-2026-11-06.json"];
   "docs/rd/releve-affichages-2026-11-06.md" [shape=plaintext, label="docs/rd/releve-affichages-2026-11-06.md"];
   "docs/rd/releve-apparences-2026-11-07.md" [shape=plaintext, label="docs/rd/releve-apparences-2026-11-07.md"];
+  "docs/rd/releve-medianes-groupees.json" [shape=plaintext, label="docs/rd/releve-medianes-groupees.json"];
   "docs/rd/sources-complement-2026-11-11.md" [shape=plaintext, label="docs/rd/sources-complement-2026-11-11.md"];
   "docs/rd/sources-complement-2026-11-11.toml" [shape=plaintext, label="docs/rd/sources-complement-2026-11-11.toml"];
   "docs/rd/sources-ign-2026-11-11.md" [shape=plaintext, label="docs/rd/sources-ign-2026-11-11.md"];
@@ -274,6 +277,7 @@ digraph memoire {
   "outils/planches-rd.py" [shape=plaintext, label="outils/planches-rd.py"];
   "outils/rapporter-mesure-grilles.py" [shape=plaintext, label="outils/rapporter-mesure-grilles.py"];
   "outils/relecture-agent-prototypes.py" [shape=plaintext, label="outils/relecture-agent-prototypes.py"];
+  "outils/relever-medianes-groupees.py" [shape=plaintext, label="outils/relever-medianes-groupees.py"];
   "outils/test-cache-css-ia.cjs" [shape=plaintext, label="outils/test-cache-css-ia.cjs"];
   "outils/test-experience.cjs" [shape=plaintext, label="outils/test-experience.cjs"];
   "outils/test_arbre_accessibilite.py" [shape=plaintext, label="outils/test_arbre_accessibilite.py"];
@@ -315,6 +319,7 @@ digraph memoire {
   "outils/test_placement_panneau.mjs" [shape=plaintext, label="outils/test_placement_panneau.mjs"];
   "outils/test_prix_vente_live.py" [shape=plaintext, label="outils/test_prix_vente_live.py"];
   "outils/test_rapporter_mesure_grilles.py" [shape=plaintext, label="outils/test_rapporter_mesure_grilles.py"];
+  "outils/test_relever_medianes_groupees.py" [shape=plaintext, label="outils/test_relever_medianes_groupees.py"];
   "outils/test_reproductibilite_artefacts.py" [shape=plaintext, label="outils/test_reproductibilite_artefacts.py"];
   "outils/test_sources_refusees.py" [shape=plaintext, label="outils/test_sources_refusees.py"];
   "outils/test_test_cache_css_ia.mjs" [shape=plaintext, label="outils/test_test_cache_css_ia.mjs"];
@@ -549,6 +554,10 @@ digraph memoire {
   "avancee:le-reseau-se-teste-sur-la-boucle-locale" -> "outils/test_verifier_source_distante.py" [label="prouvée par"];
   "avancee:le-reseau-se-teste-sur-la-boucle-locale" -> "outils/verifier-integration.py" [label="prouvée par"];
   "avancee:le-reseau-se-teste-sur-la-boucle-locale" -> "outils/verifier-source-distante.py" [label="prouvée par"];
+  "avancee:medianes-regroupees-relevees-en-ci-code-par-code" -> ".github/workflows/releve-medianes.yml" [label="prouvée par"];
+  "avancee:medianes-regroupees-relevees-en-ci-code-par-code" -> "docs/rd/releve-medianes-groupees.json" [label="prouvée par"];
+  "avancee:medianes-regroupees-relevees-en-ci-code-par-code" -> "outils/relever-medianes-groupees.py" [label="prouvée par"];
+  "avancee:medianes-regroupees-relevees-en-ci-code-par-code" -> "outils/test_relever_medianes_groupees.py" [label="prouvée par"];
   "avancee:memoire-a-trois-horizons" -> "docs/rd/eva/graphe.md" [label="prouvée par"];
   "avancee:memoire-a-trois-horizons" -> "docs/rd/eva/memoire.json" [label="prouvée par"];
   "avancee:memoire-a-trois-horizons" -> "outils/memoire-eva.py" [label="prouvée par"];
@@ -955,6 +964,7 @@ digraph memoire {
   "branche:cout-de-la-vie-et-carte" -> "avancee:chercher-une-ville-et-zoomer-jusqu-a-elle" [label="a produit"];
   "branche:cout-de-la-vie-et-carte" -> "avancee:cinquante-deux-agglomerations-un-code-ecarte" [label="a produit"];
   "branche:cout-de-la-vie-et-carte" -> "avancee:code-insee-repete-ne-gardait-que-le-dernier-arrondissement" [label="a produit"];
+  "branche:cout-de-la-vie-et-carte" -> "avancee:medianes-regroupees-relevees-en-ci-code-par-code" [label="a produit"];
   "branche:cout-de-la-vie-et-carte" -> "avancee:prix-de-vente-releves-a-chaque-affichage" [label="a produit"];
   "branche:cout-de-la-vie-et-carte" -> "avancee:une-absence-de-donnee-doit-dire-pourquoi" [label="a produit"];
   "branche:cout-de-la-vie-et-carte" -> "avancee:une-maille-qu-on-ne-peut-pas-tenir-ne-se-simule-pas" [label="a produit"];
