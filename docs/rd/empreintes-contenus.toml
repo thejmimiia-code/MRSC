@@ -2770,7 +2770,7 @@ date_derniere_relecture = 2026-11-14
 
 [[unite]]
 chemin = "docs/rd/eva/memoire.json"
-empreinte = "e41da7f0f547d01c8c15ad818a583bbf5eb8ee611137b7969816ed7c612f000c"
+empreinte = "daaadd0ba080565a00ec840dbdcc33b704ccdb98b62ec2eed3b213ff87b3d965"
 etat = "relu-par-agent"
 apostrophes = 0
 date_derniere_relecture = 2026-12-25
@@ -2919,17 +2919,17 @@ date_derniere_relecture = 2026-12-24
 
 [[unite]]
 chemin = "docs/rd/plan-projet-complet-2026-11-11.md"
-empreinte = "551c0ad7d9e3a8a2da5fb829da3b5f2598171f0a72582ad8342dcc5c63d8379c"
+empreinte = "ee5f1d007dfd3c481b28e2b3fee90ed9d3950fe990aa23653198a298de4bd5eb"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-12-24
+date_derniere_relecture = 2026-12-25
 
 [[unite]]
 chemin = "docs/rd/plan-projet-complet-2026-11-11.toml"
-empreinte = "1b1efcbb901866a5b3a01140134ac416bfe3980cfa1b36e50c3ee835633a4661"
+empreinte = "aa8cf746bb957ed3303db9cf921bb4cfec9c23096c1966cb98da1c8a098c3032"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-12-24
+date_derniere_relecture = 2026-12-25
 
 [[unite]]
 chemin = "docs/rd/plan-site-complet-2026-11-11.md"
@@ -3495,7 +3495,7 @@ urls = ["https://thejmimiia-code.github.io/MRSC/documents.html", "https://www.jo
 
 [[unite]]
 chemin = "eva.html"
-empreinte = "244b9ea0885d2f595753f958c864f0ac3ef076fc46bcc390ab40caf38d6a1009"
+empreinte = "12145a93bb8ed266b38c51a8b6b4351b856e7cde959e39332bed509f91ebe048"
 etat = "relu-par-agent"
 apostrophes = 0
 date_derniere_relecture = 2026-12-25
