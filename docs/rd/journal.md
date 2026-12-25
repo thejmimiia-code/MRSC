@@ -2,6 +2,15 @@
 
 Ce journal conserve les décisions structurantes et les relais utiles, pas le détail de chaque commit. Utiliser le [gabarit d'initiative](gabarit-initiative.md) pour une décision nouvelle et le [portefeuille vivant](portefeuille.toml) pour son état courant. Une entrée doit rester datée, reliée à un identifiant d'initiative, préciser les preuves, la décision, les contrôles réellement exécutés et la suite. Ne pas y mettre de données personnelles ni recopier les réponses de personnes apprenantes.
 
+## 2026-12-25 — Les actions de la CI montent de version ; un robot peut proposer, la relecture signe ici
+
+- **Initiative :** `coordination-de-tous-les-agents`.
+- **Signal :** cinq propositions dependabot dormaient en rouge : #203 (`setup-python` v7.1.0), #204 (`upload-artifact` v7.0.2), #285 (`cache` v6.1.0), #322 (`setup-node` v7.2.0), #323 (`upload-pages-artifact` v5.0.1). Toutes échouaient à la même étape — « Vérifier la relecture par agent et ses sources primaires » — non parce que les versions sont mauvaises, mais parce qu’une édition de workflow sans signature de relecture est refusée par la sentinelle, et qu’un robot de dépendances ne peut pas signer.
+- **Ce qui change :** les cinq montées de version sont appliquées dans ce lot, empreintes SHA complètes relevées sur les commits des dépôts amont des actions : 8 occurrences de `setup-python`, 2 de `setup-node`, 1 de `cache`, 1 de `upload-artifact`, 1 de `upload-pages-artifact`, dans 8 fichiers. Les usages sont inchangés : `setup-node` continue de préparer Node 22, le cache du navigateur de mesure garde sa clé, l’artefact `mesures-graphismes` garde ses 14 jours, l’artefact Pages garde son chemin `_site`. Les cinq propositions sont ensuite fermées comme supplantées par ce lot.
+- **Contrôles exécutés :** `verifier-workflows.py` (8 fichiers conformes), `verifier-rd-continue.py`, `relire-contenus.py` après signature des 8 workflows, `memoire-eva.py --verifier`, `git diff --check`, plus la porte complète en CI sur la proposition de fusion — seule à pouvoir éprouver les montées majeures sur des runners réels.
+- **Limites :** en local, aucun runner GitHub n’est disponible : `verifier-workflows.py` juge la structure YAML, pas le comportement des actions montées. Les annotations de déprécation Node.js 20 vues dans les jobs précédents visaient les anciennes versions forcées sous Node.js 24 ; si un job retombe en rouge après la fusion, l’annotation nommera l’étape, et le retour arrière est un simple diff d’empreintes.
+- **Suite :** fermer les cinq propositions dependabot supplantées ; à chaque nouvelle proposition du robot sur les workflows, refaire la montée ici avec sa signature plutôt que fusionner la proposition telle quelle.
+
 ## 2026-12-25 — La fiche communale relève ses prix de vente en direct, et ses chiffres redeviennent lisibles en apparence sombre
 
 - **Initiative :** `cout-de-la-vie-et-carte`.

@@ -6,6 +6,7 @@ digraph memoire {
   edge [fontsize=8, color="#8899aa"];
   ".github/workflows/deploy-pages.yml" [shape=plaintext, label=".github/workflows/deploy-pages.yml"];
   ".github/workflows/maj-simulateur.yml" [shape=plaintext, label=".github/workflows/maj-simulateur.yml"];
+  ".github/workflows/relecture-contenus.yml" [shape=plaintext, label=".github/workflows/relecture-contenus.yml"];
   ".github/workflows/verification.yml" [shape=plaintext, label=".github/workflows/verification.yml"];
   "AGENTS.md" [shape=plaintext, label="AGENTS.md"];
   "api/prix-vente-live.py" [shape=plaintext, label="api/prix-vente-live.py"];
@@ -21,6 +22,7 @@ digraph memoire {
   "assets/js/site.js" [shape=plaintext, label="assets/js/site.js"];
   "avancee:accessibilite-modules-originaux-2026-11-12" [shape=note, label="avancee:accessibilite-modules-originaux-2026-11-12"];
   "avancee:accueil-d-apres-les-statuts-2026-11-11" [shape=note, label="avancee:accueil-d-apres-les-statuts-2026-11-11"];
+  "avancee:actions-ci-montees-en-version-et-signees" [shape=note, label="avancee:actions-ci-montees-en-version-et-signees"];
   "avancee:arbre-accessibilite-2026-11-13" [shape=note, label="avancee:arbre-accessibilite-2026-11-13"];
   "avancee:attente-navigateur-nommee" [shape=note, label="avancee:attente-navigateur-nommee"];
   "avancee:aucune-grille-a-pistes-egales-ne-depend-plus-d-une-largeur-d-ecran" [shape=note, label="avancee:aucune-grille-a-pistes-egales-ne-depend-plus-d-une-largeur-d-ecran"];
@@ -371,6 +373,10 @@ digraph memoire {
   "avancee:accueil-d-apres-les-statuts-2026-11-11" -> "docs/rd/statuts-matrice-tracabilite.toml" [label="prouvée par"];
   "avancee:accueil-d-apres-les-statuts-2026-11-11" -> "docs/rd/statuts-revue-juridique.md" [label="prouvée par"];
   "avancee:accueil-d-apres-les-statuts-2026-11-11" -> "index.html" [label="prouvée par"];
+  "avancee:actions-ci-montees-en-version-et-signees" -> ".github/workflows/deploy-pages.yml" [label="prouvée par"];
+  "avancee:actions-ci-montees-en-version-et-signees" -> ".github/workflows/relecture-contenus.yml" [label="prouvée par"];
+  "avancee:actions-ci-montees-en-version-et-signees" -> ".github/workflows/verification.yml" [label="prouvée par"];
+  "avancee:actions-ci-montees-en-version-et-signees" -> "docs/rd/journal.md" [label="prouvée par"];
   "avancee:arbre-accessibilite-2026-11-13" -> "docs/rd/arbre-accessibilite-2026-11-13.md" [label="prouvée par"];
   "avancee:arbre-accessibilite-2026-11-13" -> "outils/arbre-accessibilite.py" [label="prouvée par"];
   "avancee:arbre-accessibilite-2026-11-13" -> "outils/mesurer-arbre-accessibilite.cjs" [label="prouvée par"];
@@ -910,6 +916,7 @@ digraph memoire {
   "branche:confronter-une-affirmation-a-sa-source" -> "avancee:sources-ign-2026-11-11" [label="a produit"];
   "branche:confronter-une-affirmation-a-sa-source" -> "phase:verite-et-refus" [label="servie par"];
   "branche:coordination-de-tous-les-agents" -> "avancee:accueil-d-apres-les-statuts-2026-11-11" [label="a produit"];
+  "branche:coordination-de-tous-les-agents" -> "avancee:actions-ci-montees-en-version-et-signees" [label="a produit"];
   "branche:coordination-de-tous-les-agents" -> "avancee:aucune-grille-a-pistes-egales-ne-depend-plus-d-une-largeur-d-ecran" [label="a produit"];
   "branche:coordination-de-tous-les-agents" -> "avancee:la-memoire-du-projet-a-son-banc" [label="a produit"];
   "branche:coordination-de-tous-les-agents" -> "avancee:la-premiere-grille-a-pistes-inegales-quitte-son-palier" [label="a produit"];

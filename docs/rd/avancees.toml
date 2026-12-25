@@ -1850,3 +1850,20 @@ controle = "python3 outils/test_prix_vente_live.py && python3 outils/construire-
 limite = "Aucun essai navigateur n’a été fait dans ce lot : le CORS du relevé direct depuis un navigateur et le rendu réel en apparence sombre restent à éprouver, et les bancs tournent sur des fixtures plutôt que sur la source réelle de bout en bout. Le relevé en direct ne rend pas DVF quotidien : la base reste une édition semestrielle de la DGFiP, et une médiane relevée peut différer de celle de la collecte parce que DVF+ compte une ligne par mutation là où le fichier brut compte par ligne de lot."
 suite = "Éprouver la fiche dans un navigateur réel, en clair et en sombre, puis relire les médianes relevées de Paris, Lyon et d’une commune rurale contre les fichiers DVF publiés ; si le CORS direct est refusé partout, documenter le relais comme le chemin nominal sur l’hébergement qui le sert."
 initiatives = ["cout-de-la-vie-et-carte"]
+
+[[avancee]]
+id = "actions-ci-montees-en-version-et-signees"
+date = 2026-12-25
+titre = "Un robot peut proposer une version d’action ; seule la relecture signée peut l’appliquer"
+constat = "Cinq propositions dependabot (`setup-python`, `upload-artifact`, `cache`, `setup-node`, `upload-pages-artifact`) restaient rouges à la même étape : la sentinelle de relecture refuse toute édition de workflow non signée, et un robot de dépendances ne consigne aucune relecture. Les versions proposées n’étaient pas en cause — les jobs arrivaient jusqu’à l’étape de relecture avant d’échouer."
+changement = "Les cinq montées de version sont appliquées avec leurs empreintes SHA complètes relevées sur les dépôts amont : `setup-python` v7.1.0 (8 workflows), `setup-node` v7.2.0, `cache` v6.1.0, `upload-artifact` v7.0.2 et `upload-pages-artifact` v5.0.1, soit 13 occurrences dans 8 fichiers, usages inchangés. Les workflows sont signés en mesure-interne : ce qu’un robot propose, la porte l’exige relu avant application. Les cinq propositions supplantées sont fermées en citant ce lot."
+preuves = [
+  ".github/workflows/verification.yml",
+  ".github/workflows/deploy-pages.yml",
+  ".github/workflows/relecture-contenus.yml",
+  "docs/rd/journal.md",
+]
+controle = "python3 outils/verifier-workflows.py && python3 outils/verifier-rd-continue.py"
+limite = "En local, `verifier-workflows.py` juge la structure des fichiers, pas le comportement des actions montées de version : seules la CI sur des runners réels et la publication qui suit la fusion éprouvent `setup-node` v7, `cache` v6 et `upload-artifact` v7. Un retour arrière, le cas échéant, est un diff de treize empreintes."
+suite = "À chaque nouvelle proposition dependabot sur les workflows, appliquer la montée ici avec sa signature de relecture plutôt que fusionner la proposition du robot ; fermer la proposition supplantée en citant le lot qui l’a remplacée."
+initiatives = ["coordination-de-tous-les-agents"]
