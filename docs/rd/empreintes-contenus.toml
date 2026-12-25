@@ -555,7 +555,7 @@ date_reference = 2026-11-09
 
 [[unite]]
 chemin = "api/prix-vente-live.py"
-empreinte = "69acdaebab0726ad3767227957e1a540b6305293da97bb4f4b6f955f2430dbb2"
+empreinte = "2cf213028ce11e4bd4d9574ce6c356fe1f0655fa514a24b5be3ed736d4a9d315"
 etat = "relu-par-agent"
 apostrophes = 0
 date_derniere_relecture = 2026-12-25
@@ -2316,7 +2316,7 @@ date_reference = 2026-11-09
 
 [[unite]]
 chemin = "assets/js/carte-vie-chere.js"
-empreinte = "f3436c853a3db672e7d2b63fb6ec4664b0c289ee61f2fa0f10df18d58198c48c"
+empreinte = "085dcaeeb6d1790a3a3cbaa6025b238775061773624e768ab4ca4a5e65a8f0e2"
 etat = "relu-par-agent"
 apostrophes = 0
 date_derniere_relecture = 2026-12-25
@@ -2660,14 +2660,14 @@ date_reference = 2026-11-09
 
 [[unite]]
 chemin = "docs/rd/avancees.md"
-empreinte = "5920fa801ced98547d8ea068fbdc8da7b09e6d4ba06b936b6c4fc6a4d5fe14d9"
+empreinte = "8c22fe4a5db9429dc641f5206f0459da1aa90a64dd391366e71d61c53e60a40d"
 etat = "relu-par-agent"
 apostrophes = 1227
 date_derniere_relecture = 2026-12-25
 
 [[unite]]
 chemin = "docs/rd/avancees.toml"
-empreinte = "9dc9f738bb7d51620c7b014e11aeecbd1bfc9befaf4430cb2ec7cd76e1327b16"
+empreinte = "5f82f1d6feb9c4bcb0548d5b01cf443e3a906af947feafa3f562ba1110437e49"
 etat = "relu-par-agent"
 apostrophes = 0
 date_derniere_relecture = 2026-12-25
@@ -2756,7 +2756,7 @@ urls = ["https://thejmimiia-code.github.io/MRSC/", "https://github.com/thejmimii
 
 [[unite]]
 chemin = "docs/rd/eva/graphe.dot"
-empreinte = "6bed59c41269e8eaa68cf102cf2befaebd893b6e5ba7ef19904bb3c324a77b03"
+empreinte = "e5269f796ead8fcd541d9e8c3961ade2aa672f88550c638e63fbe82dcf731358"
 etat = "relu-par-agent"
 apostrophes = 0
 date_derniere_relecture = 2026-12-25
@@ -2770,7 +2770,7 @@ date_derniere_relecture = 2026-11-14
 
 [[unite]]
 chemin = "docs/rd/eva/memoire.json"
-empreinte = "7c685ee6c694c8fff048ee4008c48a303aa2dbdc9ff676589bd567e9f617c467"
+empreinte = "f5dbe0454030179fe8828ac4e1f63f1d07571b9426807ddf6b149f04f3df2f59"
 etat = "relu-par-agent"
 apostrophes = 0
 date_derniere_relecture = 2026-12-25
@@ -2778,7 +2778,7 @@ urls = ["https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr
 
 [[unite]]
 chemin = "docs/rd/eva/plan.md"
-empreinte = "af302c50e1fb722b5bbc2b6108f6e08fe8a75c007715a64f2331987780ae762a"
+empreinte = "1848bfcbb2908e48308e9bb56105db6b5723af4f403f65af85dc250c04ec1620"
 etat = "relu-par-agent"
 apostrophes = 72
 date_derniere_relecture = 2026-12-25
@@ -2853,7 +2853,7 @@ urls = ["https://www.insee.fr/fr/statistiques/8739245", "https://doi.org/10.1177
 
 [[unite]]
 chemin = "docs/rd/inventaire-controles.md"
-empreinte = "5f02b95535803346c06192637fb0cef91856145951449cb3b6ce01dc41aa9a11"
+empreinte = "526df1243a16bdb28cb7a7e09a2ec171a9c2913e478313577427dd38a86606bc"
 etat = "relu-par-agent"
 apostrophes = 0
 date_derniere_relecture = 2026-12-25
@@ -2867,7 +2867,7 @@ date_reference = 2026-11-09
 
 [[unite]]
 chemin = "docs/rd/journal.md"
-empreinte = "27e60904fe7c56808aef1fb66a90fefe1700ce749198f185b8b9362f16524b83"
+empreinte = "8043327c121359cca0328cced67189335194334025481630c66457a747d3fde0"
 etat = "relu-par-agent"
 apostrophes = 2365
 date_derniere_relecture = 2026-12-25
@@ -2919,14 +2919,14 @@ date_derniere_relecture = 2026-12-24
 
 [[unite]]
 chemin = "docs/rd/plan-projet-complet-2026-11-11.md"
-empreinte = "ee5f1d007dfd3c481b28e2b3fee90ed9d3950fe990aa23653198a298de4bd5eb"
+empreinte = "d73b6e228057c991ee09533a03c7d3fb6db408e834db763a25405842f519bad9"
 etat = "relu-par-agent"
 apostrophes = 0
 date_derniere_relecture = 2026-12-25
 
 [[unite]]
 chemin = "docs/rd/plan-projet-complet-2026-11-11.toml"
-empreinte = "aa8cf746bb957ed3303db9cf921bb4cfec9c23096c1966cb98da1c8a098c3032"
+empreinte = "f6b660fd4f36d5f01678c6ca8d094799045021e32d43e80298050150c1212681"
 etat = "relu-par-agent"
 apostrophes = 0
 date_derniere_relecture = 2026-12-25
@@ -3086,6 +3086,14 @@ etat = "reference-initiale"
 apostrophes = 0
 date_reference = 2026-11-12
 urls = ["https://www.service-public.gouv.fr/particuliers/vosdroits/F34800", "https://www.service-public.gouv.fr/particuliers/vosdroits/N31138", "https://www.service-public.gouv.fr/particuliers/vosdroits/F31324", "https://www.service-public.gouv.fr/particuliers/vosdroits/R17674", "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/page/deposer-plainte-cybermalveillance", "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/hameconnage-phishing", "https://www.signal-spam.fr/", "https://www.33700.fr/"]
+
+[[unite]]
+chemin = "docs/rd/relecture-mediane-carte-2026-12-25.md"
+empreinte = "3b015ca5388f2875983854abf6e0b50bedf0de536ec28e9e4f9f571bdd31cbd6"
+etat = "relu-par-agent"
+apostrophes = 0
+date_derniere_relecture = 2026-12-25
+urls = ["https://apidf.cerema.dev/dvf_opendata/mutations/"]
 
 [[unite]]
 chemin = "docs/rd/releve-affichages-2026-11-06.json"
@@ -3495,7 +3503,7 @@ urls = ["https://thejmimiia-code.github.io/MRSC/documents.html", "https://www.jo
 
 [[unite]]
 chemin = "eva.html"
-empreinte = "3b6e10d5f501f5e874cb778b9647805cffc39d07c63f4b947cd5958b35e38112"
+empreinte = "da11f2c168c00179fe1b62d82ed379f84d03284e6fa80a9a7927dd44ec1ba6d5"
 etat = "relu-par-agent"
 apostrophes = 0
 date_derniere_relecture = 2026-12-25
@@ -3914,7 +3922,7 @@ date_reference = 2026-11-09
 
 [[unite]]
 chemin = "outils/test-experience.cjs"
-empreinte = "89daae3f0eb7ee67d6b29acfe484413dad5af624c1cea2eb44a74a67e23d5395"
+empreinte = "e9b53efca9a5c8e29be078af1cef353a1840d64957ae5c584246fd80ef40f20c"
 etat = "relu-par-agent"
 apostrophes = 0
 date_derniere_relecture = 2026-12-25
@@ -4276,7 +4284,7 @@ date_reference = 2026-11-09
 
 [[unite]]
 chemin = "outils/test_prix_vente_live.py"
-empreinte = "235d14559cf8be065950baba2b04dec145542a5f44a6d32c259c306ec97753de"
+empreinte = "d197c2a5543cbf118ac93c309859285bf1a6a6fa18353e5f75e7f7e2c7b024a0"
 etat = "relu-par-agent"
 apostrophes = 0
 date_derniere_relecture = 2026-12-25
@@ -4623,7 +4631,7 @@ urls = ["https://github.com/thejmimiia-code/MRSC/blob/main/docs/rd/protocole-ess
 
 [[unite]]
 chemin = "outils/verifier-relecture-contenus.py"
-empreinte = "09d29712ce3786197d0fe0213490374579d85b7f5336c769663e456646ce1eff"
+empreinte = "d5f0dc9077346241bc10f5e5f4c3616167f4316010a63cf753f6da0171ea06f8"
 etat = "relu-par-agent"
 apostrophes = 0
 date_derniere_relecture = 2026-12-25

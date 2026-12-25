@@ -16695,3 +16695,231 @@ sources = []
 mesures = ["outils/verifier-workflows.py", "outils/verifier-rd-continue.py", "outils/relire-contenus.py", "outils/memoire-eva.py"]
 constat = "Lot du 25 décembre 2026 : les cinq montées de version dependabot sont appliquées avec leurs empreintes SHA complètes relevées sur les dépôts amont des actions — setup-python v7.1.0, setup-node v7.2.0, cache v6.1.0, upload-artifact v7.0.2, upload-pages-artifact v5.0.1 — 13 occurrences dans les 8 fichiers de workflows, usages inchangés ; journal et 123e avancée consignés, mémoire ÉVA régénérée (553 entrées) et chiffres publiés resynchronisés."
 limite = "En local, verifier-workflows.py juge la structure YAML des fichiers, pas le comportement des actions montées de version sur les runners GitHub : seules la CI de la proposition de fusion et la publication après fusion éprouvent setup-node v7, cache v6 et upload-artifact v7 en conditions réelles. Aucun autre fait externe n’est affirmé par ce lot."
+
+[[edition]]
+chemin = "api/prix-vente-live.py"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "69acdaebab0726ad3767227957e1a540b6305293da97bb4f4b6f955f2430dbb2"
+empreinte_apres = "2cf213028ce11e4bd4d9574ce6c356fe1f0655fa514a24b5be3ed736d4a9d315"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 des médianes relevées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/relecture-mediane-carte-2026-12-25.md) : à Marboz, commune à code unique, le direct converge avec la collecte (maisons 1 808 €/m² des deux côtés, appartements 2 506 contre 2 462) ; le paramètre « code_insee » répété ne gardant que sa dernière valeur (75120 seul = 3 021, exactement la requête répétée sur vingt arrondissements, contre 3 494 par virgule), les codes sont joints par des virgules dans un seul paramètre, dans le script de la carte et dans le relais, et le banc exige désormais un seul paramètre « code_insee » dans la requête analysée ; extrait de source amendé d’un addendum daté, inventaire resynchronisé (674 unités), plan complet à 757 fichiers, mémoire régénérée (556 entrées)."
+limite = "Les lignes lues ont été transcrites depuis l’outil de lecture web de l’atelier puis recalculées en machine : une erreur de transcription reste possible sur les lignes citées. Les médianes regroupées d’appartements de Paris et de Lyon n’ont pas été relues (la requête corrigée à vingt codes a été refusée deux fois par l’outil de lecture) et l’en-tête CORS de l’API depuis un navigateur reste non isolé. DVF reste une édition semestrielle : le relevé donne les dernières ventes publiées."
+
+[[edition]]
+chemin = "assets/js/carte-vie-chere.js"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "f3436c853a3db672e7d2b63fb6ec4664b0c289ee61f2fa0f10df18d58198c48c"
+empreinte_apres = "085dcaeeb6d1790a3a3cbaa6025b238775061773624e768ab4ca4a5e65a8f0e2"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 des médianes relevées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/relecture-mediane-carte-2026-12-25.md) : à Marboz, commune à code unique, le direct converge avec la collecte (maisons 1 808 €/m² des deux côtés, appartements 2 506 contre 2 462) ; le paramètre « code_insee » répété ne gardant que sa dernière valeur (75120 seul = 3 021, exactement la requête répétée sur vingt arrondissements, contre 3 494 par virgule), les codes sont joints par des virgules dans un seul paramètre, dans le script de la carte et dans le relais, et le banc exige désormais un seul paramètre « code_insee » dans la requête analysée ; extrait de source amendé d’un addendum daté, inventaire resynchronisé (674 unités), plan complet à 757 fichiers, mémoire régénérée (556 entrées)."
+limite = "Les lignes lues ont été transcrites depuis l’outil de lecture web de l’atelier puis recalculées en machine : une erreur de transcription reste possible sur les lignes citées. Les médianes regroupées d’appartements de Paris et de Lyon n’ont pas été relues (la requête corrigée à vingt codes a été refusée deux fois par l’outil de lecture) et l’en-tête CORS de l’API depuis un navigateur reste non isolé. DVF reste une édition semestrielle : le relevé donne les dernières ventes publiées."
+
+[[edition]]
+chemin = "docs/rd/avancees.md"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "5920fa801ced98547d8ea068fbdc8da7b09e6d4ba06b936b6c4fc6a4d5fe14d9"
+empreinte_apres = "8c22fe4a5db9429dc641f5206f0459da1aa90a64dd391366e71d61c53e60a40d"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 des médianes relevées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/relecture-mediane-carte-2026-12-25.md) : à Marboz, commune à code unique, le direct converge avec la collecte (maisons 1 808 €/m² des deux côtés, appartements 2 506 contre 2 462) ; le paramètre « code_insee » répété ne gardant que sa dernière valeur (75120 seul = 3 021, exactement la requête répétée sur vingt arrondissements, contre 3 494 par virgule), les codes sont joints par des virgules dans un seul paramètre, dans le script de la carte et dans le relais, et le banc exige désormais un seul paramètre « code_insee » dans la requête analysée ; extrait de source amendé d’un addendum daté, inventaire resynchronisé (674 unités), plan complet à 757 fichiers, mémoire régénérée (556 entrées)."
+limite = "Les lignes lues ont été transcrites depuis l’outil de lecture web de l’atelier puis recalculées en machine : une erreur de transcription reste possible sur les lignes citées. Les médianes regroupées d’appartements de Paris et de Lyon n’ont pas été relues (la requête corrigée à vingt codes a été refusée deux fois par l’outil de lecture) et l’en-tête CORS de l’API depuis un navigateur reste non isolé. DVF reste une édition semestrielle : le relevé donne les dernières ventes publiées."
+
+[[edition]]
+chemin = "docs/rd/avancees.toml"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "9dc9f738bb7d51620c7b014e11aeecbd1bfc9befaf4430cb2ec7cd76e1327b16"
+empreinte_apres = "5f82f1d6feb9c4bcb0548d5b01cf443e3a906af947feafa3f562ba1110437e49"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 des médianes relevées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/relecture-mediane-carte-2026-12-25.md) : à Marboz, commune à code unique, le direct converge avec la collecte (maisons 1 808 €/m² des deux côtés, appartements 2 506 contre 2 462) ; le paramètre « code_insee » répété ne gardant que sa dernière valeur (75120 seul = 3 021, exactement la requête répétée sur vingt arrondissements, contre 3 494 par virgule), les codes sont joints par des virgules dans un seul paramètre, dans le script de la carte et dans le relais, et le banc exige désormais un seul paramètre « code_insee » dans la requête analysée ; extrait de source amendé d’un addendum daté, inventaire resynchronisé (674 unités), plan complet à 757 fichiers, mémoire régénérée (556 entrées)."
+limite = "Les lignes lues ont été transcrites depuis l’outil de lecture web de l’atelier puis recalculées en machine : une erreur de transcription reste possible sur les lignes citées. Les médianes regroupées d’appartements de Paris et de Lyon n’ont pas été relues (la requête corrigée à vingt codes a été refusée deux fois par l’outil de lecture) et l’en-tête CORS de l’API depuis un navigateur reste non isolé. DVF reste une édition semestrielle : le relevé donne les dernières ventes publiées."
+
+[[edition]]
+chemin = "docs/rd/eva/graphe.dot"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "6bed59c41269e8eaa68cf102cf2befaebd893b6e5ba7ef19904bb3c324a77b03"
+empreinte_apres = "e5269f796ead8fcd541d9e8c3961ade2aa672f88550c638e63fbe82dcf731358"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 des médianes relevées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/relecture-mediane-carte-2026-12-25.md) : à Marboz, commune à code unique, le direct converge avec la collecte (maisons 1 808 €/m² des deux côtés, appartements 2 506 contre 2 462) ; le paramètre « code_insee » répété ne gardant que sa dernière valeur (75120 seul = 3 021, exactement la requête répétée sur vingt arrondissements, contre 3 494 par virgule), les codes sont joints par des virgules dans un seul paramètre, dans le script de la carte et dans le relais, et le banc exige désormais un seul paramètre « code_insee » dans la requête analysée ; extrait de source amendé d’un addendum daté, inventaire resynchronisé (674 unités), plan complet à 757 fichiers, mémoire régénérée (556 entrées)."
+limite = "Les lignes lues ont été transcrites depuis l’outil de lecture web de l’atelier puis recalculées en machine : une erreur de transcription reste possible sur les lignes citées. Les médianes regroupées d’appartements de Paris et de Lyon n’ont pas été relues (la requête corrigée à vingt codes a été refusée deux fois par l’outil de lecture) et l’en-tête CORS de l’API depuis un navigateur reste non isolé. DVF reste une édition semestrielle : le relevé donne les dernières ventes publiées."
+
+[[edition]]
+chemin = "docs/rd/eva/memoire.json"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "7c685ee6c694c8fff048ee4008c48a303aa2dbdc9ff676589bd567e9f617c467"
+empreinte_apres = "6eed458c0462b3d9c8e5e7272f83fb0e7f6b4d3d1fdf3c2fc67493e576deb605"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 des médianes relevées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/relecture-mediane-carte-2026-12-25.md) : à Marboz, commune à code unique, le direct converge avec la collecte (maisons 1 808 €/m² des deux côtés, appartements 2 506 contre 2 462) ; le paramètre « code_insee » répété ne gardant que sa dernière valeur (75120 seul = 3 021, exactement la requête répétée sur vingt arrondissements, contre 3 494 par virgule), les codes sont joints par des virgules dans un seul paramètre, dans le script de la carte et dans le relais, et le banc exige désormais un seul paramètre « code_insee » dans la requête analysée ; extrait de source amendé d’un addendum daté, inventaire resynchronisé (674 unités), plan complet à 757 fichiers, mémoire régénérée (556 entrées)."
+limite = "Les lignes lues ont été transcrites depuis l’outil de lecture web de l’atelier puis recalculées en machine : une erreur de transcription reste possible sur les lignes citées. Les médianes regroupées d’appartements de Paris et de Lyon n’ont pas été relues (la requête corrigée à vingt codes a été refusée deux fois par l’outil de lecture) et l’en-tête CORS de l’API depuis un navigateur reste non isolé. DVF reste une édition semestrielle : le relevé donne les dernières ventes publiées."
+
+[[edition]]
+chemin = "docs/rd/eva/plan.md"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "af302c50e1fb722b5bbc2b6108f6e08fe8a75c007715a64f2331987780ae762a"
+empreinte_apres = "1848bfcbb2908e48308e9bb56105db6b5723af4f403f65af85dc250c04ec1620"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 des médianes relevées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/relecture-mediane-carte-2026-12-25.md) : à Marboz, commune à code unique, le direct converge avec la collecte (maisons 1 808 €/m² des deux côtés, appartements 2 506 contre 2 462) ; le paramètre « code_insee » répété ne gardant que sa dernière valeur (75120 seul = 3 021, exactement la requête répétée sur vingt arrondissements, contre 3 494 par virgule), les codes sont joints par des virgules dans un seul paramètre, dans le script de la carte et dans le relais, et le banc exige désormais un seul paramètre « code_insee » dans la requête analysée ; extrait de source amendé d’un addendum daté, inventaire resynchronisé (674 unités), plan complet à 757 fichiers, mémoire régénérée (556 entrées)."
+limite = "Les lignes lues ont été transcrites depuis l’outil de lecture web de l’atelier puis recalculées en machine : une erreur de transcription reste possible sur les lignes citées. Les médianes regroupées d’appartements de Paris et de Lyon n’ont pas été relues (la requête corrigée à vingt codes a été refusée deux fois par l’outil de lecture) et l’en-tête CORS de l’API depuis un navigateur reste non isolé. DVF reste une édition semestrielle : le relevé donne les dernières ventes publiées."
+
+[[edition]]
+chemin = "docs/rd/inventaire-controles.md"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "5f02b95535803346c06192637fb0cef91856145951449cb3b6ce01dc41aa9a11"
+empreinte_apres = "526df1243a16bdb28cb7a7e09a2ec171a9c2913e478313577427dd38a86606bc"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 des médianes relevées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/relecture-mediane-carte-2026-12-25.md) : à Marboz, commune à code unique, le direct converge avec la collecte (maisons 1 808 €/m² des deux côtés, appartements 2 506 contre 2 462) ; le paramètre « code_insee » répété ne gardant que sa dernière valeur (75120 seul = 3 021, exactement la requête répétée sur vingt arrondissements, contre 3 494 par virgule), les codes sont joints par des virgules dans un seul paramètre, dans le script de la carte et dans le relais, et le banc exige désormais un seul paramètre « code_insee » dans la requête analysée ; extrait de source amendé d’un addendum daté, inventaire resynchronisé (674 unités), plan complet à 757 fichiers, mémoire régénérée (556 entrées)."
+limite = "Les lignes lues ont été transcrites depuis l’outil de lecture web de l’atelier puis recalculées en machine : une erreur de transcription reste possible sur les lignes citées. Les médianes regroupées d’appartements de Paris et de Lyon n’ont pas été relues (la requête corrigée à vingt codes a été refusée deux fois par l’outil de lecture) et l’en-tête CORS de l’API depuis un navigateur reste non isolé. DVF reste une édition semestrielle : le relevé donne les dernières ventes publiées."
+
+[[edition]]
+chemin = "docs/rd/journal.md"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "27e60904fe7c56808aef1fb66a90fefe1700ce749198f185b8b9362f16524b83"
+empreinte_apres = "13d214ade4eef3b5febe2e2d4e61d141e0a15a9fb106e6ea144ac9f5bc6b3dff"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 des médianes relevées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/relecture-mediane-carte-2026-12-25.md) : à Marboz, commune à code unique, le direct converge avec la collecte (maisons 1 808 €/m² des deux côtés, appartements 2 506 contre 2 462) ; le paramètre « code_insee » répété ne gardant que sa dernière valeur (75120 seul = 3 021, exactement la requête répétée sur vingt arrondissements, contre 3 494 par virgule), les codes sont joints par des virgules dans un seul paramètre, dans le script de la carte et dans le relais, et le banc exige désormais un seul paramètre « code_insee » dans la requête analysée ; extrait de source amendé d’un addendum daté, inventaire resynchronisé (674 unités), plan complet à 757 fichiers, mémoire régénérée (556 entrées)."
+limite = "Les lignes lues ont été transcrites depuis l’outil de lecture web de l’atelier puis recalculées en machine : une erreur de transcription reste possible sur les lignes citées. Les médianes regroupées d’appartements de Paris et de Lyon n’ont pas été relues (la requête corrigée à vingt codes a été refusée deux fois par l’outil de lecture) et l’en-tête CORS de l’API depuis un navigateur reste non isolé. DVF reste une édition semestrielle : le relevé donne les dernières ventes publiées."
+
+[[edition]]
+chemin = "docs/rd/plan-projet-complet-2026-11-11.md"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "ee5f1d007dfd3c481b28e2b3fee90ed9d3950fe990aa23653198a298de4bd5eb"
+empreinte_apres = "d73b6e228057c991ee09533a03c7d3fb6db408e834db763a25405842f519bad9"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 des médianes relevées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/relecture-mediane-carte-2026-12-25.md) : à Marboz, commune à code unique, le direct converge avec la collecte (maisons 1 808 €/m² des deux côtés, appartements 2 506 contre 2 462) ; le paramètre « code_insee » répété ne gardant que sa dernière valeur (75120 seul = 3 021, exactement la requête répétée sur vingt arrondissements, contre 3 494 par virgule), les codes sont joints par des virgules dans un seul paramètre, dans le script de la carte et dans le relais, et le banc exige désormais un seul paramètre « code_insee » dans la requête analysée ; extrait de source amendé d’un addendum daté, inventaire resynchronisé (674 unités), plan complet à 757 fichiers, mémoire régénérée (556 entrées)."
+limite = "Les lignes lues ont été transcrites depuis l’outil de lecture web de l’atelier puis recalculées en machine : une erreur de transcription reste possible sur les lignes citées. Les médianes regroupées d’appartements de Paris et de Lyon n’ont pas été relues (la requête corrigée à vingt codes a été refusée deux fois par l’outil de lecture) et l’en-tête CORS de l’API depuis un navigateur reste non isolé. DVF reste une édition semestrielle : le relevé donne les dernières ventes publiées."
+
+[[edition]]
+chemin = "docs/rd/plan-projet-complet-2026-11-11.toml"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "aa8cf746bb957ed3303db9cf921bb4cfec9c23096c1966cb98da1c8a098c3032"
+empreinte_apres = "f6b660fd4f36d5f01678c6ca8d094799045021e32d43e80298050150c1212681"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 des médianes relevées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/relecture-mediane-carte-2026-12-25.md) : à Marboz, commune à code unique, le direct converge avec la collecte (maisons 1 808 €/m² des deux côtés, appartements 2 506 contre 2 462) ; le paramètre « code_insee » répété ne gardant que sa dernière valeur (75120 seul = 3 021, exactement la requête répétée sur vingt arrondissements, contre 3 494 par virgule), les codes sont joints par des virgules dans un seul paramètre, dans le script de la carte et dans le relais, et le banc exige désormais un seul paramètre « code_insee » dans la requête analysée ; extrait de source amendé d’un addendum daté, inventaire resynchronisé (674 unités), plan complet à 757 fichiers, mémoire régénérée (556 entrées)."
+limite = "Les lignes lues ont été transcrites depuis l’outil de lecture web de l’atelier puis recalculées en machine : une erreur de transcription reste possible sur les lignes citées. Les médianes regroupées d’appartements de Paris et de Lyon n’ont pas été relues (la requête corrigée à vingt codes a été refusée deux fois par l’outil de lecture) et l’en-tête CORS de l’API depuis un navigateur reste non isolé. DVF reste une édition semestrielle : le relevé donne les dernières ventes publiées."
+
+[[edition]]
+chemin = "docs/rd/relecture-mediane-carte-2026-12-25.md"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "(absente : unite nouvelle)"
+empreinte_apres = "3b015ca5388f2875983854abf6e0b50bedf0de536ec28e9e4f9f571bdd31cbd6"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 des médianes relevées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/relecture-mediane-carte-2026-12-25.md) : à Marboz, commune à code unique, le direct converge avec la collecte (maisons 1 808 €/m² des deux côtés, appartements 2 506 contre 2 462) ; le paramètre « code_insee » répété ne gardant que sa dernière valeur (75120 seul = 3 021, exactement la requête répétée sur vingt arrondissements, contre 3 494 par virgule), les codes sont joints par des virgules dans un seul paramètre, dans le script de la carte et dans le relais, et le banc exige désormais un seul paramètre « code_insee » dans la requête analysée ; extrait de source amendé d’un addendum daté, inventaire resynchronisé (674 unités), plan complet à 757 fichiers, mémoire régénérée (556 entrées)."
+limite = "Les lignes lues ont été transcrites depuis l’outil de lecture web de l’atelier puis recalculées en machine : une erreur de transcription reste possible sur les lignes citées. Les médianes regroupées d’appartements de Paris et de Lyon n’ont pas été relues (la requête corrigée à vingt codes a été refusée deux fois par l’outil de lecture) et l’en-tête CORS de l’API depuis un navigateur reste non isolé. DVF reste une édition semestrielle : le relevé donne les dernières ventes publiées."
+
+[[edition]]
+chemin = "eva.html"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "3b6e10d5f501f5e874cb778b9647805cffc39d07c63f4b947cd5958b35e38112"
+empreinte_apres = "4100bbd90d4e46fd32d3220e3a5e88b92ab9b595d7a743f0d17cdd9d0fed768f"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 des médianes relevées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/relecture-mediane-carte-2026-12-25.md) : à Marboz, commune à code unique, le direct converge avec la collecte (maisons 1 808 €/m² des deux côtés, appartements 2 506 contre 2 462) ; le paramètre « code_insee » répété ne gardant que sa dernière valeur (75120 seul = 3 021, exactement la requête répétée sur vingt arrondissements, contre 3 494 par virgule), les codes sont joints par des virgules dans un seul paramètre, dans le script de la carte et dans le relais, et le banc exige désormais un seul paramètre « code_insee » dans la requête analysée ; extrait de source amendé d’un addendum daté, inventaire resynchronisé (674 unités), plan complet à 757 fichiers, mémoire régénérée (556 entrées)."
+limite = "Les lignes lues ont été transcrites depuis l’outil de lecture web de l’atelier puis recalculées en machine : une erreur de transcription reste possible sur les lignes citées. Les médianes regroupées d’appartements de Paris et de Lyon n’ont pas été relues (la requête corrigée à vingt codes a été refusée deux fois par l’outil de lecture) et l’en-tête CORS de l’API depuis un navigateur reste non isolé. DVF reste une édition semestrielle : le relevé donne les dernières ventes publiées."
+
+[[edition]]
+chemin = "outils/test_prix_vente_live.py"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "235d14559cf8be065950baba2b04dec145542a5f44a6d32c259c306ec97753de"
+empreinte_apres = "d197c2a5543cbf118ac93c309859285bf1a6a6fa18353e5f75e7f7e2c7b024a0"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 des médianes relevées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/relecture-mediane-carte-2026-12-25.md) : à Marboz, commune à code unique, le direct converge avec la collecte (maisons 1 808 €/m² des deux côtés, appartements 2 506 contre 2 462) ; le paramètre « code_insee » répété ne gardant que sa dernière valeur (75120 seul = 3 021, exactement la requête répétée sur vingt arrondissements, contre 3 494 par virgule), les codes sont joints par des virgules dans un seul paramètre, dans le script de la carte et dans le relais, et le banc exige désormais un seul paramètre « code_insee » dans la requête analysée ; extrait de source amendé d’un addendum daté, inventaire resynchronisé (674 unités), plan complet à 757 fichiers, mémoire régénérée (556 entrées)."
+limite = "Les lignes lues ont été transcrites depuis l’outil de lecture web de l’atelier puis recalculées en machine : une erreur de transcription reste possible sur les lignes citées. Les médianes regroupées d’appartements de Paris et de Lyon n’ont pas été relues (la requête corrigée à vingt codes a été refusée deux fois par l’outil de lecture) et l’en-tête CORS de l’API depuis un navigateur reste non isolé. DVF reste une édition semestrielle : le relevé donne les dernières ventes publiées."
+
+[[edition]]
+chemin = "outils/verifier-relecture-contenus.py"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "09d29712ce3786197d0fe0213490374579d85b7f5336c769663e456646ce1eff"
+empreinte_apres = "d5f0dc9077346241bc10f5e5f4c3616167f4316010a63cf753f6da0171ea06f8"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 des médianes relevées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/relecture-mediane-carte-2026-12-25.md) : à Marboz, commune à code unique, le direct converge avec la collecte (maisons 1 808 €/m² des deux côtés, appartements 2 506 contre 2 462) ; le paramètre « code_insee » répété ne gardant que sa dernière valeur (75120 seul = 3 021, exactement la requête répétée sur vingt arrondissements, contre 3 494 par virgule), les codes sont joints par des virgules dans un seul paramètre, dans le script de la carte et dans le relais, et le banc exige désormais un seul paramètre « code_insee » dans la requête analysée ; extrait de source amendé d’un addendum daté, inventaire resynchronisé (674 unités), plan complet à 757 fichiers, mémoire régénérée (556 entrées)."
+limite = "Les lignes lues ont été transcrites depuis l’outil de lecture web de l’atelier puis recalculées en machine : une erreur de transcription reste possible sur les lignes citées. Les médianes regroupées d’appartements de Paris et de Lyon n’ont pas été relues (la requête corrigée à vingt codes a été refusée deux fois par l’outil de lecture) et l’en-tête CORS de l’API depuis un navigateur reste non isolé. DVF reste une édition semestrielle : le relevé donne les dernières ventes publiées."
+
+[[edition]]
+chemin = "docs/rd/eva/memoire.json"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "6eed458c0462b3d9c8e5e7272f83fb0e7f6b4d3d1fdf3c2fc67493e576deb605"
+empreinte_apres = "f5dbe0454030179fe8828ac4e1f63f1d07571b9426807ddf6b149f04f3df2f59"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 des médianes relevées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/relecture-mediane-carte-2026-12-25.md) : à Marboz, commune à code unique, le direct converge avec la collecte (maisons 1 808 €/m² des deux côtés, appartements 2 506 contre 2 462) ; le paramètre « code_insee » répété ne gardant que sa dernière valeur (75120 seul = 3 021, exactement la requête répétée sur vingt arrondissements, contre 3 494 par virgule), les codes sont joints par des virgules dans un seul paramètre, dans le script de la carte et dans le relais, et le banc exige désormais un seul paramètre « code_insee » dans la requête analysée ; extrait de source amendé d’un addendum daté, inventaire resynchronisé (674 unités), plan complet à 757 fichiers, mémoire régénérée (556 entrées). Correctif du même lot après le rouge du job graphismes en CI : l’essai d’habillage des commandes relit la couleur de fond jusqu’à stabilité au lieu d’attendre un délai fixe de 320 ms pendant la transition de 0,15 s."
+limite = "Les lignes lues ont été transcrites depuis l’outil de lecture web de l’atelier puis recalculées en machine : une erreur de transcription reste possible sur les lignes citées. Les médianes regroupées d’appartements de Paris et de Lyon n’ont pas été relues (la requête corrigée à vingt codes a été refusée deux fois par l’outil de lecture) et l’en-tête CORS de l’API depuis un navigateur reste non isolé. DVF reste une édition semestrielle : le relevé donne les dernières ventes publiées."
+
+[[edition]]
+chemin = "docs/rd/journal.md"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "13d214ade4eef3b5febe2e2d4e61d141e0a15a9fb106e6ea144ac9f5bc6b3dff"
+empreinte_apres = "8043327c121359cca0328cced67189335194334025481630c66457a747d3fde0"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 des médianes relevées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/relecture-mediane-carte-2026-12-25.md) : à Marboz, commune à code unique, le direct converge avec la collecte (maisons 1 808 €/m² des deux côtés, appartements 2 506 contre 2 462) ; le paramètre « code_insee » répété ne gardant que sa dernière valeur (75120 seul = 3 021, exactement la requête répétée sur vingt arrondissements, contre 3 494 par virgule), les codes sont joints par des virgules dans un seul paramètre, dans le script de la carte et dans le relais, et le banc exige désormais un seul paramètre « code_insee » dans la requête analysée ; extrait de source amendé d’un addendum daté, inventaire resynchronisé (674 unités), plan complet à 757 fichiers, mémoire régénérée (556 entrées). Correctif du même lot après le rouge du job graphismes en CI : l’essai d’habillage des commandes relit la couleur de fond jusqu’à stabilité au lieu d’attendre un délai fixe de 320 ms pendant la transition de 0,15 s."
+limite = "Les lignes lues ont été transcrites depuis l’outil de lecture web de l’atelier puis recalculées en machine : une erreur de transcription reste possible sur les lignes citées. Les médianes regroupées d’appartements de Paris et de Lyon n’ont pas été relues (la requête corrigée à vingt codes a été refusée deux fois par l’outil de lecture) et l’en-tête CORS de l’API depuis un navigateur reste non isolé. DVF reste une édition semestrielle : le relevé donne les dernières ventes publiées."
+
+[[edition]]
+chemin = "eva.html"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "4100bbd90d4e46fd32d3220e3a5e88b92ab9b595d7a743f0d17cdd9d0fed768f"
+empreinte_apres = "da11f2c168c00179fe1b62d82ed379f84d03284e6fa80a9a7927dd44ec1ba6d5"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 des médianes relevées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/relecture-mediane-carte-2026-12-25.md) : à Marboz, commune à code unique, le direct converge avec la collecte (maisons 1 808 €/m² des deux côtés, appartements 2 506 contre 2 462) ; le paramètre « code_insee » répété ne gardant que sa dernière valeur (75120 seul = 3 021, exactement la requête répétée sur vingt arrondissements, contre 3 494 par virgule), les codes sont joints par des virgules dans un seul paramètre, dans le script de la carte et dans le relais, et le banc exige désormais un seul paramètre « code_insee » dans la requête analysée ; extrait de source amendé d’un addendum daté, inventaire resynchronisé (674 unités), plan complet à 757 fichiers, mémoire régénérée (556 entrées). Correctif du même lot après le rouge du job graphismes en CI : l’essai d’habillage des commandes relit la couleur de fond jusqu’à stabilité au lieu d’attendre un délai fixe de 320 ms pendant la transition de 0,15 s."
+limite = "Les lignes lues ont été transcrites depuis l’outil de lecture web de l’atelier puis recalculées en machine : une erreur de transcription reste possible sur les lignes citées. Les médianes regroupées d’appartements de Paris et de Lyon n’ont pas été relues (la requête corrigée à vingt codes a été refusée deux fois par l’outil de lecture) et l’en-tête CORS de l’API depuis un navigateur reste non isolé. DVF reste une édition semestrielle : le relevé donne les dernières ventes publiées."
+
+[[edition]]
+chemin = "outils/test-experience.cjs"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "89daae3f0eb7ee67d6b29acfe484413dad5af624c1cea2eb44a74a67e23d5395"
+empreinte_apres = "e9b53efca9a5c8e29be078af1cef353a1840d64957ae5c584246fd80ef40f20c"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 des médianes relevées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/relecture-mediane-carte-2026-12-25.md) : à Marboz, commune à code unique, le direct converge avec la collecte (maisons 1 808 €/m² des deux côtés, appartements 2 506 contre 2 462) ; le paramètre « code_insee » répété ne gardant que sa dernière valeur (75120 seul = 3 021, exactement la requête répétée sur vingt arrondissements, contre 3 494 par virgule), les codes sont joints par des virgules dans un seul paramètre, dans le script de la carte et dans le relais, et le banc exige désormais un seul paramètre « code_insee » dans la requête analysée ; extrait de source amendé d’un addendum daté, inventaire resynchronisé (674 unités), plan complet à 757 fichiers, mémoire régénérée (556 entrées). Correctif du même lot après le rouge du job graphismes en CI : l’essai d’habillage des commandes relit la couleur de fond jusqu’à stabilité au lieu d’attendre un délai fixe de 320 ms pendant la transition de 0,15 s."
+limite = "Les lignes lues ont été transcrites depuis l’outil de lecture web de l’atelier puis recalculées en machine : une erreur de transcription reste possible sur les lignes citées. Les médianes regroupées d’appartements de Paris et de Lyon n’ont pas été relues (la requête corrigée à vingt codes a été refusée deux fois par l’outil de lecture) et l’en-tête CORS de l’API depuis un navigateur reste non isolé. DVF reste une édition semestrielle : le relevé donne les dernières ventes publiées."

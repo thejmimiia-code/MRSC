@@ -10,7 +10,7 @@
 
 | Mesure | Valeur |
 | --- | ---: |
-| Avancées consignées | 123 |
+| Avancées consignées | 124 |
 | Période couverte | du 2026-10-20 au 2026-12-25 |
 | Contrôles exécutables cités | 141 |
 | Initiatives du portefeuille concernées | 17 |
@@ -3015,6 +3015,30 @@ Initiatives liées : `documentation-rd-eva`, `optimisation-du-site`.
 **Suite.** À chaque nouvelle proposition dependabot sur les workflows, appliquer la montée ici avec sa signature de relecture plutôt que fusionner la proposition du robot ; fermer la proposition supplantée en citant le lot qui l’a remplacée.
 
 Initiatives liées : `coordination-de-tous-les-agents`.
+
+### `code-insee-repete-ne-gardait-que-le-dernier-arrondissement` — « code_insee » répété ne garde que la dernière valeur : le regroupement Paris ne lisait que le 20e arrondissement
+
+*Consignée le 2026-12-25.*
+
+**Constat.** La relecture des médianes relevées en direct compare Marboz, Paris et Lyon à la collecte du dépôt. À Marboz, commune à code unique, les médianes convergent (maisons 1 808 €/m² des deux côtés, appartements 2 506 contre 2 462). Mais toutes les lignes « Paris » portent le code 75120 et celles de Lyon le 69389 : les totaux le prouvent — 75120 seul annonce 3 021 mutations d’appartements, exactement la requête répétée sur vingt arrondissements, tandis que « 75101,75120 » joint par une virgule annonce 3 494, somme des deux comptes séparés (473 + 3 021). Le paramètre répété ne garde que la dernière valeur, et le banc du relais, qui cherchait les codes dans la chaîne d’URL, laissait passer la répétition.
+
+**Ce que cela change.** Les codes sont joints par des virgules dans un seul paramètre « code_insee », dans le script de la carte comme dans le relais ; le banc analyse la requête construite et exige un seul paramètre portant la liste des vingt arrondissements parisiens. L’extrait de source est amendé d’un addendum daté qui corrige sa phrase sur la répétition, le rapport daté consigne les médianes relues (Marboz 2 506 et 1 808 €/m², Paris 20e 10 220 €/m² en maisons, Lyon 9e 4 888 €/m²), et l’inventaire des contrôles est resynchronisé (674 unités sous empreinte). Les médianes « Paris » et « Lyon » relevées avant la correction ne valaient que pour le dernier arrondissement.
+
+**Preuves dans le dépôt :**
+
+- `assets/js/carte-vie-chere.js`
+- `api/prix-vente-live.py`
+- `outils/test_prix_vente_live.py`
+- `docs/rd/relecture-mediane-carte-2026-12-25.md`
+- `docs/rd/sources-primaires/cerema-api-dvf-mutations.txt`
+
+**Contrôle qui la maintient :** `python3 outils/test_prix_vente_live.py && python3 outils/verifier-relecture-contenus.py`
+
+**Limite — ce que cela ne prouve pas.** Les lignes ont été transcrites depuis l’outil de lecture web de l’atelier puis recalculées en machine : une erreur de transcription reste possible, bornée aux lignes citées. Les médianes regroupées d’appartements de Paris et de Lyon n’ont pas été relues — la requête corrigée à vingt codes a été refusée deux fois par l’outil de lecture — et l’en-tête CORS de l’API depuis un navigateur reste non isolé.
+
+**Suite.** Relire les médianes regroupées d’appartements de Paris et de Lyon par le relais déployé sur son hébergeur ou par un essai navigateur qui pagine la requête corrigée ; vérifier que le volume regroupé de Paris emprunte le relais plutôt que le plafond du relevé direct.
+
+Initiatives liées : `cout-de-la-vie-et-carte`.
 
 ### `prix-de-vente-releves-a-chaque-affichage` — Les prix de vente se relèvent à chaque affichage, et un panneau aux couleurs en dur devient invisible en thème sombre
 

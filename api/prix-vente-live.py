@@ -86,8 +86,15 @@ def codes_pour(code: str) -> list[str]:
 
 
 def url_page(codes: list[str], type_bien: str, annee_min: int, page: int) -> str:
-    """L’adresse d’une page de mutations, paramètres construits proprement."""
-    parametres = [("code_insee", code) for code in codes]
+    """L’adresse d’une page de mutations, paramètres construits proprement.
+
+    Un seul paramètre « code_insee » joint par des virgules : répété, l’API
+    ne garde que la dernière valeur — prouvé le 25 décembre 2026, le compte
+    de « code_insee=75101,75120 » (3494) est la somme des deux arrondissements
+    séparés (473 + 3021), là où la répétition du paramètre ne rendait que
+    le dernier, 75120 (3021).
+    """
+    parametres = [("code_insee", ",".join(codes))]
     parametres += [
         ("anneemut_min", annee_min),
         ("codtypbien", PREFIXES[type_bien]),

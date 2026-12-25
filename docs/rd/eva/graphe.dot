@@ -37,6 +37,7 @@ digraph memoire {
   "avancee:cinq-domaines-points-entree" [shape=note, label="avancee:cinq-domaines-points-entree"];
   "avancee:cinquante-deux-agglomerations-un-code-ecarte" [shape=note, label="avancee:cinquante-deux-agglomerations-un-code-ecarte"];
   "avancee:classes-mortes-relevees" [shape=note, label="avancee:classes-mortes-relevees"];
+  "avancee:code-insee-repete-ne-gardait-que-le-dernier-arrondissement" [shape=note, label="avancee:code-insee-repete-ne-gardait-que-le-dernier-arrondissement"];
   "avancee:compteur-paliers-avoue" [shape=note, label="avancee:compteur-paliers-avoue"];
   "avancee:conteneur-jamais-mesure" [shape=note, label="avancee:conteneur-jamais-mesure"];
   "avancee:contraste-et-pages-oubliees" [shape=note, label="avancee:contraste-et-pages-oubliees"];
@@ -212,6 +213,7 @@ digraph memoire {
   "docs/rd/relecture-apparences-2026-11-07.md" [shape=plaintext, label="docs/rd/relecture-apparences-2026-11-07.md"];
   "docs/rd/relecture-automatique.md" [shape=plaintext, label="docs/rd/relecture-automatique.md"];
   "docs/rd/relecture-contenus.toml" [shape=plaintext, label="docs/rd/relecture-contenus.toml"];
+  "docs/rd/relecture-mediane-carte-2026-12-25.md" [shape=plaintext, label="docs/rd/relecture-mediane-carte-2026-12-25.md"];
   "docs/rd/releve-affichages-2026-11-06.json" [shape=plaintext, label="docs/rd/releve-affichages-2026-11-06.json"];
   "docs/rd/releve-affichages-2026-11-06.md" [shape=plaintext, label="docs/rd/releve-affichages-2026-11-06.md"];
   "docs/rd/releve-apparences-2026-11-07.md" [shape=plaintext, label="docs/rd/releve-apparences-2026-11-07.md"];
@@ -433,6 +435,10 @@ digraph memoire {
   "avancee:classes-mortes-relevees" -> "docs/rd/paliers-affichage.toml" [label="prouvée par"];
   "avancee:classes-mortes-relevees" -> "outils/auditer-selecteurs-morts.py" [label="prouvée par"];
   "avancee:classes-mortes-relevees" -> "outils/test_auditer_selecteurs_morts.py" [label="prouvée par"];
+  "avancee:code-insee-repete-ne-gardait-que-le-dernier-arrondissement" -> "api/prix-vente-live.py" [label="prouvée par"];
+  "avancee:code-insee-repete-ne-gardait-que-le-dernier-arrondissement" -> "assets/js/carte-vie-chere.js" [label="prouvée par"];
+  "avancee:code-insee-repete-ne-gardait-que-le-dernier-arrondissement" -> "docs/rd/relecture-mediane-carte-2026-12-25.md" [label="prouvée par"];
+  "avancee:code-insee-repete-ne-gardait-que-le-dernier-arrondissement" -> "outils/test_prix_vente_live.py" [label="prouvée par"];
   "avancee:compteur-paliers-avoue" -> "docs/rd/grilles-dynamiques.toml" [label="prouvée par"];
   "avancee:compteur-paliers-avoue" -> "docs/rd/paliers-affichage.toml" [label="prouvée par"];
   "avancee:compteur-paliers-avoue" -> "outils/compter-paliers.py" [label="prouvée par"];
@@ -948,6 +954,7 @@ digraph memoire {
   "branche:coordination-de-tous-les-agents" -> "phase:memoire-trois-horizons" [label="servie par"];
   "branche:cout-de-la-vie-et-carte" -> "avancee:chercher-une-ville-et-zoomer-jusqu-a-elle" [label="a produit"];
   "branche:cout-de-la-vie-et-carte" -> "avancee:cinquante-deux-agglomerations-un-code-ecarte" [label="a produit"];
+  "branche:cout-de-la-vie-et-carte" -> "avancee:code-insee-repete-ne-gardait-que-le-dernier-arrondissement" [label="a produit"];
   "branche:cout-de-la-vie-et-carte" -> "avancee:prix-de-vente-releves-a-chaque-affichage" [label="a produit"];
   "branche:cout-de-la-vie-et-carte" -> "avancee:une-absence-de-donnee-doit-dire-pourquoi" [label="a produit"];
   "branche:cout-de-la-vie-et-carte" -> "avancee:une-maille-qu-on-ne-peut-pas-tenir-ne-se-simule-pas" [label="a produit"];

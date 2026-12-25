@@ -818,6 +818,20 @@ async function main() {
       if (nom === 'menu') bouton.click();
       else details.querySelector('summary').click();
     }, cible);
+    // Le fond des commandes transite en 0,15 s : lire pendant la transition
+    // donne une valeur intermédiaire, qui dépend de la charge du runner
+    // (vu en CI le 25 décembre 2026 : 0,055 mesuré contre 0,13 attendu après
+    // 320 ms d’attente fixe). On relit jusqu’à stabilité de la valeur.
+    const lireStable = async (page, cle) => {
+      let precedent = null;
+      for (let essai = 0; essai < 40; essai++) {
+        const valeur = (await lire(page))[cle]['background-color'];
+        if (valeur === precedent) return (await lire(page))[cle];
+        precedent = valeur;
+        await new Promise((resoudre) => setTimeout(resoudre, 60));
+      }
+      return (await lire(page))[cle];
+    };
     const formats = [
       { width: 390, height: 844, texte: null },
       { width: 980, height: 440, texte: null },
@@ -842,12 +856,10 @@ async function main() {
         }
         await basculer(page, 'menu');
         await attendre(page, () => document.querySelector('.nav-links')?.classList.contains('is-open'));
-        await new Promise((resoudre) => setTimeout(resoudre, 320));
-        const menuOuvert = (await lire(page)).menu;
+        const menuOuvert = await lireStable(page, 'menu');
         await basculer(page, 'perso');
         await attendre(page, () => document.querySelector('.customize-settings')?.open === true);
-        await new Promise((resoudre) => setTimeout(resoudre, 320));
-        const personnalisationOuverte = (await lire(page)).personnalisation;
+        const personnalisationOuverte = await lireStable(page, 'personnalisation');
         for (const p of proprietes) {
           assert.equal(
             menuOuvert[p], personnalisationOuverte[p],
