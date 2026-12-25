@@ -504,7 +504,11 @@
   }
 
   function urlPrixVente(codes, type, anneeMin, page) {
-    var morceaux = codes.map(function (code) { return "code_insee=" + code; });
+    // Un seul paramètre « code_insee » joint par des virgules : répété,
+    // l’API ne garde que la dernière valeur — prouvé le 25 décembre 2026,
+    // « code_insee=75101,75120 » annonce 3494, somme des deux comptes
+    // séparés (473 + 3021), là où la répétition ne rendait que 75120.
+    var morceaux = ["code_insee=" + codes.join(",")];
     morceaux.push("anneemut_min=" + anneeMin);
     morceaux.push("codtypbien=" + (type === "maisons" ? "11" : "12"));
     morceaux.push("idnatmut=1");

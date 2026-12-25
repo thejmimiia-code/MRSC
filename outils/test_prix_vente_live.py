@@ -26,6 +26,7 @@ from __future__ import annotations
 import importlib.util
 import json
 import threading
+import urllib.parse
 import unittest
 from http.client import HTTPConnection
 from http.server import ThreadingHTTPServer
@@ -167,8 +168,12 @@ class TestReleve(unittest.TestCase):
         self.assertIn("page=2", url)
         self.assertNotIn(" ", url)
         url_paris = self.module.url_page(self.module.codes_pour("75056"), "maisons", 2025, 1)
-        self.assertIn("code_insee=75101", url_paris)
-        self.assertIn("code_insee=75120", url_paris)
+        # Un seul paramètre « code_insee », joint par des virgules : répété,
+        # l’API ne garde que la dernière valeur (prouvé en réel le
+        # 25 décembre 2026 — les arrondissements ne se répètent pas).
+        requete = urllib.parse.parse_qs(urllib.parse.urlparse(url_paris).query)
+        self.assertEqual(requete["code_insee"], [",".join(self.module.codes_pour("75056"))])
+        self.assertEqual(url_paris.count("code_insee="), 1)
         self.assertIn("codtypbien=11", url_paris)
 
 

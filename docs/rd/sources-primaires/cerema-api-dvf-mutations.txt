@@ -1,10 +1,11 @@
 id = cerema-api-dvf-mutations
 url = https://apidf.cerema.dev/dvf_opendata/mutations/
 date = 2026-12-25
-empreinte = 082a59f0a850c9cfb6b80c121257c490f4cef56e5e22aa4220d9e9cf3e18fb12
+empreinte = cf3522ee709448302122d52b13cd426fc840287a2f157780f26b474cf3428834
 ---
 Réponses de l’API Données foncières du Cerema (DVF+ open data), lues le 25 décembre 2026.
 Appel « /dvf_opendata/mutations/?code_insee=01053&anneemut_min=2025&page_size=2 » : `{"count":1247,"next":"…page=2&page_size=2","previous":null,"results":[{… "datemut":"2025-05-07","libnatmut":"Vente","valeurfonc":"138000.00","l_codinsee":["01053"],"sbati":"113.00","codtypbien":"121","libtypbien":"UN APPARTEMENT"}, {… "datemut":"2025-10-06","valeurfonc":"130000.00","sbati":"54.00","codtypbien":"121"}]}`.
 Le filtre « codtypbien=12&idnatmut=1&sbati_min=9&valeurfonc_min=1000 » annonce count 690 pour la même commune ; « codtypbien=11 » annonce count 169, avec par exemple `"codtypbien":"111","libtypbien":"UNE MAISON","valeurfonc":"185000.00","sbati":"93.00"`.
 Le paramètre « code_insee » se répète : « code_insee=75101&code_insee=75102&codtypbien=121 » annonce count 572, alors que « code_insee=75056 » annonce count 0 — Paris est servi par arrondissements.
 C’est cette adresse que la page « Coût de la vie » et son relais interrogent à chaque affichage, par pages de 500 mutations en suivant `count`. Un appel avec le paramètre « fields » a rendu les enregistrements complets : ce paramètre ne réduit pas la réponse sur cette porte.
+Addendum du même jour, relecture des médianes en direct : la phrase « Le paramètre « code_insee » se répète » ci-dessus est fausse. Relectures du 25 décembre 2026 : « code_insee=75120 » seul annonce count 3021 — exactement le total de la requête répétée « code_insee=75101&…&code_insee=75120 » — tandis que « code_insee=75101,75120 » annonce count 3494, somme de 75101 seul (473) et 75120 seul (3021). Le paramètre répété ne garde donc que la dernière valeur ; les codes se joignent par des virgules dans un seul paramètre. Le volume « 75101+75102 = 572 » relevé plus haut valait pour le seul dernier code demandé.
