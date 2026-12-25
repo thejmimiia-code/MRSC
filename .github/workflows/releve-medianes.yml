@@ -48,24 +48,6 @@ jobs:
           python3 outils/test_relever_medianes_groupees.py
           python3 outils/test_prix_vente_live.py
 
-      # Les premiers essais ont pris des 403 secs (25 décembre 2026) alors
-      # que deux appels courts passaient : cette sonde isole la dimension
-      # qui déclenche le refus — nombre de codes, filtres, taille de page
-      # ou en-têtes — en quatre appels, un par cas.
-      - name: Sonder l’API (isolé-jeu des cas de refus)
-        run: |
-          UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-          B="https://apidf.cerema.dev/dvf_opendata/mutations/"
-          F="anneemut_min=2025&codtypbien=12&idnatmut=1&sbati_min=9&valeurfonc_min=1000"
-          c1=$(curl -s -o /dev/null -w "%{http_code}" -A "$UA" "${B}?code_insee=75101,75102,75103,75104,75105,75106,75107,75108,75109,75110,75111,75112,75113,75114,75115,75116,75117,75118,75119,75120&anneemut_min=2025&codtypbien=12&page_size=1")
-          echo "::notice title=Diag API Cerema::20 codes, page_size=1 : $c1"
-          c2=$(curl -s -o /dev/null -w "%{http_code}" -A "$UA" "${B}?code_insee=75101,75102,75103,75104,75105&${F}&page_size=500&page=1")
-          echo "::notice title=Diag API Cerema::5 codes, filtres, page_size=500 : $c2"
-          c3=$(curl -s -o /dev/null -w "%{http_code}" -A "$UA" "${B}?code_insee=75001&${F}&page_size=500&page=1")
-          echo "::notice title=Diag API Cerema::1 code, filtres, page_size=500 : $c3"
-          c4=$(curl -s -o /dev/null -w "%{http_code}" -A "$UA" -H "Accept: application/json" -H "Accept-Language: fr-FR,fr;q=0.9" "${B}?code_insee=75101,75102,75103,75104,75105,75106,75107,75108,75109,75110,75111,75112,75113,75114,75115,75116,75117,75118,75119,75120&${F}&page_size=500&page=1")
-          echo "::notice title=Diag API Cerema::20 codes, filtres, page_size=500, en-têtes du lanceur : $c4"
-
       - name: Relever les médianes regroupées (API Cerema, via le relais)
         run: |
           set +e

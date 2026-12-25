@@ -51,7 +51,11 @@ def chargeur_pagine(lignes_par_type: dict):
     """Rend les pages comme l’API : `count` total, tranches de 500 par page."""
 
     def chargeur(codes, type_bien, page):
-        lignes = lignes_par_type.get(type_bien, [])
+        demandes = set(codes)
+        lignes = [
+            ligne for ligne in lignes_par_type.get(type_bien, [])
+            if ligne["l_codinsee"][0] in demandes
+        ]
         debut = (page - 1) * 500
         return {"count": len(lignes), "results": lignes[debut:debut + 500]}
 

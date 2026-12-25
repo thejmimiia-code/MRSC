@@ -113,13 +113,50 @@ def lire_json_releve(module, url: str) -> dict:
     return charge
 
 
-def relever_commune(code: str, chargeur=None, annee_min: int | None = None) -> dict:
-    """Le relevé d’une commune par le relais, plus les totaux du serveur.
+def _paginer(module, chargeur, code_seul: str, type_bien: str) -> tuple[list, int]:
+    """Toutes les lignes d’un type pour un code seul, page par page.
 
-    `chargeur(codes, type_bien, page)` suit le contrat du relais ; sans
-    chargeur fourni, c’est le chargeur réel du relais (réseau) qui sert.
-    Les totaux « lignes_serveur » sont lus sur la première page de chaque
-    type : ce sont eux que le plafond du navigateur compare à 12 000 lignes.
+    La pagination suit `count` annoncé par la source, comme dans le relais :
+    une réponse tronquée est refusée plutôt que moyennée à moitié.
+    """
+    lignes: list = []
+    total: int | None = None
+    for page in range(1, module.MAX_PAGES_PAR_TYPE + 1):
+        charge = chargeur([code_seul], type_bien, page)
+        if not isinstance(charge, dict) or not isinstance(charge.get("results"), list):
+            raise module.Refus("page sans liste « results » : format inattendu")
+        annonce = charge.get("count")
+        if not isinstance(annonce, int) or isinstance(annonce, bool) or annonce < 0:
+            raise module.Refus("page sans total « count » : format inattendu")
+        if total is None:
+            total = annonce
+        lignes.extend(charge["results"])
+        if len(lignes) >= total:
+            break
+        if not charge["results"]:
+            raise module.Refus(
+                f"réponse tronquée : {len(lignes)} ligne(s) reçue(s) sur {total} annoncées"
+            )
+    else:
+        raise module.Refus(f"les {type_bien} de {code_seul} n’ont pas fini de répondre")
+    if total is not None and len(lignes) != total:
+        raise module.Refus(
+            f"réponse tronquée : {len(lignes)} ligne(s) reçue(s) sur {total} annoncées"
+        )
+    return lignes, total or 0
+
+
+def relever_commune(code: str, chargeur=None, annee_min: int | None = None) -> dict:
+    """Le relevé d’une commune par les lignes du relais, code par code.
+
+    Les codes sont interrogés un par un, jamais joints : l’API refuse les
+    longues listes jointes par des virgules — prouvé le 25 décembre 2026,
+    vingt codes donnent un 403 quand un seul code et cinq codes joints
+    répondent 200, filtres et en-têtes identiques. Les lignes des codes
+    sont ensuite réunies et calculées par `calculer` du relais, inchangé ;
+    les totaux « lignes_serveur » additionnent les `count` par code et par
+    type, comme le fait le regroupement de la collecte (et comme le plafond
+    du navigateur les additionnerait — voir le rapport de relecture).
     """
     module = charger_module()
     if annee_min is None:
@@ -129,17 +166,20 @@ def relever_commune(code: str, chargeur=None, annee_min: int | None = None) -> d
             return lire_json_releve(module, module.url_page(codes_, type_bien, annee_min, page))
 
     codes = module.codes_pour(code)
-    lignes_serveur: dict[str, int] = {}
-    for type_bien in module.PREFIXES:
-        premiere = chargeur(codes, type_bien, 1)
-        compte = premiere.get("count") if isinstance(premiere, dict) else None
-        if not isinstance(compte, int) or isinstance(compte, bool) or compte < 0:
-            raise module.Refus(
-                f"première page des {type_bien} sans total « count » exploitable"
-            )
-        lignes_serveur[type_bien] = compte
+    lignes_par_type: dict[str, list] = {type_bien: [] for type_bien in module.PREFIXES}
+    lignes_serveur: dict[str, int] = {type_bien: 0 for type_bien in module.PREFIXES}
+    for code_seul in codes:
+        for type_bien in module.PREFIXES:
+            lignes, total = _paginer(module, chargeur, code_seul, type_bien)
+            lignes_par_type[type_bien].extend(lignes)
+            lignes_serveur[type_bien] += total
+    if sum(lignes_serveur.values()) > module.MAX_LIGNES:
+        raise module.Refus("le relevé dépasse le plafond de lignes lu : rien n’est publié")
 
-    resultat = module.relever(code, chargeur, annee_min=annee_min)
+    resultat = module.calculer(
+        code, codes, lignes_par_type, annee_min,
+        datetime.now(UTC).isoformat(timespec="seconds"),
+    )
     resultat["codes_interroges"] = codes
     resultat["lignes_serveur"] = lignes_serveur
     return resultat
