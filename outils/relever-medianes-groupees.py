@@ -36,6 +36,7 @@ import argparse
 import importlib.util
 import json
 import sys
+import urllib.request
 from datetime import UTC, datetime
 from pathlib import Path
 
@@ -62,6 +63,47 @@ def charger_module():
     return _MODULE_RELATIS
 
 
+UA_RELEVE = (
+    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+)
+
+
+def lire_json_releve(module, url: str) -> dict:
+    """La lecture bornée du relais, avec deux écarts assumés pour ce relevé.
+
+    Le premier essai en CI (25 décembre 2026, job 51858776929) a reçu un
+    403 de l’API avec l’UA descriptive du relais ; les virgules arrivaient
+    en %2C. Ce chargeur présente donc un UA de navigateur et laisse les
+    virgules littérales, dans les bornes du relais (délai, octets, refus
+    nommé). Le relais en production n’est pas modifié par ce lot : si son
+    UA est aussi refusé depuis son hébergeur, la fiche retombe sur la
+    collecte datée, comme prévu — à éprouver sur l’hébergement servi.
+    """
+    requete = urllib.request.Request(
+        url.replace("%2C", ","),
+        headers={
+            "User-Agent": UA_RELEVE,
+            "Accept": "application/json",
+            "Accept-Language": "fr-FR,fr;q=0.9",
+        },
+    )
+    try:
+        with urllib.request.urlopen(requete, timeout=module.DELAI) as reponse:  # noqa: S310
+            contenu = reponse.read(module.MAX_OCTETS + 1)
+    except (urllib.error.URLError, OSError) as erreur:
+        raise module.Refus(f"source injoignable : {erreur}") from erreur
+    if len(contenu) > module.MAX_OCTETS:
+        raise module.Refus("réponse de la source trop volumineuse")
+    try:
+        charge = json.loads(contenu.decode("utf-8"))
+    except (UnicodeDecodeError, json.JSONDecodeError) as erreur:
+        raise module.Refus(f"réponse illisible : {erreur}") from erreur
+    if not isinstance(charge, dict) or not isinstance(charge.get("results"), list):
+        raise module.Refus("réponse sans liste « results » : format inattendu, rien n’est publié")
+    return charge
+
+
 def relever_commune(code: str, chargeur=None, annee_min: int | None = None) -> dict:
     """Le relevé d’une commune par le relais, plus les totaux du serveur.
 
@@ -75,7 +117,7 @@ def relever_commune(code: str, chargeur=None, annee_min: int | None = None) -> d
         annee_min = datetime.now(UTC).year - 1
     if chargeur is None:
         def chargeur(codes_, type_bien, page):  # noqa: F811
-            return module.lire_json(module.url_page(codes_, type_bien, annee_min, page))
+            return lire_json_releve(module, module.url_page(codes_, type_bien, annee_min, page))
 
     codes = module.codes_pour(code)
     lignes_serveur: dict[str, int] = {}

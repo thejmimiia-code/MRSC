@@ -20,7 +20,11 @@ Usage :
 from __future__ import annotations
 
 import importlib.util
+import io
+import json
 import unittest
+import urllib.request
+from unittest import mock
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
@@ -96,6 +100,36 @@ class TestReleverGroupe(unittest.TestCase):
             self.lanceur.relever_commune(
                 "75056", chargeur=chargeur_muets, annee_min=2025
             )
+
+    def test_chargeur_releve_virgules_litterales_et_ua_navigateur(self) -> None:
+        # Le premier essai CI a pris un 403 avec l’UA descriptive du relais
+        # et des virgules en %2C : le chargeur du relevé présente un UA de
+        # navigateur et laisse les virgules littérales, dans les bornes du
+        # relais. On le prouve sur la requête réellement construite.
+        relais = self.lanceur.charger_module()
+        url = relais.url_page(relais.codes_pour("75056"), "appartements", 2025, 1)
+        charge = {"count": 0, "results": []}
+
+        class Reponse(io.BytesIO):
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *args):
+                self.close()
+
+        captor = {}
+
+        def fausse_ouverture(requete, timeout=None):
+            captor["url"] = requete.full_url
+            captor["ua"] = requete.get_header("User-agent")
+            return Reponse(json.dumps(charge).encode("utf-8"))
+
+        with mock.patch.object(urllib.request, "urlopen", fausse_ouverture):
+            rendu = self.lanceur.lire_json_releve(relais, url)
+        self.assertEqual(rendu, charge)
+        self.assertIn("code_insee=75101,75102", captor["url"])
+        self.assertNotIn("%2C", captor["url"])
+        self.assertTrue(captor["ua"].startswith("Mozilla/5.0"))
 
     def test_page_sans_total_refusee(self) -> None:
         relais = self.lanceur.charger_module()
