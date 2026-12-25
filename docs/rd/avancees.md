@@ -10,7 +10,7 @@
 
 | Mesure | Valeur |
 | --- | ---: |
-| Avancées consignées | 122 |
+| Avancées consignées | 123 |
 | Période couverte | du 2026-10-20 au 2026-12-25 |
 | Contrôles exécutables cités | 141 |
 | Initiatives du portefeuille concernées | 17 |
@@ -2992,6 +2992,29 @@ Initiatives liées : `cout-de-la-vie-et-carte`, `sources-fermees-et-registre-des
 **Suite.** Appliquer la même vigilance aux conteneurs défilants nommés existants (simulateur, tableaux d’audit) : vérifier, page par page, qu’aucun repère `region` ne partage le nom accessible de la section qui l’enveloppe — ou, à défaut, consigner l’exception avec sa raison.
 
 Initiatives liées : `documentation-rd-eva`, `optimisation-du-site`.
+
+### `actions-ci-montees-en-version-et-signees` — Un robot peut proposer une version d’action ; seule la relecture signée peut l’appliquer
+
+*Consignée le 2026-12-25.*
+
+**Constat.** Cinq propositions dependabot (`setup-python`, `upload-artifact`, `cache`, `setup-node`, `upload-pages-artifact`) restaient rouges à la même étape : la sentinelle de relecture refuse toute édition de workflow non signée, et un robot de dépendances ne consigne aucune relecture. Les versions proposées n’étaient pas en cause — les jobs arrivaient jusqu’à l’étape de relecture avant d’échouer.
+
+**Ce que cela change.** Les cinq montées de version sont appliquées avec leurs empreintes SHA complètes relevées sur les dépôts amont : `setup-python` v7.1.0 (8 workflows), `setup-node` v7.2.0, `cache` v6.1.0, `upload-artifact` v7.0.2 et `upload-pages-artifact` v5.0.1, soit 13 occurrences dans 8 fichiers, usages inchangés. Les workflows sont signés en mesure-interne : ce qu’un robot propose, la porte l’exige relu avant application. Les cinq propositions supplantées sont fermées en citant ce lot.
+
+**Preuves dans le dépôt :**
+
+- `.github/workflows/verification.yml`
+- `.github/workflows/deploy-pages.yml`
+- `.github/workflows/relecture-contenus.yml`
+- `docs/rd/journal.md`
+
+**Contrôle qui la maintient :** `python3 outils/verifier-workflows.py && python3 outils/verifier-rd-continue.py`
+
+**Limite — ce que cela ne prouve pas.** En local, `verifier-workflows.py` juge la structure des fichiers, pas le comportement des actions montées de version : seules la CI sur des runners réels et la publication qui suit la fusion éprouvent `setup-node` v7, `cache` v6 et `upload-artifact` v7. Un retour arrière, le cas échéant, est un diff de treize empreintes.
+
+**Suite.** À chaque nouvelle proposition dependabot sur les workflows, appliquer la montée ici avec sa signature de relecture plutôt que fusionner la proposition du robot ; fermer la proposition supplantée en citant le lot qui l’a remplacée.
+
+Initiatives liées : `coordination-de-tous-les-agents`.
 
 ### `prix-de-vente-releves-a-chaque-affichage` — Les prix de vente se relèvent à chaque affichage, et un panneau aux couleurs en dur devient invisible en thème sombre
 

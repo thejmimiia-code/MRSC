@@ -360,59 +360,59 @@ date_reference = 2026-11-09
 
 [[unite]]
 chemin = ".github/workflows/audit-branches.yml"
-empreinte = "bcb0fedfc7379971161bd8bcb5ae4215368a4cf4eaec77b62c62a9fc3e08ccbe"
-etat = "reference-initiale"
+empreinte = "2cad8cd8369b333d441ffcd3d09b11dc1c466799da6bcdcae049aa939c962b36"
+etat = "relu-par-agent"
 apostrophes = 0
-date_reference = 2026-11-09
+date_derniere_relecture = 2026-12-25
 
 [[unite]]
 chemin = ".github/workflows/collecte-vie-chere.yml"
-empreinte = "e65f1df65a09a03e2c28d04e78a9ca371eb096742ba10eb9027e6297220f1c71"
+empreinte = "754f07b8ee48b8e2451e60b4daaf1fd766d60934217470fee9e8ecbdebce5540"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-11-16
+date_derniere_relecture = 2026-12-25
 
 [[unite]]
 chemin = ".github/workflows/deploy-pages.yml"
-empreinte = "e8992860703fc3740381ef93b462caa5a9511d00bca21f17980e555025fc06e3"
+empreinte = "a99cc57c34468119e890e1a0d24d8d660d12fe313116e50025f9f921f45d0341"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-12-24
+date_derniere_relecture = 2026-12-25
 
 [[unite]]
 chemin = ".github/workflows/maj-simulateur.yml"
-empreinte = "3d1af35acc4b2e456f4a6c0752c72e72908b6cc9232f2412c823d7de100c8237"
-etat = "reference-initiale"
+empreinte = "dde6b63266d60f4ecf578be64d06874599dabbc1ce64f1ebb08bba833122cc01"
+etat = "relu-par-agent"
 apostrophes = 0
-date_reference = 2026-11-09
+date_derniere_relecture = 2026-12-25
 
 [[unite]]
 chemin = ".github/workflows/relecture-contenus.yml"
-empreinte = "af775ab0138ef0dc3b93decd4d6fbedd956a74fb0444537fb2465445c4559673"
-etat = "reference-initiale"
+empreinte = "78842932e2502e4fb70f8f87b86484bf73e573bd3881b37333d6297257944f05"
+etat = "relu-par-agent"
 apostrophes = 0
-date_reference = 2026-11-09
+date_derniere_relecture = 2026-12-25
 
 [[unite]]
 chemin = ".github/workflows/veille-apprentissages.yml"
-empreinte = "97cb5357a0c2e08c6fd43bf8d2e3b9a72177085b66aa8899e4e5d8436ae1367e"
+empreinte = "de7a1649603f69039eb82d4c116ffd0e87744e3cfd78c0bf25a2e7f16fbd6a18"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-12-24
+date_derniere_relecture = 2026-12-25
 
 [[unite]]
 chemin = ".github/workflows/verification.yml"
-empreinte = "5767b8086100130fe05af5a5e8a2f9354f4df68b2d24fb28435629d3bd7d3422"
+empreinte = "cbdd0091f66b10890787770d959f2157aa8f2338639ba965a549217b2c163893"
 etat = "relu-par-agent"
 apostrophes = 0
 date_derniere_relecture = 2026-12-25
 
 [[unite]]
 chemin = ".github/workflows/verifier-publication.yml"
-empreinte = "580f11b8fffd5de055d63716632ace76ae088389c0c38d92fbc1a52dcf0927fb"
-etat = "reference-initiale"
+empreinte = "32c4fd47481c2b55810577dbb21d3d4fac9225b8031647076eb513aee7097d0f"
+etat = "relu-par-agent"
 apostrophes = 0
-date_reference = 2026-11-09
+date_derniere_relecture = 2026-12-25
 urls = ["https://thejmimiia-code.github.io/MRSC/"]
 
 [[unite]]
@@ -2660,14 +2660,14 @@ date_reference = 2026-11-09
 
 [[unite]]
 chemin = "docs/rd/avancees.md"
-empreinte = "f33c2e32bf96372a48ba23b561288a3274bf34a86bb910d805f89f1d63d7b8e4"
+empreinte = "5920fa801ced98547d8ea068fbdc8da7b09e6d4ba06b936b6c4fc6a4d5fe14d9"
 etat = "relu-par-agent"
 apostrophes = 1227
 date_derniere_relecture = 2026-12-25
 
 [[unite]]
 chemin = "docs/rd/avancees.toml"
-empreinte = "629398e520c4b4095dd4a75c91e3483b25368bff555a8f4d322f60801ceb6e4c"
+empreinte = "9dc9f738bb7d51620c7b014e11aeecbd1bfc9befaf4430cb2ec7cd76e1327b16"
 etat = "relu-par-agent"
 apostrophes = 0
 date_derniere_relecture = 2026-12-25
@@ -2756,7 +2756,7 @@ urls = ["https://thejmimiia-code.github.io/MRSC/", "https://github.com/thejmimii
 
 [[unite]]
 chemin = "docs/rd/eva/graphe.dot"
-empreinte = "177154b93435000b4005fe16a848d47b84c1de07a3a8b25c183441c685fa8372"
+empreinte = "6bed59c41269e8eaa68cf102cf2befaebd893b6e5ba7ef19904bb3c324a77b03"
 etat = "relu-par-agent"
 apostrophes = 0
 date_derniere_relecture = 2026-12-25
@@ -2770,7 +2770,7 @@ date_derniere_relecture = 2026-11-14
 
 [[unite]]
 chemin = "docs/rd/eva/memoire.json"
-empreinte = "daaadd0ba080565a00ec840dbdcc33b704ccdb98b62ec2eed3b213ff87b3d965"
+empreinte = "7c685ee6c694c8fff048ee4008c48a303aa2dbdc9ff676589bd567e9f617c467"
 etat = "relu-par-agent"
 apostrophes = 0
 date_derniere_relecture = 2026-12-25
@@ -2778,7 +2778,7 @@ urls = ["https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr
 
 [[unite]]
 chemin = "docs/rd/eva/plan.md"
-empreinte = "129211f319286d7498d3a9147cc8d5f0755f0d013afe1c7b8f946c0306ddd019"
+empreinte = "af302c50e1fb722b5bbc2b6108f6e08fe8a75c007715a64f2331987780ae762a"
 etat = "relu-par-agent"
 apostrophes = 72
 date_derniere_relecture = 2026-12-25
@@ -2867,7 +2867,7 @@ date_reference = 2026-11-09
 
 [[unite]]
 chemin = "docs/rd/journal.md"
-empreinte = "e0ab72d0e59d39f55c3191ca8d0257fbcd2285b0d1409db4d5c5599c020b639d"
+empreinte = "27e60904fe7c56808aef1fb66a90fefe1700ce749198f185b8b9362f16524b83"
 etat = "relu-par-agent"
 apostrophes = 2365
 date_derniere_relecture = 2026-12-25
@@ -3495,7 +3495,7 @@ urls = ["https://thejmimiia-code.github.io/MRSC/documents.html", "https://www.jo
 
 [[unite]]
 chemin = "eva.html"
-empreinte = "12145a93bb8ed266b38c51a8b6b4351b856e7cde959e39332bed509f91ebe048"
+empreinte = "3b6e10d5f501f5e874cb778b9647805cffc39d07c63f4b947cd5958b35e38112"
 etat = "relu-par-agent"
 apostrophes = 0
 date_derniere_relecture = 2026-12-25
