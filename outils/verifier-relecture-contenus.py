@@ -62,6 +62,7 @@ RAPPORTS = (
     RACINE / "docs" / "rd" / "relecture-fraudes-declaration-2026-11-12.md",
     RACINE / "docs" / "rd" / "relecture-couts-vie-chere-2026-11-14.md",
     RACINE / "docs" / "rd" / "chiffres-actuels-temps-reel-2026-12-24.md",
+    RACINE / "docs" / "rd" / "prix-vente-direct-2026-12-25.md",
 )
 JS = RACINE / "assets" / "js" / "site.js"
 CSS = RACINE / "assets" / "css" / "site.css"
@@ -92,6 +93,9 @@ DOMAINES_SURS = {
     # Lot du 24 décembre 2026 : fiche officielle du constructeur du DGX Spark,
     # seule source primaire de ses spécifications déclarées, avec extrait daté.
     "www.nvidia.com", "nvidia.com",
+    # Lot du 25 décembre 2026 : API Données foncières du Cerema (DVF+ open data),
+    # relevée à chaque affichage de la fiche communale, extrait daté à l’appui.
+    "apidf.cerema.dev",
 }
 EDITEURS_ATTENDUS = (
     "MDN Web Docs", "W3C",
@@ -99,7 +103,7 @@ EDITEURS_ATTENDUS = (
     "Signal Spam", "33700",
     # Éditeurs publics du lot « coût de la vie », ajoutés avec leur domaine et
     # leur extrait daté comme les précédents.
-    "DGFiP", "Etalab", "data.gouv.fr", "IGN", "INSEE", "gregoiredavid", "DGCCRF",
+    "DGFiP", "Etalab", "data.gouv.fr", "IGN", "INSEE", "gregoiredavid", "DGCCRF", "Cerema",
     # Lot du 24 décembre 2026 : le dépôt amont du simulateur, même propriétaire
     # que ce site, publie l’extension ÉVA (protocole 4.2.3) ; son manifeste est
     # la seule pièce qui prouve cet adaptateur, avec son extrait daté.

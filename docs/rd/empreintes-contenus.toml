@@ -402,10 +402,10 @@ date_derniere_relecture = 2026-12-24
 
 [[unite]]
 chemin = ".github/workflows/verification.yml"
-empreinte = "3d05035837e31e2eee72b410052c624fe22811ee9b9068646a63a609aa82be12"
+empreinte = "5767b8086100130fe05af5a5e8a2f9354f4df68b2d24fb28435629d3bd7d3422"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-12-24
+date_derniere_relecture = 2026-12-25
 
 [[unite]]
 chemin = ".github/workflows/verifier-publication.yml"
@@ -552,6 +552,14 @@ empreinte = "3a1e25b9618d6bb450740a9d5e49a842accf54e9a53564fc75424a1c70a2d92f"
 etat = "reference-initiale"
 apostrophes = 0
 date_reference = 2026-11-09
+
+[[unite]]
+chemin = "api/prix-vente-live.py"
+empreinte = "69acdaebab0726ad3767227957e1a540b6305293da97bb4f4b6f955f2430dbb2"
+etat = "relu-par-agent"
+apostrophes = 0
+date_derniere_relecture = 2026-12-25
+urls = ["https://apidf.cerema.dev/dvf_opendata/mutations/", "https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres", "https://github.com/thejmimiia-code/MRSC"]
 
 [[unite]]
 chemin = "api/proxy.py"
@@ -1470,10 +1478,10 @@ date_reference = 2026-11-09
 
 [[unite]]
 chemin = "assets/css/site.css"
-empreinte = "45b620d451cd1bf5dfde5faf42a0c873d9797d9760e504eb1de6e0672fceb48e"
+empreinte = "b274a32c130ca21f0fd2c171d10c7c031fc990f16daa6cb38344c23517992be4"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-11-15
+date_derniere_relecture = 2026-12-25
 urls = ["https://thejmimiia-code.github.io/MRSC/transparence.html#licence"]
 
 [[unite]]
@@ -2308,11 +2316,11 @@ date_reference = 2026-11-09
 
 [[unite]]
 chemin = "assets/js/carte-vie-chere.js"
-empreinte = "abd8a2836ddb762e1ff12d675c744b6ecbb1629db76b800be53f1cb092c78f2b"
+empreinte = "f3436c853a3db672e7d2b63fb6ec4664b0c289ee61f2fa0f10df18d58198c48c"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-12-24
-urls = ["https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/prix-des-carburants-en-france-flux-instantane-v2/records", "https://www.data.gouv.fr/api/1/datasets/resultats-nationaux-des-observatoires-locaux-des-loyers/"]
+date_derniere_relecture = 2026-12-25
+urls = ["https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/prix-des-carburants-en-france-flux-instantane-v2/records", "https://www.data.gouv.fr/api/1/datasets/resultats-nationaux-des-observatoires-locaux-des-loyers/", "https://apidf.cerema.dev/dvf_opendata/mutations/"]
 
 [[unite]]
 chemin = "assets/js/decor-atlas.js"
@@ -2346,18 +2354,18 @@ urls = ["https://thejmimiia-code.github.io/MRSC/confidentialite.html", "https://
 
 [[unite]]
 chemin = "couts-vie-chere.html"
-empreinte = "f9e2980d8b43cd82e4b287ef355a1b32ec99d5941e079616b168ba39824b6925"
+empreinte = "7a5acd5fc08bc5b3733afb927dee6a5d09c289b80582eb5a3474612942035391"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-12-24
+date_derniere_relecture = 2026-12-25
 urls = ["https://thejmimiia-code.github.io/MRSC/couts-vie-chere.html", "https://www.data.gouv.fr/datasets/resultats-nationaux-des-observatoires-locaux-des-loyers", "https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres", "https://geo.api.gouv.fr/decoupage-administratif", "https://www.data.gouv.fr/datasets/decoupage-administratif-1", "https://www.data.gouv.fr/datasets/prix-des-carburants-en-france-flux-instantane-v2-amelioree", "https://api.insee.fr/melodi/catalog/DS_FILOSOFI_CC", "https://www.data.gouv.fr/datasets/admin-express-admin-express-cog-admin-express-cog-carto-admin-express-cog-carto-pe-admin-express-cog-carto-plus-pe"]
 
 [[unite]]
 chemin = "couts-vie-chere/contenu.txt"
-empreinte = "1d89a28978a7001133c721ad397888d3847b7aad83e1a648e5489687551a0120"
+empreinte = "08df0454c4ca7a649461f32d1fdede9f94bb14ca844ab803c4510df6d1e3551a"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-12-24
+date_derniere_relecture = 2026-12-25
 urls = ["https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres", "https://geo.api.gouv.fr/decoupage-administratif", "https://www.data.gouv.fr/datasets/decoupage-administratif-1", "https://www.data.gouv.fr/datasets/prix-des-carburants-en-france-flux-instantane-v2-amelioree", "https://www.data.gouv.fr/datasets/resultats-nationaux-des-observatoires-locaux-des-loyers", "https://api.insee.fr/melodi/catalog/DS_FILOSOFI_CC", "https://www.data.gouv.fr/datasets/admin-express-admin-express-cog-admin-express-cog-carto-admin-express-cog-carto-pe-admin-express-cog-carto-plus-pe"]
 
 [[unite]]
@@ -2652,17 +2660,17 @@ date_reference = 2026-11-09
 
 [[unite]]
 chemin = "docs/rd/avancees.md"
-empreinte = "d7181337394556b9bdf4d367a5b022a4408de843c35c973f1cec4dc226ca9279"
+empreinte = "f33c2e32bf96372a48ba23b561288a3274bf34a86bb910d805f89f1d63d7b8e4"
 etat = "relu-par-agent"
 apostrophes = 1227
-date_derniere_relecture = 2026-12-24
+date_derniere_relecture = 2026-12-25
 
 [[unite]]
 chemin = "docs/rd/avancees.toml"
-empreinte = "9784bb414ff190324459efbce710b72606a410cac9e0962101160d2478ddbc7f"
+empreinte = "629398e520c4b4095dd4a75c91e3483b25368bff555a8f4d322f60801ceb6e4c"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-12-24
+date_derniere_relecture = 2026-12-25
 
 [[unite]]
 chemin = "docs/rd/bibliotheque-skills.md"
@@ -2748,10 +2756,10 @@ urls = ["https://thejmimiia-code.github.io/MRSC/", "https://github.com/thejmimii
 
 [[unite]]
 chemin = "docs/rd/eva/graphe.dot"
-empreinte = "914005aaf953c215b23c78bccfad476e2d04500d21bca4f6852fd386aeddd86d"
+empreinte = "177154b93435000b4005fe16a848d47b84c1de07a3a8b25c183441c685fa8372"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-12-24
+date_derniere_relecture = 2026-12-25
 
 [[unite]]
 chemin = "docs/rd/eva/graphe.md"
@@ -2762,18 +2770,18 @@ date_derniere_relecture = 2026-11-14
 
 [[unite]]
 chemin = "docs/rd/eva/memoire.json"
-empreinte = "0e013f5a0bfbb0270ebd61c8ec26de575c583dfce94e2f7f57be72d6816fde59"
+empreinte = "daaadd0ba080565a00ec840dbdcc33b704ccdb98b62ec2eed3b213ff87b3d965"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-12-24
+date_derniere_relecture = 2026-12-25
 urls = ["https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary"]
 
 [[unite]]
 chemin = "docs/rd/eva/plan.md"
-empreinte = "5b30862297b6c83e18061f58c5bc1af713629dd57c762d3841bed8553368e24b"
+empreinte = "129211f319286d7498d3a9147cc8d5f0755f0d013afe1c7b8f946c0306ddd019"
 etat = "relu-par-agent"
 apostrophes = 72
-date_derniere_relecture = 2026-12-24
+date_derniere_relecture = 2026-12-25
 
 [[unite]]
 chemin = "docs/rd/eva/plan.toml"
@@ -2845,10 +2853,10 @@ urls = ["https://www.insee.fr/fr/statistiques/8739245", "https://doi.org/10.1177
 
 [[unite]]
 chemin = "docs/rd/inventaire-controles.md"
-empreinte = "72d7c01204d83ccf9373b273dab8cc6c979e114f44bfe25831351b1fd7e561f7"
+empreinte = "5f02b95535803346c06192637fb0cef91856145951449cb3b6ce01dc41aa9a11"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-12-24
+date_derniere_relecture = 2026-12-25
 
 [[unite]]
 chemin = "docs/rd/inventaire-couleurs-jetons.md"
@@ -2859,10 +2867,10 @@ date_reference = 2026-11-09
 
 [[unite]]
 chemin = "docs/rd/journal.md"
-empreinte = "9f15632d3382a7e81b9d1e728d6ba3ca4c9a9c4e95c50cc0a3bec9b44dca15ee"
+empreinte = "e0ab72d0e59d39f55c3191ca8d0257fbcd2285b0d1409db4d5c5599c020b639d"
 etat = "relu-par-agent"
 apostrophes = 2365
-date_derniere_relecture = 2026-12-24
+date_derniere_relecture = 2026-12-25
 urls = ["https://thejmimiia-code.github.io/MRSC/assets/css/site.css", "https://www.ign.fr/mag/apprendre-lire-une-carte-en-cinq-etapes", "https://www.ign.fr/publications-de-l-ign/institut/Ressources_pedagogiques/livret_decouvrez_LMDC.pdf", "https://thejmimiia-code.github.io/MRSC/", "https://github.com/AnswerDotAI/llms-txt", "https://github.com/mattpocock/skills/tree/49dd158d1076134a641b33efb035946536778336", "https://github.com/addyosmani/agent-skills/tree/1be8e34187e34647bb83adc3a1323b26ae6f6abe"]
 
 [[unite]]
@@ -2911,17 +2919,17 @@ date_derniere_relecture = 2026-12-24
 
 [[unite]]
 chemin = "docs/rd/plan-projet-complet-2026-11-11.md"
-empreinte = "551c0ad7d9e3a8a2da5fb829da3b5f2598171f0a72582ad8342dcc5c63d8379c"
+empreinte = "ee5f1d007dfd3c481b28e2b3fee90ed9d3950fe990aa23653198a298de4bd5eb"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-12-24
+date_derniere_relecture = 2026-12-25
 
 [[unite]]
 chemin = "docs/rd/plan-projet-complet-2026-11-11.toml"
-empreinte = "1b1efcbb901866a5b3a01140134ac416bfe3980cfa1b36e50c3ee835633a4661"
+empreinte = "aa8cf746bb957ed3303db9cf921bb4cfec9c23096c1966cb98da1c8a098c3032"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-12-24
+date_derniere_relecture = 2026-12-25
 
 [[unite]]
 chemin = "docs/rd/plan-site-complet-2026-11-11.md"
@@ -2973,6 +2981,14 @@ empreinte = "f482b0179f4591f0ea6db9c41d90227acb9ff3f513cc6fe14f7f8fa616deb7e2"
 etat = "reference-initiale"
 apostrophes = 0
 date_reference = 2026-11-09
+
+[[unite]]
+chemin = "docs/rd/prix-vente-direct-2026-12-25.md"
+empreinte = "7193ae067fc3a6cd560990ded5861b4254f30cc89e6292088d2b3fbf0520eed9"
+etat = "relu-par-agent"
+apostrophes = 0
+date_derniere_relecture = 2026-12-25
+urls = ["https://apidf.cerema.dev/dvf_opendata/mutations/"]
 
 [[unite]]
 chemin = "docs/rd/prospective-2027-2030.md"
@@ -3049,11 +3065,11 @@ date_derniere_relecture = 2026-12-24
 
 [[unite]]
 chemin = "docs/rd/relecture-contenus.toml"
-empreinte = "d5e09b08c3da5cd1db341d90d3058dd1c1218e10c52ad8da4a58a9bb0b321b9b"
+empreinte = "432fb745b0d1307643205d2e5955daab3b5b19fdb18bfdab93a903cdbfb31bad"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-12-24
-urls = ["https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/color-scheme", "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-color-scheme", "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/forced-colors", "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion", "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta/name/theme-color", "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html", "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html", "https://github.com/w3c/wcag/blob/main/guidelines/terms/20/relative-luminance.html", "https://www.service-public.gouv.fr/particuliers/vosdroits/F34800", "https://www.service-public.gouv.fr/particuliers/vosdroits/N31138", "https://www.service-public.gouv.fr/particuliers/vosdroits/F31324", "https://www.service-public.gouv.fr/particuliers/vosdroits/R17674", "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/page/deposer-plainte-cybermalveillance", "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/hameconnage-phishing", "https://www.signal-spam.fr/", "https://www.33700.fr/", "https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres", "https://geo.api.gouv.fr/decoupage-administratif", "https://www.data.gouv.fr/datasets/decoupage-administratif-1", "https://www.data.gouv.fr/datasets/admin-express-admin-express-cog-admin-express-cog-carto-admin-express-cog-carto-pe-admin-express-cog-carto-plus-pe", "https://www.data.gouv.fr/api/1/datasets/demandes-de-valeurs-foncieres/", "https://geo.api.gouv.fr/communes?fields=nom,code,codesPostaux,population,centre,departement", "https://api.github.com/repos/gregoiredavid/france-geojson", "https://www.data.gouv.fr/datasets/revenus-et-pauvrete-des-menages-aux-niveaux-national-et-local-revenus-localises-sociaux-et-fiscaux", "https://www.data.gouv.fr/datasets/prix-des-carburants-en-france-flux-instantane-v2-amelioree", "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/prix-des-carburants-en-france-flux-instantane-v2/exports/csv", "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/prix-des-carburants-en-france-flux-instantane-v2/records", "https://github.com/thejmimiia-code/D-mocratie-et-politique-du-peuple-pour-le-peuple-par-le-peuple/blob/HEAD/extension_eva/manifest.json", "https://github.com/thejmimiia-code/nanoGPT/blob/master/config/train_eva_r4_course4.py", "https://www.data.gouv.fr/api/1/datasets/resultats-nationaux-des-observatoires-locaux-des-loyers/", "https://www.data.gouv.fr/datasets/resultats-nationaux-des-observatoires-locaux-des-loyers", "https://api.insee.fr/melodi/catalog/DS_FILOSOFI_CC", "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=COM-69123&TIME_PERIOD=2023", "https://www.nvidia.com/en-us/products/workstations/dgx-spark/"]
+date_derniere_relecture = 2026-12-25
+urls = ["https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/color-scheme", "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-color-scheme", "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/forced-colors", "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion", "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta/name/theme-color", "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html", "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html", "https://github.com/w3c/wcag/blob/main/guidelines/terms/20/relative-luminance.html", "https://www.service-public.gouv.fr/particuliers/vosdroits/F34800", "https://www.service-public.gouv.fr/particuliers/vosdroits/N31138", "https://www.service-public.gouv.fr/particuliers/vosdroits/F31324", "https://www.service-public.gouv.fr/particuliers/vosdroits/R17674", "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/page/deposer-plainte-cybermalveillance", "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/hameconnage-phishing", "https://www.signal-spam.fr/", "https://www.33700.fr/", "https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres", "https://geo.api.gouv.fr/decoupage-administratif", "https://www.data.gouv.fr/datasets/decoupage-administratif-1", "https://www.data.gouv.fr/datasets/admin-express-admin-express-cog-admin-express-cog-carto-admin-express-cog-carto-pe-admin-express-cog-carto-plus-pe", "https://www.data.gouv.fr/api/1/datasets/demandes-de-valeurs-foncieres/", "https://geo.api.gouv.fr/communes?fields=nom,code,codesPostaux,population,centre,departement", "https://api.github.com/repos/gregoiredavid/france-geojson", "https://www.data.gouv.fr/datasets/revenus-et-pauvrete-des-menages-aux-niveaux-national-et-local-revenus-localises-sociaux-et-fiscaux", "https://www.data.gouv.fr/datasets/prix-des-carburants-en-france-flux-instantane-v2-amelioree", "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/prix-des-carburants-en-france-flux-instantane-v2/exports/csv", "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/prix-des-carburants-en-france-flux-instantane-v2/records", "https://apidf.cerema.dev/dvf_opendata/mutations/", "https://github.com/thejmimiia-code/D-mocratie-et-politique-du-peuple-pour-le-peuple-par-le-peuple/blob/HEAD/extension_eva/manifest.json", "https://github.com/thejmimiia-code/nanoGPT/blob/master/config/train_eva_r4_course4.py", "https://www.data.gouv.fr/api/1/datasets/resultats-nationaux-des-observatoires-locaux-des-loyers/", "https://www.data.gouv.fr/datasets/resultats-nationaux-des-observatoires-locaux-des-loyers", "https://api.insee.fr/melodi/catalog/DS_FILOSOFI_CC", "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=COM-69123&TIME_PERIOD=2023", "https://www.nvidia.com/en-us/products/workstations/dgx-spark/"]
 
 [[unite]]
 chemin = "docs/rd/relecture-couts-vie-chere-2026-11-14.md"
@@ -3479,18 +3495,18 @@ urls = ["https://thejmimiia-code.github.io/MRSC/documents.html", "https://www.jo
 
 [[unite]]
 chemin = "eva.html"
-empreinte = "b720c7b6f2205ce661e6a081b846725b76c92c33c94901970ffe5394c5dcfb2c"
+empreinte = "12145a93bb8ed266b38c51a8b6b4351b856e7cde959e39332bed509f91ebe048"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-12-24
+date_derniere_relecture = 2026-12-25
 urls = ["https://thejmimiia-code.github.io/MRSC/eva.html", "https://www.nvidia.com/en-us/products/workstations/dgx-spark/"]
 
 [[unite]]
 chemin = "ia-societe.html"
-empreinte = "b65c5254f6f0c238563eef1e7c640887e46426d92b083accb1faadaac3cdc59c"
+empreinte = "15694ddf8bfefd303e22353439bec5764bc73e5c20cd0f3933e7416213a22b7a"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-11-15
+date_derniere_relecture = 2026-12-25
 urls = ["https://thejmimiia-code.github.io/MRSC/ia-societe.html", "https://www.arcom.fr/sites/default/files/2025-03/Barometre-du-numerique-edition-2025.pdf", "https://www.ilo.org/publications/generative-ai-and-jobs-2025-update", "https://www.iea.org/reports/energy-and-ai/executive-summary", "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics", "https://www.oecd.org/en/topics/ai-and-work.html", "https://www.who.int/news/item/18-01-2024-who-releases-ai-ethics-and-governance-guidance-for-large-multi-modal-models", "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026", "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai", "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/rapport-activite-2025", "https://www.cybermalveillance.gouv.fr/medias/2026/09/Deck-IPSOS-2026-1409-DEF.pdf", "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/intelligence-artificielle-ia", "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/escroquerie-enfant-probleme-telephone-coucou-papa-maman", "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/hameconnage-phishing", "https://17cyber.gouv.fr/", "https://www.service-public.gouv.fr/particuliers/vosdroits/F34800", "https://www.service-public.gouv.fr/particuliers/vosdroits/F31324", "https://www.service-public.gouv.fr/particuliers/vosdroits/R17674", "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/page/deposer-plainte-cybermalveillance", "https://www.signal-spam.fr/", "https://www.33700.fr/"]
 
 [[unite]]
@@ -3758,10 +3774,10 @@ date_reference = 2026-11-09
 
 [[unite]]
 chemin = "outils/generer-fonctions-api.py"
-empreinte = "05da3d88746df195259879aa44605e38985c9bfcbc15da32c773afe202bee5b6"
+empreinte = "d96353c204e6509a5fcaf5b2a1dfcffc1b59f9d9324c2b557cef526ecef8a905"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-12-24
+date_derniere_relecture = 2026-12-25
 
 [[unite]]
 chemin = "outils/memoire-eva.py"
@@ -3870,10 +3886,10 @@ date_derniere_relecture = 2026-11-11
 
 [[unite]]
 chemin = "outils/relire-contenus.py"
-empreinte = "fa93ac59a0fa105d22af8805f5edca9dbf5a44fade3674fa0ac6e0bc9c1f24ce"
+empreinte = "222fbc3433250251e2b8a0e0e63fe9d11df403b04c87001237ae0b044b275c7b"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-12-24
+date_derniere_relecture = 2026-12-25
 
 [[unite]]
 chemin = "outils/serveur-local.py"
@@ -3898,10 +3914,10 @@ date_reference = 2026-11-09
 
 [[unite]]
 chemin = "outils/test-experience.cjs"
-empreinte = "f6ef050501dc35ee2b03d2c4c87340928dd5ed6bfb8e57e4f6f2608357ab51c8"
+empreinte = "89daae3f0eb7ee67d6b29acfe484413dad5af624c1cea2eb44a74a67e23d5395"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-11-16
+date_derniere_relecture = 2026-12-25
 
 [[unite]]
 chemin = "outils/test_annoncer_echec_graphismes.py"
@@ -4259,6 +4275,13 @@ apostrophes = 0
 date_reference = 2026-11-09
 
 [[unite]]
+chemin = "outils/test_prix_vente_live.py"
+empreinte = "235d14559cf8be065950baba2b04dec145542a5f44a6d32c259c306ec97753de"
+etat = "relu-par-agent"
+apostrophes = 0
+date_derniere_relecture = 2026-12-25
+
+[[unite]]
 chemin = "outils/test_profil_demonstration.mjs"
 empreinte = "acf67a78f8d9eba5534a7430208f925c929eea01d5b77bd0860f4d5645497abf"
 etat = "relu-par-agent"
@@ -4600,10 +4623,10 @@ urls = ["https://github.com/thejmimiia-code/MRSC/blob/main/docs/rd/protocole-ess
 
 [[unite]]
 chemin = "outils/verifier-relecture-contenus.py"
-empreinte = "8a119337b9e992f90994f17a75efc696051ceb51bbd8f4870890124c329fe1b4"
+empreinte = "09d29712ce3786197d0fe0213490374579d85b7f5336c769663e456646ce1eff"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-12-24
+date_derniere_relecture = 2026-12-25
 
 [[unite]]
 chemin = "outils/verifier-resilience-statutaire.py"

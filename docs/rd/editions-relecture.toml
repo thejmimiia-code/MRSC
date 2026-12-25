@@ -16155,3 +16155,363 @@ sources = []
 mesures = ["outils/memoire-eva.py", "outils/verifier-workflows.py", "outils/verifier-rd-continue.py"]
 constat = "La veille éditoriale hebdomadaire mesure désormais le rappel de la mémoire ÉVA (memoire-eva.py --evaluer : médiane et maximum sur dix requêtes, budget déclaré de 1 500 ms, sortie en échec si la médiane dépasse le budget), avec le même patron que ses deux autres contrôles : rapport dans le résumé de l’exécution et dans le rapport d’issue, workflow en échec si la mesure échoue. La cellule « preuve » de la ligne rappel du tableau synoptique ÉVA est alignée : mesure rejouée le 24 décembre 2026, puis à chaque veille éditoriale. Le run de veille du 24 décembre 2026 (51679935814) a été examiné : toutes ses étapes passent, l’étape d’issue sort proprement via le garde-fou has_issues déjà présent dans main."
 limite = "La mesure tourne sur le runner GitHub (machine de CI, sans réseau ni utilisateur) : sa médiane varie d’une exécution à l’autre et mesure l’index, pas la pertinence du résultat ni une réponse humaine. Les résultats ne sont publiés que dans le résumé de l’exécution tant que les issues du dépôt sont désactivées."
+
+[[edition]]
+chemin = ".github/workflows/verification.yml"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "3d05035837e31e2eee72b410052c624fe22811ee9b9068646a63a609aa82be12"
+empreinte_apres = "5767b8086100130fe05af5a5e8a2f9354f4df68b2d24fb28435629d3bd7d3422"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "w3c-contrast-minimum", "w3c-non-text-contrast", "w3c-luminance", "mdn-forced-colors"]
+mesures = []
+constat = "Relecture du lot du 25 décembre 2026 : bloc .couts-* recâblé sur les jetons du thème et vérifié par verifier-apparences ; prix de vente relevés à chaque affichage sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, extrait daté, volumes de Bourg-en-Bresse et cas des arrondissements de Paris lus le 25 décembre 2026), avec les gardes du collecteur, le relais api/prix-vente-live et le repli daté sur la collecte ; page régénérée par construire-page-couts.py."
+limite = "La lecture de la source est limitée à des appels d’une ou deux lignes : forme et totaux prouvés, mais ni la pagination complète, ni les délais, ni l’en-tête CORS attendu par le navigateur. Aucun essai navigateur n’a été fait dans ce lot ; les bancs tournent sur des fixtures. DVF reste une édition semestrielle : le direct donne les dernières ventes publiées, pas les prix du jour."
+
+[[edition]]
+chemin = "api/prix-vente-live.py"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "(absente : unite nouvelle)"
+empreinte_apres = "69acdaebab0726ad3767227957e1a540b6305293da97bb4f4b6f955f2430dbb2"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "w3c-contrast-minimum", "w3c-non-text-contrast", "w3c-luminance", "mdn-forced-colors"]
+mesures = []
+constat = "Relecture du lot du 25 décembre 2026 : bloc .couts-* recâblé sur les jetons du thème et vérifié par verifier-apparences ; prix de vente relevés à chaque affichage sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, extrait daté, volumes de Bourg-en-Bresse et cas des arrondissements de Paris lus le 25 décembre 2026), avec les gardes du collecteur, le relais api/prix-vente-live et le repli daté sur la collecte ; page régénérée par construire-page-couts.py."
+limite = "La lecture de la source est limitée à des appels d’une ou deux lignes : forme et totaux prouvés, mais ni la pagination complète, ni les délais, ni l’en-tête CORS attendu par le navigateur. Aucun essai navigateur n’a été fait dans ce lot ; les bancs tournent sur des fixtures. DVF reste une édition semestrielle : le direct donne les dernières ventes publiées, pas les prix du jour."
+
+[[edition]]
+chemin = "assets/css/site.css"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "45b620d451cd1bf5dfde5faf42a0c873d9797d9760e504eb1de6e0672fceb48e"
+empreinte_apres = "b274a32c130ca21f0fd2c171d10c7c031fc990f16daa6cb38344c23517992be4"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "w3c-contrast-minimum", "w3c-non-text-contrast", "w3c-luminance", "mdn-forced-colors"]
+mesures = []
+constat = "Relecture du lot du 25 décembre 2026 : bloc .couts-* recâblé sur les jetons du thème et vérifié par verifier-apparences ; prix de vente relevés à chaque affichage sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, extrait daté, volumes de Bourg-en-Bresse et cas des arrondissements de Paris lus le 25 décembre 2026), avec les gardes du collecteur, le relais api/prix-vente-live et le repli daté sur la collecte ; page régénérée par construire-page-couts.py."
+limite = "La lecture de la source est limitée à des appels d’une ou deux lignes : forme et totaux prouvés, mais ni la pagination complète, ni les délais, ni l’en-tête CORS attendu par le navigateur. Aucun essai navigateur n’a été fait dans ce lot ; les bancs tournent sur des fixtures. DVF reste une édition semestrielle : le direct donne les dernières ventes publiées, pas les prix du jour."
+
+[[edition]]
+chemin = "assets/js/carte-vie-chere.js"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "abd8a2836ddb762e1ff12d675c744b6ecbb1629db76b800be53f1cb092c78f2b"
+empreinte_apres = "f3436c853a3db672e7d2b63fb6ec4664b0c289ee61f2fa0f10df18d58198c48c"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "w3c-contrast-minimum", "w3c-non-text-contrast", "w3c-luminance", "mdn-forced-colors"]
+mesures = []
+constat = "Relecture du lot du 25 décembre 2026 : bloc .couts-* recâblé sur les jetons du thème et vérifié par verifier-apparences ; prix de vente relevés à chaque affichage sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, extrait daté, volumes de Bourg-en-Bresse et cas des arrondissements de Paris lus le 25 décembre 2026), avec les gardes du collecteur, le relais api/prix-vente-live et le repli daté sur la collecte ; page régénérée par construire-page-couts.py."
+limite = "La lecture de la source est limitée à des appels d’une ou deux lignes : forme et totaux prouvés, mais ni la pagination complète, ni les délais, ni l’en-tête CORS attendu par le navigateur. Aucun essai navigateur n’a été fait dans ce lot ; les bancs tournent sur des fixtures. DVF reste une édition semestrielle : le direct donne les dernières ventes publiées, pas les prix du jour."
+
+[[edition]]
+chemin = "couts-vie-chere.html"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "f9e2980d8b43cd82e4b287ef355a1b32ec99d5941e079616b168ba39824b6925"
+empreinte_apres = "7a5acd5fc08bc5b3733afb927dee6a5d09c289b80582eb5a3474612942035391"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "w3c-contrast-minimum", "w3c-non-text-contrast", "w3c-luminance", "mdn-forced-colors"]
+mesures = []
+constat = "Relecture du lot du 25 décembre 2026 : bloc .couts-* recâblé sur les jetons du thème et vérifié par verifier-apparences ; prix de vente relevés à chaque affichage sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, extrait daté, volumes de Bourg-en-Bresse et cas des arrondissements de Paris lus le 25 décembre 2026), avec les gardes du collecteur, le relais api/prix-vente-live et le repli daté sur la collecte ; page régénérée par construire-page-couts.py."
+limite = "La lecture de la source est limitée à des appels d’une ou deux lignes : forme et totaux prouvés, mais ni la pagination complète, ni les délais, ni l’en-tête CORS attendu par le navigateur. Aucun essai navigateur n’a été fait dans ce lot ; les bancs tournent sur des fixtures. DVF reste une édition semestrielle : le direct donne les dernières ventes publiées, pas les prix du jour."
+
+[[edition]]
+chemin = "couts-vie-chere/contenu.txt"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "1d89a28978a7001133c721ad397888d3847b7aad83e1a648e5489687551a0120"
+empreinte_apres = "08df0454c4ca7a649461f32d1fdede9f94bb14ca844ab803c4510df6d1e3551a"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "w3c-contrast-minimum", "w3c-non-text-contrast", "w3c-luminance", "mdn-forced-colors"]
+mesures = []
+constat = "Relecture du lot du 25 décembre 2026 : bloc .couts-* recâblé sur les jetons du thème et vérifié par verifier-apparences ; prix de vente relevés à chaque affichage sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, extrait daté, volumes de Bourg-en-Bresse et cas des arrondissements de Paris lus le 25 décembre 2026), avec les gardes du collecteur, le relais api/prix-vente-live et le repli daté sur la collecte ; page régénérée par construire-page-couts.py."
+limite = "La lecture de la source est limitée à des appels d’une ou deux lignes : forme et totaux prouvés, mais ni la pagination complète, ni les délais, ni l’en-tête CORS attendu par le navigateur. Aucun essai navigateur n’a été fait dans ce lot ; les bancs tournent sur des fixtures. DVF reste une édition semestrielle : le direct donne les dernières ventes publiées, pas les prix du jour."
+
+[[edition]]
+chemin = "docs/rd/avancees.md"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "d7181337394556b9bdf4d367a5b022a4408de843c35c973f1cec4dc226ca9279"
+empreinte_apres = "f33c2e32bf96372a48ba23b561288a3274bf34a86bb910d805f89f1d63d7b8e4"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "w3c-contrast-minimum", "w3c-non-text-contrast", "w3c-luminance", "mdn-forced-colors"]
+mesures = []
+constat = "Relecture du lot du 25 décembre 2026 : bloc .couts-* recâblé sur les jetons du thème et vérifié par verifier-apparences ; prix de vente relevés à chaque affichage sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, extrait daté, volumes de Bourg-en-Bresse et cas des arrondissements de Paris lus le 25 décembre 2026), avec les gardes du collecteur, le relais api/prix-vente-live et le repli daté sur la collecte ; page régénérée par construire-page-couts.py."
+limite = "La lecture de la source est limitée à des appels d’une ou deux lignes : forme et totaux prouvés, mais ni la pagination complète, ni les délais, ni l’en-tête CORS attendu par le navigateur. Aucun essai navigateur n’a été fait dans ce lot ; les bancs tournent sur des fixtures. DVF reste une édition semestrielle : le direct donne les dernières ventes publiées, pas les prix du jour."
+
+[[edition]]
+chemin = "docs/rd/avancees.toml"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "9784bb414ff190324459efbce710b72606a410cac9e0962101160d2478ddbc7f"
+empreinte_apres = "1a7e083d4267e5cdd7a7652c726ae1fd95ddbb610741bd0581ccdc0229b32518"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "w3c-contrast-minimum", "w3c-non-text-contrast", "w3c-luminance", "mdn-forced-colors"]
+mesures = []
+constat = "Relecture du lot du 25 décembre 2026 : bloc .couts-* recâblé sur les jetons du thème et vérifié par verifier-apparences ; prix de vente relevés à chaque affichage sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, extrait daté, volumes de Bourg-en-Bresse et cas des arrondissements de Paris lus le 25 décembre 2026), avec les gardes du collecteur, le relais api/prix-vente-live et le repli daté sur la collecte ; page régénérée par construire-page-couts.py."
+limite = "La lecture de la source est limitée à des appels d’une ou deux lignes : forme et totaux prouvés, mais ni la pagination complète, ni les délais, ni l’en-tête CORS attendu par le navigateur. Aucun essai navigateur n’a été fait dans ce lot ; les bancs tournent sur des fixtures. DVF reste une édition semestrielle : le direct donne les dernières ventes publiées, pas les prix du jour."
+
+[[edition]]
+chemin = "docs/rd/eva/graphe.dot"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "914005aaf953c215b23c78bccfad476e2d04500d21bca4f6852fd386aeddd86d"
+empreinte_apres = "177154b93435000b4005fe16a848d47b84c1de07a3a8b25c183441c685fa8372"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "w3c-contrast-minimum", "w3c-non-text-contrast", "w3c-luminance", "mdn-forced-colors"]
+mesures = []
+constat = "Relecture du lot du 25 décembre 2026 : bloc .couts-* recâblé sur les jetons du thème et vérifié par verifier-apparences ; prix de vente relevés à chaque affichage sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, extrait daté, volumes de Bourg-en-Bresse et cas des arrondissements de Paris lus le 25 décembre 2026), avec les gardes du collecteur, le relais api/prix-vente-live et le repli daté sur la collecte ; page régénérée par construire-page-couts.py."
+limite = "La lecture de la source est limitée à des appels d’une ou deux lignes : forme et totaux prouvés, mais ni la pagination complète, ni les délais, ni l’en-tête CORS attendu par le navigateur. Aucun essai navigateur n’a été fait dans ce lot ; les bancs tournent sur des fixtures. DVF reste une édition semestrielle : le direct donne les dernières ventes publiées, pas les prix du jour."
+
+[[edition]]
+chemin = "docs/rd/eva/memoire.json"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "0e013f5a0bfbb0270ebd61c8ec26de575c583dfce94e2f7f57be72d6816fde59"
+empreinte_apres = "756e1d17415f973bce9ca9f4a27decf81e0db2858c18d339d14efd51881e34d7"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "w3c-contrast-minimum", "w3c-non-text-contrast", "w3c-luminance", "mdn-forced-colors"]
+mesures = []
+constat = "Relecture du lot du 25 décembre 2026 : bloc .couts-* recâblé sur les jetons du thème et vérifié par verifier-apparences ; prix de vente relevés à chaque affichage sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, extrait daté, volumes de Bourg-en-Bresse et cas des arrondissements de Paris lus le 25 décembre 2026), avec les gardes du collecteur, le relais api/prix-vente-live et le repli daté sur la collecte ; page régénérée par construire-page-couts.py."
+limite = "La lecture de la source est limitée à des appels d’une ou deux lignes : forme et totaux prouvés, mais ni la pagination complète, ni les délais, ni l’en-tête CORS attendu par le navigateur. Aucun essai navigateur n’a été fait dans ce lot ; les bancs tournent sur des fixtures. DVF reste une édition semestrielle : le direct donne les dernières ventes publiées, pas les prix du jour."
+
+[[edition]]
+chemin = "docs/rd/eva/plan.md"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "5b30862297b6c83e18061f58c5bc1af713629dd57c762d3841bed8553368e24b"
+empreinte_apres = "129211f319286d7498d3a9147cc8d5f0755f0d013afe1c7b8f946c0306ddd019"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "w3c-contrast-minimum", "w3c-non-text-contrast", "w3c-luminance", "mdn-forced-colors"]
+mesures = []
+constat = "Relecture du lot du 25 décembre 2026 : bloc .couts-* recâblé sur les jetons du thème et vérifié par verifier-apparences ; prix de vente relevés à chaque affichage sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, extrait daté, volumes de Bourg-en-Bresse et cas des arrondissements de Paris lus le 25 décembre 2026), avec les gardes du collecteur, le relais api/prix-vente-live et le repli daté sur la collecte ; page régénérée par construire-page-couts.py."
+limite = "La lecture de la source est limitée à des appels d’une ou deux lignes : forme et totaux prouvés, mais ni la pagination complète, ni les délais, ni l’en-tête CORS attendu par le navigateur. Aucun essai navigateur n’a été fait dans ce lot ; les bancs tournent sur des fixtures. DVF reste une édition semestrielle : le direct donne les dernières ventes publiées, pas les prix du jour."
+
+[[edition]]
+chemin = "docs/rd/inventaire-controles.md"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "72d7c01204d83ccf9373b273dab8cc6c979e114f44bfe25831351b1fd7e561f7"
+empreinte_apres = "5f02b95535803346c06192637fb0cef91856145951449cb3b6ce01dc41aa9a11"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "w3c-contrast-minimum", "w3c-non-text-contrast", "w3c-luminance", "mdn-forced-colors"]
+mesures = []
+constat = "Relecture du lot du 25 décembre 2026 : bloc .couts-* recâblé sur les jetons du thème et vérifié par verifier-apparences ; prix de vente relevés à chaque affichage sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, extrait daté, volumes de Bourg-en-Bresse et cas des arrondissements de Paris lus le 25 décembre 2026), avec les gardes du collecteur, le relais api/prix-vente-live et le repli daté sur la collecte ; page régénérée par construire-page-couts.py."
+limite = "La lecture de la source est limitée à des appels d’une ou deux lignes : forme et totaux prouvés, mais ni la pagination complète, ni les délais, ni l’en-tête CORS attendu par le navigateur. Aucun essai navigateur n’a été fait dans ce lot ; les bancs tournent sur des fixtures. DVF reste une édition semestrielle : le direct donne les dernières ventes publiées, pas les prix du jour."
+
+[[edition]]
+chemin = "docs/rd/journal.md"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "9f15632d3382a7e81b9d1e728d6ba3ca4c9a9c4e95c50cc0a3bec9b44dca15ee"
+empreinte_apres = "f749df4de24590dd8f49f5c3a1d27944108ec8924ddc9dd325a3cda948a2d527"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "w3c-contrast-minimum", "w3c-non-text-contrast", "w3c-luminance", "mdn-forced-colors"]
+mesures = []
+constat = "Relecture du lot du 25 décembre 2026 : bloc .couts-* recâblé sur les jetons du thème et vérifié par verifier-apparences ; prix de vente relevés à chaque affichage sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, extrait daté, volumes de Bourg-en-Bresse et cas des arrondissements de Paris lus le 25 décembre 2026), avec les gardes du collecteur, le relais api/prix-vente-live et le repli daté sur la collecte ; page régénérée par construire-page-couts.py."
+limite = "La lecture de la source est limitée à des appels d’une ou deux lignes : forme et totaux prouvés, mais ni la pagination complète, ni les délais, ni l’en-tête CORS attendu par le navigateur. Aucun essai navigateur n’a été fait dans ce lot ; les bancs tournent sur des fixtures. DVF reste une édition semestrielle : le direct donne les dernières ventes publiées, pas les prix du jour."
+
+[[edition]]
+chemin = "docs/rd/prix-vente-direct-2026-12-25.md"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "(absente : unite nouvelle)"
+empreinte_apres = "7193ae067fc3a6cd560990ded5861b4254f30cc89e6292088d2b3fbf0520eed9"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "w3c-contrast-minimum", "w3c-non-text-contrast", "w3c-luminance", "mdn-forced-colors"]
+mesures = []
+constat = "Relecture du lot du 25 décembre 2026 : bloc .couts-* recâblé sur les jetons du thème et vérifié par verifier-apparences ; prix de vente relevés à chaque affichage sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, extrait daté, volumes de Bourg-en-Bresse et cas des arrondissements de Paris lus le 25 décembre 2026), avec les gardes du collecteur, le relais api/prix-vente-live et le repli daté sur la collecte ; page régénérée par construire-page-couts.py."
+limite = "La lecture de la source est limitée à des appels d’une ou deux lignes : forme et totaux prouvés, mais ni la pagination complète, ni les délais, ni l’en-tête CORS attendu par le navigateur. Aucun essai navigateur n’a été fait dans ce lot ; les bancs tournent sur des fixtures. DVF reste une édition semestrielle : le direct donne les dernières ventes publiées, pas les prix du jour."
+
+[[edition]]
+chemin = "docs/rd/relecture-contenus.toml"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "d5e09b08c3da5cd1db341d90d3058dd1c1218e10c52ad8da4a58a9bb0b321b9b"
+empreinte_apres = "432fb745b0d1307643205d2e5955daab3b5b19fdb18bfdab93a903cdbfb31bad"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "w3c-contrast-minimum", "w3c-non-text-contrast", "w3c-luminance", "mdn-forced-colors"]
+mesures = []
+constat = "Relecture du lot du 25 décembre 2026 : bloc .couts-* recâblé sur les jetons du thème et vérifié par verifier-apparences ; prix de vente relevés à chaque affichage sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, extrait daté, volumes de Bourg-en-Bresse et cas des arrondissements de Paris lus le 25 décembre 2026), avec les gardes du collecteur, le relais api/prix-vente-live et le repli daté sur la collecte ; page régénérée par construire-page-couts.py."
+limite = "La lecture de la source est limitée à des appels d’une ou deux lignes : forme et totaux prouvés, mais ni la pagination complète, ni les délais, ni l’en-tête CORS attendu par le navigateur. Aucun essai navigateur n’a été fait dans ce lot ; les bancs tournent sur des fixtures. DVF reste une édition semestrielle : le direct donne les dernières ventes publiées, pas les prix du jour."
+
+[[edition]]
+chemin = "eva.html"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "b720c7b6f2205ce661e6a081b846725b76c92c33c94901970ffe5394c5dcfb2c"
+empreinte_apres = "ce88684324be60b8e604931e7cd70a30b9884f1991b3502888a11cad59bd763a"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "w3c-contrast-minimum", "w3c-non-text-contrast", "w3c-luminance", "mdn-forced-colors"]
+mesures = []
+constat = "Relecture du lot du 25 décembre 2026 : bloc .couts-* recâblé sur les jetons du thème et vérifié par verifier-apparences ; prix de vente relevés à chaque affichage sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, extrait daté, volumes de Bourg-en-Bresse et cas des arrondissements de Paris lus le 25 décembre 2026), avec les gardes du collecteur, le relais api/prix-vente-live et le repli daté sur la collecte ; page régénérée par construire-page-couts.py."
+limite = "La lecture de la source est limitée à des appels d’une ou deux lignes : forme et totaux prouvés, mais ni la pagination complète, ni les délais, ni l’en-tête CORS attendu par le navigateur. Aucun essai navigateur n’a été fait dans ce lot ; les bancs tournent sur des fixtures. DVF reste une édition semestrielle : le direct donne les dernières ventes publiées, pas les prix du jour."
+
+[[edition]]
+chemin = "outils/generer-fonctions-api.py"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "05da3d88746df195259879aa44605e38985c9bfcbc15da32c773afe202bee5b6"
+empreinte_apres = "d96353c204e6509a5fcaf5b2a1dfcffc1b59f9d9324c2b557cef526ecef8a905"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "w3c-contrast-minimum", "w3c-non-text-contrast", "w3c-luminance", "mdn-forced-colors"]
+mesures = []
+constat = "Relecture du lot du 25 décembre 2026 : bloc .couts-* recâblé sur les jetons du thème et vérifié par verifier-apparences ; prix de vente relevés à chaque affichage sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, extrait daté, volumes de Bourg-en-Bresse et cas des arrondissements de Paris lus le 25 décembre 2026), avec les gardes du collecteur, le relais api/prix-vente-live et le repli daté sur la collecte ; page régénérée par construire-page-couts.py."
+limite = "La lecture de la source est limitée à des appels d’une ou deux lignes : forme et totaux prouvés, mais ni la pagination complète, ni les délais, ni l’en-tête CORS attendu par le navigateur. Aucun essai navigateur n’a été fait dans ce lot ; les bancs tournent sur des fixtures. DVF reste une édition semestrielle : le direct donne les dernières ventes publiées, pas les prix du jour."
+
+[[edition]]
+chemin = "outils/relire-contenus.py"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "fa93ac59a0fa105d22af8805f5edca9dbf5a44fade3674fa0ac6e0bc9c1f24ce"
+empreinte_apres = "222fbc3433250251e2b8a0e0e63fe9d11df403b04c87001237ae0b044b275c7b"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "w3c-contrast-minimum", "w3c-non-text-contrast", "w3c-luminance", "mdn-forced-colors"]
+mesures = []
+constat = "Relecture du lot du 25 décembre 2026 : bloc .couts-* recâblé sur les jetons du thème et vérifié par verifier-apparences ; prix de vente relevés à chaque affichage sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, extrait daté, volumes de Bourg-en-Bresse et cas des arrondissements de Paris lus le 25 décembre 2026), avec les gardes du collecteur, le relais api/prix-vente-live et le repli daté sur la collecte ; page régénérée par construire-page-couts.py."
+limite = "La lecture de la source est limitée à des appels d’une ou deux lignes : forme et totaux prouvés, mais ni la pagination complète, ni les délais, ni l’en-tête CORS attendu par le navigateur. Aucun essai navigateur n’a été fait dans ce lot ; les bancs tournent sur des fixtures. DVF reste une édition semestrielle : le direct donne les dernières ventes publiées, pas les prix du jour."
+
+[[edition]]
+chemin = "outils/test-experience.cjs"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "f6ef050501dc35ee2b03d2c4c87340928dd5ed6bfb8e57e4f6f2608357ab51c8"
+empreinte_apres = "89daae3f0eb7ee67d6b29acfe484413dad5af624c1cea2eb44a74a67e23d5395"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "w3c-contrast-minimum", "w3c-non-text-contrast", "w3c-luminance", "mdn-forced-colors"]
+mesures = []
+constat = "Relecture du lot du 25 décembre 2026 : bloc .couts-* recâblé sur les jetons du thème et vérifié par verifier-apparences ; prix de vente relevés à chaque affichage sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, extrait daté, volumes de Bourg-en-Bresse et cas des arrondissements de Paris lus le 25 décembre 2026), avec les gardes du collecteur, le relais api/prix-vente-live et le repli daté sur la collecte ; page régénérée par construire-page-couts.py."
+limite = "La lecture de la source est limitée à des appels d’une ou deux lignes : forme et totaux prouvés, mais ni la pagination complète, ni les délais, ni l’en-tête CORS attendu par le navigateur. Aucun essai navigateur n’a été fait dans ce lot ; les bancs tournent sur des fixtures. DVF reste une édition semestrielle : le direct donne les dernières ventes publiées, pas les prix du jour."
+
+[[edition]]
+chemin = "outils/test_prix_vente_live.py"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "(absente : unite nouvelle)"
+empreinte_apres = "235d14559cf8be065950baba2b04dec145542a5f44a6d32c259c306ec97753de"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "w3c-contrast-minimum", "w3c-non-text-contrast", "w3c-luminance", "mdn-forced-colors"]
+mesures = []
+constat = "Relecture du lot du 25 décembre 2026 : bloc .couts-* recâblé sur les jetons du thème et vérifié par verifier-apparences ; prix de vente relevés à chaque affichage sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, extrait daté, volumes de Bourg-en-Bresse et cas des arrondissements de Paris lus le 25 décembre 2026), avec les gardes du collecteur, le relais api/prix-vente-live et le repli daté sur la collecte ; page régénérée par construire-page-couts.py."
+limite = "La lecture de la source est limitée à des appels d’une ou deux lignes : forme et totaux prouvés, mais ni la pagination complète, ni les délais, ni l’en-tête CORS attendu par le navigateur. Aucun essai navigateur n’a été fait dans ce lot ; les bancs tournent sur des fixtures. DVF reste une édition semestrielle : le direct donne les dernières ventes publiées, pas les prix du jour."
+
+[[edition]]
+chemin = "outils/verifier-relecture-contenus.py"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "8a119337b9e992f90994f17a75efc696051ceb51bbd8f4870890124c329fe1b4"
+empreinte_apres = "09d29712ce3786197d0fe0213490374579d85b7f5336c769663e456646ce1eff"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "w3c-contrast-minimum", "w3c-non-text-contrast", "w3c-luminance", "mdn-forced-colors"]
+mesures = []
+constat = "Relecture du lot du 25 décembre 2026 : bloc .couts-* recâblé sur les jetons du thème et vérifié par verifier-apparences ; prix de vente relevés à chaque affichage sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, extrait daté, volumes de Bourg-en-Bresse et cas des arrondissements de Paris lus le 25 décembre 2026), avec les gardes du collecteur, le relais api/prix-vente-live et le repli daté sur la collecte ; page régénérée par construire-page-couts.py."
+limite = "La lecture de la source est limitée à des appels d’une ou deux lignes : forme et totaux prouvés, mais ni la pagination complète, ni les délais, ni l’en-tête CORS attendu par le navigateur. Aucun essai navigateur n’a été fait dans ce lot ; les bancs tournent sur des fixtures. DVF reste une édition semestrielle : le direct donne les dernières ventes publiées, pas les prix du jour."
+
+[[edition]]
+chemin = "docs/rd/avancees.toml"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "1a7e083d4267e5cdd7a7652c726ae1fd95ddbb610741bd0581ccdc0229b32518"
+empreinte_apres = "629398e520c4b4095dd4a75c91e3483b25368bff555a8f4d322f60801ceb6e4c"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "w3c-contrast-minimum", "w3c-non-text-contrast", "w3c-luminance", "mdn-forced-colors"]
+mesures = []
+constat = "Relecture du lot du 25 décembre 2026 : bloc .couts-* recâblé sur les jetons du thème et vérifié par verifier-apparences ; prix de vente relevés à chaque affichage sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, extrait daté, volumes de Bourg-en-Bresse et cas des arrondissements de Paris lus le 25 décembre 2026), avec les gardes du collecteur, le relais api/prix-vente-live et le repli daté sur la collecte ; page régénérée par construire-page-couts.py."
+limite = "La lecture de la source est limitée à des appels d’une ou deux lignes : forme et totaux prouvés, mais ni la pagination complète, ni les délais, ni l’en-tête CORS attendu par le navigateur. Aucun essai navigateur n’a été fait dans ce lot ; les bancs tournent sur des fixtures. DVF reste une édition semestrielle : le direct donne les dernières ventes publiées, pas les prix du jour."
+
+[[edition]]
+chemin = "docs/rd/eva/memoire.json"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "756e1d17415f973bce9ca9f4a27decf81e0db2858c18d339d14efd51881e34d7"
+empreinte_apres = "e41da7f0f547d01c8c15ad818a583bbf5eb8ee611137b7969816ed7c612f000c"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "w3c-contrast-minimum", "w3c-non-text-contrast", "w3c-luminance", "mdn-forced-colors"]
+mesures = []
+constat = "Relecture du lot du 25 décembre 2026 : bloc .couts-* recâblé sur les jetons du thème et vérifié par verifier-apparences ; prix de vente relevés à chaque affichage sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, extrait daté, volumes de Bourg-en-Bresse et cas des arrondissements de Paris lus le 25 décembre 2026), avec les gardes du collecteur, le relais api/prix-vente-live et le repli daté sur la collecte ; page régénérée par construire-page-couts.py."
+limite = "La lecture de la source est limitée à des appels d’une ou deux lignes : forme et totaux prouvés, mais ni la pagination complète, ni les délais, ni l’en-tête CORS attendu par le navigateur. Aucun essai navigateur n’a été fait dans ce lot ; les bancs tournent sur des fixtures. DVF reste une édition semestrielle : le direct donne les dernières ventes publiées, pas les prix du jour."
+
+[[edition]]
+chemin = "docs/rd/journal.md"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "f749df4de24590dd8f49f5c3a1d27944108ec8924ddc9dd325a3cda948a2d527"
+empreinte_apres = "e0ab72d0e59d39f55c3191ca8d0257fbcd2285b0d1409db4d5c5599c020b639d"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "w3c-contrast-minimum", "w3c-non-text-contrast", "w3c-luminance", "mdn-forced-colors"]
+mesures = []
+constat = "Relecture du lot du 25 décembre 2026 : bloc .couts-* recâblé sur les jetons du thème et vérifié par verifier-apparences ; prix de vente relevés à chaque affichage sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, extrait daté, volumes de Bourg-en-Bresse et cas des arrondissements de Paris lus le 25 décembre 2026), avec les gardes du collecteur, le relais api/prix-vente-live et le repli daté sur la collecte ; page régénérée par construire-page-couts.py."
+limite = "La lecture de la source est limitée à des appels d’une ou deux lignes : forme et totaux prouvés, mais ni la pagination complète, ni les délais, ni l’en-tête CORS attendu par le navigateur. Aucun essai navigateur n’a été fait dans ce lot ; les bancs tournent sur des fixtures. DVF reste une édition semestrielle : le direct donne les dernières ventes publiées, pas les prix du jour."
+
+[[edition]]
+chemin = "eva.html"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "ce88684324be60b8e604931e7cd70a30b9884f1991b3502888a11cad59bd763a"
+empreinte_apres = "244b9ea0885d2f595753f958c864f0ac3ef076fc46bcc390ab40caf38d6a1009"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "w3c-contrast-minimum", "w3c-non-text-contrast", "w3c-luminance", "mdn-forced-colors"]
+mesures = []
+constat = "Relecture du lot du 25 décembre 2026 : bloc .couts-* recâblé sur les jetons du thème et vérifié par verifier-apparences ; prix de vente relevés à chaque affichage sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, extrait daté, volumes de Bourg-en-Bresse et cas des arrondissements de Paris lus le 25 décembre 2026), avec les gardes du collecteur, le relais api/prix-vente-live et le repli daté sur la collecte ; page régénérée par construire-page-couts.py."
+limite = "La lecture de la source est limitée à des appels d’une ou deux lignes : forme et totaux prouvés, mais ni la pagination complète, ni les délais, ni l’en-tête CORS attendu par le navigateur. Aucun essai navigateur n’a été fait dans ce lot ; les bancs tournent sur des fixtures. DVF reste une édition semestrielle : le direct donne les dernières ventes publiées, pas les prix du jour."
+
+[[edition]]
+chemin = "ia-societe.html"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "b65c5254f6f0c238563eef1e7c640887e46426d92b083accb1faadaac3cdc59c"
+empreinte_apres = "15694ddf8bfefd303e22353439bec5764bc73e5c20cd0f3933e7416213a22b7a"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "w3c-contrast-minimum", "w3c-non-text-contrast", "w3c-luminance", "mdn-forced-colors"]
+mesures = []
+constat = "Relecture du lot du 25 décembre 2026 : bloc .couts-* recâblé sur les jetons du thème et vérifié par verifier-apparences ; prix de vente relevés à chaque affichage sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, extrait daté, volumes de Bourg-en-Bresse et cas des arrondissements de Paris lus le 25 décembre 2026), avec les gardes du collecteur, le relais api/prix-vente-live et le repli daté sur la collecte ; page régénérée par construire-page-couts.py."
+limite = "La lecture de la source est limitée à des appels d’une ou deux lignes : forme et totaux prouvés, mais ni la pagination complète, ni les délais, ni l’en-tête CORS attendu par le navigateur. Aucun essai navigateur n’a été fait dans ce lot ; les bancs tournent sur des fixtures. DVF reste une édition semestrielle : le direct donne les dernières ventes publiées, pas les prix du jour."
+
+[[edition]]
+chemin = "docs/rd/eva/memoire.json"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "e41da7f0f547d01c8c15ad818a583bbf5eb8ee611137b7969816ed7c612f000c"
+empreinte_apres = "daaadd0ba080565a00ec840dbdcc33b704ccdb98b62ec2eed3b213ff87b3d965"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "w3c-contrast-minimum", "w3c-non-text-contrast", "w3c-luminance", "mdn-forced-colors"]
+mesures = []
+constat = "Relecture du lot du 25 décembre 2026 : bloc .couts-* recâblé sur les jetons du thème et vérifié par verifier-apparences ; prix de vente relevés à chaque affichage sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, extrait daté, volumes de Bourg-en-Bresse et cas des arrondissements de Paris lus le 25 décembre 2026), avec les gardes du collecteur, le relais api/prix-vente-live et le repli daté sur la collecte ; page régénérée par construire-page-couts.py."
+limite = "La lecture de la source est limitée à des appels d’une ou deux lignes : forme et totaux prouvés, mais ni la pagination complète, ni les délais, ni l’en-tête CORS attendu par le navigateur. Aucun essai navigateur n’a été fait dans ce lot ; les bancs tournent sur des fixtures. DVF reste une édition semestrielle : le direct donne les dernières ventes publiées, pas les prix du jour."
+
+[[edition]]
+chemin = "docs/rd/plan-projet-complet-2026-11-11.md"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "551c0ad7d9e3a8a2da5fb829da3b5f2598171f0a72582ad8342dcc5c63d8379c"
+empreinte_apres = "ee5f1d007dfd3c481b28e2b3fee90ed9d3950fe990aa23653198a298de4bd5eb"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "w3c-contrast-minimum", "w3c-non-text-contrast", "w3c-luminance", "mdn-forced-colors"]
+mesures = []
+constat = "Relecture du lot du 25 décembre 2026 : bloc .couts-* recâblé sur les jetons du thème et vérifié par verifier-apparences ; prix de vente relevés à chaque affichage sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, extrait daté, volumes de Bourg-en-Bresse et cas des arrondissements de Paris lus le 25 décembre 2026), avec les gardes du collecteur, le relais api/prix-vente-live et le repli daté sur la collecte ; page régénérée par construire-page-couts.py."
+limite = "La lecture de la source est limitée à des appels d’une ou deux lignes : forme et totaux prouvés, mais ni la pagination complète, ni les délais, ni l’en-tête CORS attendu par le navigateur. Aucun essai navigateur n’a été fait dans ce lot ; les bancs tournent sur des fixtures. DVF reste une édition semestrielle : le direct donne les dernières ventes publiées, pas les prix du jour."
+
+[[edition]]
+chemin = "docs/rd/plan-projet-complet-2026-11-11.toml"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "1b1efcbb901866a5b3a01140134ac416bfe3980cfa1b36e50c3ee835633a4661"
+empreinte_apres = "aa8cf746bb957ed3303db9cf921bb4cfec9c23096c1966cb98da1c8a098c3032"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "w3c-contrast-minimum", "w3c-non-text-contrast", "w3c-luminance", "mdn-forced-colors"]
+mesures = []
+constat = "Relecture du lot du 25 décembre 2026 : bloc .couts-* recâblé sur les jetons du thème et vérifié par verifier-apparences ; prix de vente relevés à chaque affichage sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, extrait daté, volumes de Bourg-en-Bresse et cas des arrondissements de Paris lus le 25 décembre 2026), avec les gardes du collecteur, le relais api/prix-vente-live et le repli daté sur la collecte ; page régénérée par construire-page-couts.py."
+limite = "La lecture de la source est limitée à des appels d’une ou deux lignes : forme et totaux prouvés, mais ni la pagination complète, ni les délais, ni l’en-tête CORS attendu par le navigateur. Aucun essai navigateur n’a été fait dans ce lot ; les bancs tournent sur des fixtures. DVF reste une édition semestrielle : le direct donne les dernières ventes publiées, pas les prix du jour."
+
+[[edition]]
+chemin = "eva.html"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "244b9ea0885d2f595753f958c864f0ac3ef076fc46bcc390ab40caf38d6a1009"
+empreinte_apres = "12145a93bb8ed266b38c51a8b6b4351b856e7cde959e39332bed509f91ebe048"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "w3c-contrast-minimum", "w3c-non-text-contrast", "w3c-luminance", "mdn-forced-colors"]
+mesures = []
+constat = "Relecture du lot du 25 décembre 2026 : bloc .couts-* recâblé sur les jetons du thème et vérifié par verifier-apparences ; prix de vente relevés à chaque affichage sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, extrait daté, volumes de Bourg-en-Bresse et cas des arrondissements de Paris lus le 25 décembre 2026), avec les gardes du collecteur, le relais api/prix-vente-live et le repli daté sur la collecte ; page régénérée par construire-page-couts.py."
+limite = "La lecture de la source est limitée à des appels d’une ou deux lignes : forme et totaux prouvés, mais ni la pagination complète, ni les délais, ni l’en-tête CORS attendu par le navigateur. Aucun essai navigateur n’a été fait dans ce lot ; les bancs tournent sur des fixtures. DVF reste une édition semestrielle : le direct donne les dernières ventes publiées, pas les prix du jour."

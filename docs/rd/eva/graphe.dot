@@ -8,6 +8,7 @@ digraph memoire {
   ".github/workflows/maj-simulateur.yml" [shape=plaintext, label=".github/workflows/maj-simulateur.yml"];
   ".github/workflows/verification.yml" [shape=plaintext, label=".github/workflows/verification.yml"];
   "AGENTS.md" [shape=plaintext, label="AGENTS.md"];
+  "api/prix-vente-live.py" [shape=plaintext, label="api/prix-vente-live.py"];
   "api/verifier-source.py" [shape=plaintext, label="api/verifier-source.py"];
   "assets/css/anglais-aventure.css" [shape=plaintext, label="assets/css/anglais-aventure.css"];
   "assets/css/site.css" [shape=plaintext, label="assets/css/site.css"];
@@ -79,6 +80,7 @@ digraph memoire {
   "avancee:plan-projet-complet-2026-11-11" [shape=note, label="avancee:plan-projet-complet-2026-11-11"];
   "avancee:plan-site-complet-2026-11-11" [shape=note, label="avancee:plan-site-complet-2026-11-11"];
   "avancee:portail-declare-ou-erreur" [shape=note, label="avancee:portail-declare-ou-erreur"];
+  "avancee:prix-de-vente-releves-a-chaque-affichage" [shape=note, label="avancee:prix-de-vente-releves-a-chaque-affichage"];
   "avancee:publication-lot-site-2026-11-11" [shape=note, label="avancee:publication-lot-site-2026-11-11"];
   "avancee:rangees-incompletes-chiffrees" [shape=note, label="avancee:rangees-incompletes-chiffrees"];
   "avancee:refus-de-source-illisible" [shape=note, label="avancee:refus-de-source-illisible"];
@@ -307,6 +309,7 @@ digraph memoire {
   "outils/test_mutations_securite.py" [shape=plaintext, label="outils/test_mutations_securite.py"];
   "outils/test_paliers_affichage.py" [shape=plaintext, label="outils/test_paliers_affichage.py"];
   "outils/test_placement_panneau.mjs" [shape=plaintext, label="outils/test_placement_panneau.mjs"];
+  "outils/test_prix_vente_live.py" [shape=plaintext, label="outils/test_prix_vente_live.py"];
   "outils/test_rapporter_mesure_grilles.py" [shape=plaintext, label="outils/test_rapporter_mesure_grilles.py"];
   "outils/test_reproductibilite_artefacts.py" [shape=plaintext, label="outils/test_reproductibilite_artefacts.py"];
   "outils/test_sources_refusees.py" [shape=plaintext, label="outils/test_sources_refusees.py"];
@@ -596,6 +599,10 @@ digraph memoire {
   "avancee:portail-declare-ou-erreur" -> "docs/apprentissage/catalogue.toml" [label="prouvée par"];
   "avancee:portail-declare-ou-erreur" -> "outils/auditer-prototypes.py" [label="prouvée par"];
   "avancee:portail-declare-ou-erreur" -> "outils/test_audit_prototypes.py" [label="prouvée par"];
+  "avancee:prix-de-vente-releves-a-chaque-affichage" -> "api/prix-vente-live.py" [label="prouvée par"];
+  "avancee:prix-de-vente-releves-a-chaque-affichage" -> "assets/css/site.css" [label="prouvée par"];
+  "avancee:prix-de-vente-releves-a-chaque-affichage" -> "assets/js/carte-vie-chere.js" [label="prouvée par"];
+  "avancee:prix-de-vente-releves-a-chaque-affichage" -> "outils/test_prix_vente_live.py" [label="prouvée par"];
   "avancee:publication-lot-site-2026-11-11" -> ".github/workflows/deploy-pages.yml" [label="prouvée par"];
   "avancee:publication-lot-site-2026-11-11" -> "docs/rd/journal.md" [label="prouvée par"];
   "avancee:publication-lot-site-2026-11-11" -> "docs/rd/plan-projet-complet-2026-11-11.md" [label="prouvée par"];
@@ -934,6 +941,7 @@ digraph memoire {
   "branche:coordination-de-tous-les-agents" -> "phase:memoire-trois-horizons" [label="servie par"];
   "branche:cout-de-la-vie-et-carte" -> "avancee:chercher-une-ville-et-zoomer-jusqu-a-elle" [label="a produit"];
   "branche:cout-de-la-vie-et-carte" -> "avancee:cinquante-deux-agglomerations-un-code-ecarte" [label="a produit"];
+  "branche:cout-de-la-vie-et-carte" -> "avancee:prix-de-vente-releves-a-chaque-affichage" [label="a produit"];
   "branche:cout-de-la-vie-et-carte" -> "avancee:une-absence-de-donnee-doit-dire-pourquoi" [label="a produit"];
   "branche:cout-de-la-vie-et-carte" -> "avancee:une-maille-qu-on-ne-peut-pas-tenir-ne-se-simule-pas" [label="a produit"];
   "branche:cout-de-la-vie-et-carte" -> "avancee:une-page-qu-on-ne-trouve-pas-n-existe-pas" [label="a produit"];

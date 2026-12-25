@@ -14,7 +14,7 @@
 [meta]
 version = 1
 date_relecture = 2026-11-07
-dates_lots = [2026-11-07, 2026-11-12, 2026-11-14, 2026-11-16, 2026-12-24]
+dates_lots = [2026-11-07, 2026-11-12, 2026-11-14, 2026-11-16, 2026-12-24, 2026-12-25]
 auteur = "agent"
 lot = "apparences-du-7-novembre-2026-et-declaration-fraudes-du-12-novembre-2026-et-cout-de-la-vie-du-14-novembre-2026"
 statut = "relu-par-agent-sources-confrontees"
@@ -739,6 +739,17 @@ consulte_le = 2026-12-24
 ancre = "code_departement"
 permet = "Prouver la forme JSON des enregistrements relevés à chaque affichage — `total_count` et lignes par station avec `code_departement` et prix — ainsi que le volume annoncé par la source le jour du relevé (9 853 stations)."
 limites = "Un appel limité à trois lignes ne prouve ni la pagination complète (1 000 lignes par page suivies jusqu’à `total_count`), ni les délais de réponse, ni l’en-tête CORS attendu par le relevé direct depuis le navigateur. Le volume annoncé peut varier d’un relevé à l’autre sans que le schéma change ; seuls les refus écrits du banc gardent le relevé honnête."
+
+[[source]]
+id = "cerema-api-dvf-mutations"
+extrait = "docs/rd/sources-primaires/cerema-api-dvf-mutations.txt"
+editeur = "Cerema (DGALN), d’après DGFiP"
+titre = "API Données foncières — mutations DVF+ open data"
+url = "https://apidf.cerema.dev/dvf_opendata/mutations/"
+consulte_le = 2026-12-25
+ancre = "valeurfonc"
+permet = "Prouver la forme JSON des mutations DVF+ relevées à chaque affichage — `count` et pagination, `libnatmut`, `valeurfonc`, `sbati`, `codtypbien` — ainsi que les filtres par commune, année, type et nature, et les volumes annoncés pour Bourg-en-Bresse le jour du relevé (690 appartements, 169 maisons depuis 2025)."
+limites = "Des appels limités à deux lignes prouvent la forme et les totaux annoncés, pas la pagination complète, ni les délais, ni l’en-tête CORS attendu par le relevé direct depuis le navigateur. La fidélité du retraitement Cerema au fichier DGFiP n’est pas éprouvée ici : la licence et la fréquence semestrielles restent celles de la fiche DVF. Le paramètre `fields` demandé n’a pas réduit les enregistrements rendus."
 
 [[source]]
 id = "amont-extension-eva"
