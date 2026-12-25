@@ -2770,7 +2770,7 @@ date_derniere_relecture = 2026-11-14
 
 [[unite]]
 chemin = "docs/rd/eva/memoire.json"
-empreinte = "6eed458c0462b3d9c8e5e7272f83fb0e7f6b4d3d1fdf3c2fc67493e576deb605"
+empreinte = "f5dbe0454030179fe8828ac4e1f63f1d07571b9426807ddf6b149f04f3df2f59"
 etat = "relu-par-agent"
 apostrophes = 0
 date_derniere_relecture = 2026-12-25
@@ -2867,7 +2867,7 @@ date_reference = 2026-11-09
 
 [[unite]]
 chemin = "docs/rd/journal.md"
-empreinte = "13d214ade4eef3b5febe2e2d4e61d141e0a15a9fb106e6ea144ac9f5bc6b3dff"
+empreinte = "8043327c121359cca0328cced67189335194334025481630c66457a747d3fde0"
 etat = "relu-par-agent"
 apostrophes = 2365
 date_derniere_relecture = 2026-12-25
@@ -3503,7 +3503,7 @@ urls = ["https://thejmimiia-code.github.io/MRSC/documents.html", "https://www.jo
 
 [[unite]]
 chemin = "eva.html"
-empreinte = "4100bbd90d4e46fd32d3220e3a5e88b92ab9b595d7a743f0d17cdd9d0fed768f"
+empreinte = "da11f2c168c00179fe1b62d82ed379f84d03284e6fa80a9a7927dd44ec1ba6d5"
 etat = "relu-par-agent"
 apostrophes = 0
 date_derniere_relecture = 2026-12-25
@@ -3922,7 +3922,7 @@ date_reference = 2026-11-09
 
 [[unite]]
 chemin = "outils/test-experience.cjs"
-empreinte = "89daae3f0eb7ee67d6b29acfe484413dad5af624c1cea2eb44a74a67e23d5395"
+empreinte = "e9b53efca9a5c8e29be078af1cef353a1840d64957ae5c584246fd80ef40f20c"
 etat = "relu-par-agent"
 apostrophes = 0
 date_derniere_relecture = 2026-12-25
