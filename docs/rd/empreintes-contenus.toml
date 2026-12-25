@@ -2770,7 +2770,7 @@ date_derniere_relecture = 2026-11-14
 
 [[unite]]
 chemin = "docs/rd/eva/memoire.json"
-empreinte = "756e1d17415f973bce9ca9f4a27decf81e0db2858c18d339d14efd51881e34d7"
+empreinte = "e41da7f0f547d01c8c15ad818a583bbf5eb8ee611137b7969816ed7c612f000c"
 etat = "relu-par-agent"
 apostrophes = 0
 date_derniere_relecture = 2026-12-25
@@ -2867,7 +2867,7 @@ date_reference = 2026-11-09
 
 [[unite]]
 chemin = "docs/rd/journal.md"
-empreinte = "f749df4de24590dd8f49f5c3a1d27944108ec8924ddc9dd325a3cda948a2d527"
+empreinte = "e0ab72d0e59d39f55c3191ca8d0257fbcd2285b0d1409db4d5c5599c020b639d"
 etat = "relu-par-agent"
 apostrophes = 2365
 date_derniere_relecture = 2026-12-25
@@ -3495,7 +3495,7 @@ urls = ["https://thejmimiia-code.github.io/MRSC/documents.html", "https://www.jo
 
 [[unite]]
 chemin = "eva.html"
-empreinte = "ce88684324be60b8e604931e7cd70a30b9884f1991b3502888a11cad59bd763a"
+empreinte = "244b9ea0885d2f595753f958c864f0ac3ef076fc46bcc390ab40caf38d6a1009"
 etat = "relu-par-agent"
 apostrophes = 0
 date_derniere_relecture = 2026-12-25
@@ -3503,10 +3503,10 @@ urls = ["https://thejmimiia-code.github.io/MRSC/eva.html", "https://www.nvidia.c
 
 [[unite]]
 chemin = "ia-societe.html"
-empreinte = "b65c5254f6f0c238563eef1e7c640887e46426d92b083accb1faadaac3cdc59c"
+empreinte = "15694ddf8bfefd303e22353439bec5764bc73e5c20cd0f3933e7416213a22b7a"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-11-15
+date_derniere_relecture = 2026-12-25
 urls = ["https://thejmimiia-code.github.io/MRSC/ia-societe.html", "https://www.arcom.fr/sites/default/files/2025-03/Barometre-du-numerique-edition-2025.pdf", "https://www.ilo.org/publications/generative-ai-and-jobs-2025-update", "https://www.iea.org/reports/energy-and-ai/executive-summary", "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics", "https://www.oecd.org/en/topics/ai-and-work.html", "https://www.who.int/news/item/18-01-2024-who-releases-ai-ethics-and-governance-guidance-for-large-multi-modal-models", "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026", "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai", "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/rapport-activite-2025", "https://www.cybermalveillance.gouv.fr/medias/2026/09/Deck-IPSOS-2026-1409-DEF.pdf", "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/intelligence-artificielle-ia", "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/escroquerie-enfant-probleme-telephone-coucou-papa-maman", "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/hameconnage-phishing", "https://17cyber.gouv.fr/", "https://www.service-public.gouv.fr/particuliers/vosdroits/F34800", "https://www.service-public.gouv.fr/particuliers/vosdroits/F31324", "https://www.service-public.gouv.fr/particuliers/vosdroits/R17674", "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/page/deposer-plainte-cybermalveillance", "https://www.signal-spam.fr/", "https://www.33700.fr/"]
 
 [[unite]]
