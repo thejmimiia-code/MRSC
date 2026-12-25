@@ -1,0 +1,84 @@
+name: Relevé — médianes regroupées en direct
+
+# La relecture du 25 décembre 2026 a établi que le paramètre « code_insee »
+# répété ne garde que sa dernière valeur : les médianes regroupées de Paris,
+# Lyon et Marseille ne se relisent pas à la main, vingt arrondissements
+# donnant des milliers de lignes à paginer. Ce job fait tourner le relais
+# du site contre l’API réelle — le seul endroit où le réseau existe — et
+# commite le relevé JSON sous docs/rd/, avec sa date, pour que la relecture
+# suivante parte des chiffres paginés plutôt que d’une transcription.
+#
+# Il ne commite jamais sur main : une donnée non relue ne s’y publie pas.
+# Déclenché depuis une branche de lot, le relevé va sur cette branche ;
+# un repository_dispatch peut nommer sa branche (« branche ») ; depuis
+# main, il part sur « releve/medianes-groupees », d’où une proposition de
+# fusion le fait entrer après relecture. Le JSON commité ne redéclenche pas
+# le job : les chemins ci-dessous ne le contiennent pas.
+
+on:
+  push:
+    paths:
+      - "outils/relever-medianes-groupees.py"
+      - "outils/test_relever_medianes_groupees.py"
+      - "api/prix-vente-live.py"
+      - ".github/workflows/releve-medianes.yml"
+  workflow_dispatch:
+  repository_dispatch:
+    types: [releve-medianes]
+
+permissions:
+  contents: write
+
+jobs:
+  releve:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Récupérer les sources
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.client_payload.ref || github.ref }}
+
+      - name: Installer Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Éprouver le lanceur et le relais avant de relever
+        run: |
+          python3 outils/test_relever_medianes_groupees.py
+          python3 outils/test_prix_vente_live.py
+
+      - name: Relever les médianes regroupées (API Cerema, via le relais)
+        run: |
+          set +e
+          python3 outils/relever-medianes-groupees.py --sortie docs/rd/releve-medianes-groupees.json 75056 69123 13055 >"$RUNNER_TEMP/releve.log" 2>&1
+          code=$?
+          set -e
+          tail -n 20 "$RUNNER_TEMP/releve.log"
+          if [ "$code" -ne 0 ]; then
+            tail -n 12 "$RUNNER_TEMP/releve.log" | cut -c1-800 | while IFS= read -r ligne; do
+              echo "::error title=Relevé des médianes::$ligne"
+            done
+            exit "$code"
+          fi
+
+      - name: Commiter le relevé sur sa branche
+        env:
+          BRANCHE: ${{ github.event.client_payload.branche }}
+        run: |
+          if [ -z "$BRANCHE" ]; then
+            if [ "${{ github.ref_name }}" = "main" ]; then
+              BRANCHE="releve/medianes-groupees"
+            else
+              BRANCHE="${{ github.ref_name }}"
+            fi
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/rd/releve-medianes-groupees.json
+          if git diff --cached --quiet; then
+            echo "Relevé inchangé : rien à commiter."
+            exit 0
+          fi
+          git commit -m "Relevé des médianes regroupées en direct (job releve-medianes)"
+          git push origin "HEAD:refs/heads/$BRANCHE"
