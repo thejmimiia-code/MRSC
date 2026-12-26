@@ -19826,3 +19826,39 @@ sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "data-gouv-loyers-api", 
 mesures = []
 constat = "Relecture du 26 décembre 2026 de la fraîcheur des chiffres publiés (sources cerema-api-dvf-mutations https://apidf.cerema.dev/dvf_opendata/mutations/ , data-gouv-dvf https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres , data-gouv-loyers-api https://www.data.gouv.fr/api/1/datasets/resultats-nationaux-des-observatoires-locaux-des-loyers/ , insee-melodi-filosofi-catalog https://api.insee.fr/melodi/catalog/DS_FILOSOFI_CC , data-gouv-carburants https://www.data.gouv.fr/datasets/prix-des-carburants-en-france-flux-instantane-v2-amelioree , rapport daté docs/rd/fraicheur-des-chiffres-2026-12-26.md) : la collecte mensuelle planifiée tournait depuis novembre 2026 (découverte du dernier millésime, provenance signée par le job, proposition de fusion automatique) mais sa proposition n’était jamais fusionnée — celle du 2 décembre est restée ouverte 24 jours, le site servant les données du 15 novembre et aucun revenu communal. Collecte relancée le 26 décembre 2026 (run 51976772558) : proposition #338 vérifiée sur ses millésimes (DVF édition d’octobre 2026, loyers 2025 — le 2026 n’est pas publié —, FiLoSoFi 2023 édition du 6 août 2026, revenus entrés : 98 fichiers) et fusionnée dans main ; #321 fermée comme supplantée. Le job de relevé des médianes regroupées reçoit la même permanence : planification le 5 de chaque mois, provenance auto-signée et proposition de fusion depuis main. Inventaire resynchronisé (778 unités), plan complet à 861 fichiers, mémoire régénérée (562 entrées)."
 limite = "La permanence des fichiers datés tient au geste mensuel de fusionner la proposition de collecte (signature déjà portée par le job) ; sans lui, ils vieillissent — cas des 15 novembre au 26 décembre 2026. L’amont fait la loi des millésimes : loyers 2026 attendus début 2027, DVF 2026 complet en avril 2027, FiLoSoFi 2024 à la prochaine édition INSEE. Les contours du fond de carte restent l’édition 2018, vérifiés chaque mois sans régénération ; le CORS du relevé direct navigateur reste non isolé et Paris regroupé retombe sur la collecte datée."
+
+[[edition]]
+chemin = "docs/rd/eva/memoire.json"
+date = 2026-12-26
+auteur = "agent"
+empreinte_avant = "f1f6a7e2c2efa00deaadf4dc29a808c24af2dc324bb421aa95bca4266bb7cf7b"
+empreinte_apres = "f9e7a441247550838f8f533e99b582af9e25679a428931a3234e0df2c6292666"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "data-gouv-loyers-api", "insee-melodi-filosofi-catalog", "data-gouv-carburants"]
+mesures = []
+constat = "Relecture du 26 décembre 2026, correctif du lot de fraîcheur après l’échec du job graphismes (run 51977397825, sources du lot : cerema-api-dvf-mutations, data-gouv-dvf, data-gouv-loyers-api, insee-melodi-filosofi-catalog, data-gouv-carburants) : même signature qu’au lot du 25 décembre — fond lu à 0,055 en pleine transition de 0,15 s contre 0,13 attendu — malgré la stabilité à deux lectures ajoutée alors. L’essai d’habillage des commandes exige désormais trois lectures identiques espacées de 100 ms et au moins 500 ms écoulées depuis le basculement avant de tenir le fond pour final ; le correctif est consigné au journal et la mémoire ÉVA est régénérée sur le corpus modifié (562 entrées)."
+limite = "Le correctif borne le faux stable (valeur figée entre deux lectures sous charge du runner) sans le supprimer par construction : passé le budget de lecture, la dernière valeur lue est rendue et l’assertion conclut comme avant. Il ne change aucun chiffre publié ; la limite du lot de fraîcheur demeure (permanence des fichiers datés par la fusion mensuelle, millésimes à venir de l’amont, CORS non isolé)."
+
+[[edition]]
+chemin = "docs/rd/journal.md"
+date = 2026-12-26
+auteur = "agent"
+empreinte_avant = "bc634aba5ba3a79d38f7e1294756caea9e44ba3371417954f90f9c831d3301c0"
+empreinte_apres = "c1b1ce32a32eaba2889bbd6ef3326ed9db9ad87b595c5b5aab052bd0ab5ac580"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "data-gouv-loyers-api", "insee-melodi-filosofi-catalog", "data-gouv-carburants"]
+mesures = []
+constat = "Relecture du 26 décembre 2026, correctif du lot de fraîcheur après l’échec du job graphismes (run 51977397825, sources du lot : cerema-api-dvf-mutations, data-gouv-dvf, data-gouv-loyers-api, insee-melodi-filosofi-catalog, data-gouv-carburants) : même signature qu’au lot du 25 décembre — fond lu à 0,055 en pleine transition de 0,15 s contre 0,13 attendu — malgré la stabilité à deux lectures ajoutée alors. L’essai d’habillage des commandes exige désormais trois lectures identiques espacées de 100 ms et au moins 500 ms écoulées depuis le basculement avant de tenir le fond pour final ; le correctif est consigné au journal et la mémoire ÉVA est régénérée sur le corpus modifié (562 entrées)."
+limite = "Le correctif borne le faux stable (valeur figée entre deux lectures sous charge du runner) sans le supprimer par construction : passé le budget de lecture, la dernière valeur lue est rendue et l’assertion conclut comme avant. Il ne change aucun chiffre publié ; la limite du lot de fraîcheur demeure (permanence des fichiers datés par la fusion mensuelle, millésimes à venir de l’amont, CORS non isolé)."
+
+[[edition]]
+chemin = "outils/test-experience.cjs"
+date = 2026-12-26
+auteur = "agent"
+empreinte_avant = "e9b53efca9a5c8e29be078af1cef353a1840d64957ae5c584246fd80ef40f20c"
+empreinte_apres = "9d766a99ab02da69e16a2eca6a2a54a8ecafd3fbc2ea52dbaee1aa7f7f8817be"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "data-gouv-loyers-api", "insee-melodi-filosofi-catalog", "data-gouv-carburants"]
+mesures = []
+constat = "Relecture du 26 décembre 2026, correctif du lot de fraîcheur après l’échec du job graphismes (run 51977397825, sources du lot : cerema-api-dvf-mutations, data-gouv-dvf, data-gouv-loyers-api, insee-melodi-filosofi-catalog, data-gouv-carburants) : même signature qu’au lot du 25 décembre — fond lu à 0,055 en pleine transition de 0,15 s contre 0,13 attendu — malgré la stabilité à deux lectures ajoutée alors. L’essai d’habillage des commandes exige désormais trois lectures identiques espacées de 100 ms et au moins 500 ms écoulées depuis le basculement avant de tenir le fond pour final ; le correctif est consigné au journal et la mémoire ÉVA est régénérée sur le corpus modifié (562 entrées)."
+limite = "Le correctif borne le faux stable (valeur figée entre deux lectures sous charge du runner) sans le supprimer par construction : passé le budget de lecture, la dernière valeur lue est rendue et l’assertion conclut comme avant. Il ne change aucun chiffre publié ; la limite du lot de fraîcheur demeure (permanence des fichiers datés par la fusion mensuelle, millésimes à venir de l’amont, CORS non isolé)."

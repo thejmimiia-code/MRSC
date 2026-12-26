@@ -3464,7 +3464,7 @@ date_derniere_relecture = 2026-11-14
 
 [[unite]]
 chemin = "docs/rd/eva/memoire.json"
-empreinte = "f1f6a7e2c2efa00deaadf4dc29a808c24af2dc324bb421aa95bca4266bb7cf7b"
+empreinte = "f9e7a441247550838f8f533e99b582af9e25679a428931a3234e0df2c6292666"
 etat = "relu-par-agent"
 apostrophes = 0
 date_derniere_relecture = 2026-12-26
@@ -3569,7 +3569,7 @@ date_reference = 2026-11-09
 
 [[unite]]
 chemin = "docs/rd/journal.md"
-empreinte = "bc634aba5ba3a79d38f7e1294756caea9e44ba3371417954f90f9c831d3301c0"
+empreinte = "c1b1ce32a32eaba2889bbd6ef3326ed9db9ad87b595c5b5aab052bd0ab5ac580"
 etat = "relu-par-agent"
 apostrophes = 2365
 date_derniere_relecture = 2026-12-26
@@ -4647,10 +4647,10 @@ date_reference = 2026-11-09
 
 [[unite]]
 chemin = "outils/test-experience.cjs"
-empreinte = "e9b53efca9a5c8e29be078af1cef353a1840d64957ae5c584246fd80ef40f20c"
+empreinte = "9d766a99ab02da69e16a2eca6a2a54a8ecafd3fbc2ea52dbaee1aa7f7f8817be"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-12-25
+date_derniere_relecture = 2026-12-26
 
 [[unite]]
 chemin = "outils/test_annoncer_echec_graphismes.py"
