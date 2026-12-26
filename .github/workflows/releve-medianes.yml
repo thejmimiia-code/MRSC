@@ -1,0 +1,150 @@
+name: Relevé — médianes regroupées en direct
+
+# La relecture du 25 décembre 2026 a établi que le paramètre « code_insee »
+# répété ne garde que sa dernière valeur : les médianes regroupées de Paris,
+# Lyon et Marseille ne se relisent pas à la main, vingt arrondissements
+# donnant des milliers de lignes à paginer. Ce job fait tourner le relais
+# du site contre l’API réelle — le seul endroit où le réseau existe — et
+# commite le relevé JSON sous docs/rd/, avec sa date, pour que la relecture
+# suivante parte des chiffres paginés plutôt que d’une transcription.
+#
+# Il ne commite jamais sur main : une donnée non relue ne s’y publie pas.
+# Déclenché depuis une branche de lot, le relevé va sur cette branche ;
+# un repository_dispatch peut nommer sa branche (« branche ») ; depuis
+# main, il part sur « releve/medianes-groupees », d’où une proposition de
+# fusion le fait entrer après relecture. Le JSON commité ne redéclenche pas
+# le job : les chemins ci-dessous ne le contiennent pas.
+#
+# Permanence (25 décembre 2026) : les éditions DVF de la DGFiP paraissent
+# deux fois par an (avril et octobre) ; un relevé planifié le 5 de chaque
+# mois rattrape chaque édition dans le mois qui suit sa parution. Sur les
+# exécutions automatiques (planification, ou départ depuis main), le job
+# consigne lui-même la provenance du JSON — mesure interne, comme la
+# collecte mensuelle des données par commune — puis ouvre la proposition
+# de fusion : aucune donnée n’entre dans le dépôt sans dire d’où elle
+# vient, et la sentinelle passe sur la proposition. Sur une branche de
+# lot, la signature reste le geste de l’agent qui termine le lot.
+
+on:
+  push:
+    paths:
+      - "outils/relever-medianes-groupees.py"
+      - "outils/test_relever_medianes_groupees.py"
+      - "api/prix-vente-live.py"
+      - ".github/workflows/releve-medianes.yml"
+  schedule:
+    - cron: "0 6 5 * *" # le 5 de chaque mois, 6 h UTC : après les éditions DVF d’avril et d’octobre
+  workflow_dispatch:
+  repository_dispatch:
+    types: [releve-medianes]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  releve:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Récupérer les sources
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.client_payload.ref || github.ref }}
+
+      - name: Installer Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Éprouver le lanceur et le relais avant de relever
+        run: |
+          python3 outils/test_relever_medianes_groupees.py
+          python3 outils/test_prix_vente_live.py
+
+      - name: Relever les médianes regroupées (API Cerema, via le relais)
+        run: |
+          set +e
+          python3 outils/relever-medianes-groupees.py --sortie docs/rd/releve-medianes-groupees.json 75056 69123 13055 >"$RUNNER_TEMP/releve.log" 2>&1
+          code=$?
+          set -e
+          tail -n 20 "$RUNNER_TEMP/releve.log"
+          if [ "$code" -ne 0 ]; then
+            tail -n 12 "$RUNNER_TEMP/releve.log" | cut -c1-800 | while IFS= read -r ligne; do
+              echo "::error title=Relevé des médianes::$ligne"
+            done
+            exit "$code"
+          fi
+
+      - name: Choisir la branche du relevé
+        id: branche
+        env:
+          BRANCHE_DEMANDEE: ${{ github.event.client_payload.branche }}
+        run: |
+          if [ -n "$BRANCHE_DEMANDEE" ]; then
+            BRANCHE="$BRANCHE_DEMANDEE"
+          elif [ "${{ github.ref_name }}" = "main" ]; then
+            BRANCHE="releve/medianes-groupees"
+          else
+            BRANCHE="${{ github.ref_name }}"
+          fi
+          echo "branche=$BRANCHE" >> "$GITHUB_OUTPUT"
+          echo "Branche du relevé : $BRANCHE"
+
+      # Exécutions automatiques seulement : la provenance est consignée par
+      # le job (mesure interne rejouable : lanceur, son banc, relais, son
+      # banc), comme pour la collecte des données par commune. Sur une
+      # branche de lot, ce pas est sauté : l’agent signe en fin de lot.
+      - name: Consigner la provenance du relevé (exécutions automatiques)
+        if: steps.branche.outputs.branche == 'releve/medianes-groupees'
+        run: |
+          if [ -z "$(git status --porcelain -- docs/rd/releve-medianes-groupees.json)" ]; then
+            echo "Relevé inchangé : rien à consigner."
+            exit 0
+          fi
+          set +e
+          python3 outils/relire-contenus.py --appliquer docs/rd/releve-medianes-groupees.json \
+            --nature mesure-interne \
+            --mesures "outils/relever-medianes-groupees.py,outils/test_relever_medianes_groupees.py,api/prix-vente-live.py,outils/test_prix_vente_live.py" \
+            --constat "Relevé automatique des médianes regroupées de prix de vente en direct (API Données foncières du Cerema, DVF+ open data, DGFiP, Licence Ouverte 2.0), calculées par le relais du site (api/prix-vente-live.py) interrogé code INSEE par code via le lanceur, pages de 200 lignes ; le fichier consigne pour Paris (75056), Lyon (69123) et Marseille (13055) les médianes au m² des appartements et des maisons, les ventes comptées après les gardes du relais, la fenêtre des ventes et le total des lignes renvoyées par le serveur par type. Aucun recalcul manuel : le JSON est la sortie verbatim du calcul éprouvé par les bancs du lanceur et du relais, lancés dans ce même job avant le relevé." \
+            --limite "Le relevé est exécuté par curl depuis un runner CI : il prouve les médianes calculées par le code du relais sur les lignes renvoyées par l’API au jour du job, pas l’en-tête CORS depuis un navigateur réel, ni le comportement des listes de codes joints sur l’hébergement servi. DVF est une édition semestrielle de la DGFiP : le relevé donne les dernières ventes publiées à sa date, jamais des prix du jour." \
+            >"$RUNNER_TEMP/provenance.log" 2>&1
+          code=$?
+          set -e
+          cat "$RUNNER_TEMP/provenance.log"
+          if [ "$code" -ne 0 ]; then
+            tail -n 12 "$RUNNER_TEMP/provenance.log" | cut -c1-800 | while IFS= read -r ligne; do
+              echo "::error title=Provenance du relevé::$ligne"
+            done
+            exit "$code"
+          fi
+
+      - name: Commiter le relevé sur sa branche
+        id: commit
+        env:
+          BRANCHE: ${{ steps.branche.outputs.branche }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/rd/releve-medianes-groupees.json docs/rd/editions-relecture.toml docs/rd/empreintes-contenus.toml
+          if git diff --cached --quiet; then
+            echo "Relevé inchangé : rien à commiter."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git commit -m "Relevé des médianes regroupées en direct (job releve-medianes)"
+          git push origin "HEAD:refs/heads/$BRANCHE"
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Ouvrir la proposition de fusion du relevé (exécutions automatiques)
+        if: steps.branche.outputs.branche == 'releve/medianes-groupees' && steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          branche="releve/medianes-groupees"
+          if [ "$(gh pr list --head "$branche" --base main --state open --json number --jq 'length')" != "0" ]; then
+            echo "Proposition de fusion déjà ouverte pour $branche."
+            exit 0
+          fi
+          gh pr create --base main --head "$branche" \
+            --title "Relevé des médianes regroupées en direct" \
+            --body "Relevé automatique des médianes regroupées (Paris 75056, Lyon 69123, Marseille 13055) calculées par le relais du site contre l’API Données foncières du Cerema (DVF+ open data, DGFiP, Licence Ouverte 2.0), un code INSEE à la fois. Le JSON joint donne, par type de bien, la médiane au m², les ventes comptées après les gardes du relais, la fenêtre des ventes et le total des lignes du serveur. La provenance est consignée par le job lui-même (mesure interne ; lanceur et relais éprouvés par leurs bancs dans la même exécution). Méthode et limites : docs/rd/releve-medianes-groupees-2026-12-25.md. DVF étant une édition semestrielle, ce relevé donne les dernières ventes publiées à sa date."

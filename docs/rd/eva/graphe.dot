@@ -7,14 +7,17 @@ digraph memoire {
   ".github/workflows/deploy-pages.yml" [shape=plaintext, label=".github/workflows/deploy-pages.yml"];
   ".github/workflows/maj-simulateur.yml" [shape=plaintext, label=".github/workflows/maj-simulateur.yml"];
   ".github/workflows/relecture-contenus.yml" [shape=plaintext, label=".github/workflows/relecture-contenus.yml"];
+  ".github/workflows/releve-medianes.yml" [shape=plaintext, label=".github/workflows/releve-medianes.yml"];
   ".github/workflows/verification.yml" [shape=plaintext, label=".github/workflows/verification.yml"];
   "AGENTS.md" [shape=plaintext, label="AGENTS.md"];
   "api/prix-vente-live.py" [shape=plaintext, label="api/prix-vente-live.py"];
   "api/verifier-source.py" [shape=plaintext, label="api/verifier-source.py"];
   "assets/css/anglais-aventure.css" [shape=plaintext, label="assets/css/anglais-aventure.css"];
   "assets/css/site.css" [shape=plaintext, label="assets/css/site.css"];
+  "assets/data/vie-chere/_etat.json" [shape=plaintext, label="assets/data/vie-chere/_etat.json"];
   "assets/data/vie-chere/communes-index.json" [shape=plaintext, label="assets/data/vie-chere/communes-index.json"];
   "assets/data/vie-chere/loyers.json" [shape=plaintext, label="assets/data/vie-chere/loyers.json"];
+  "assets/data/vie-chere/revenus/_etat.json" [shape=plaintext, label="assets/data/vie-chere/revenus/_etat.json"];
   "assets/documents/statuts-2020.pdf" [shape=plaintext, label="assets/documents/statuts-2020.pdf"];
   "assets/images/accueil-logo-mrsc-3d.jpg" [shape=plaintext, label="assets/images/accueil-logo-mrsc-3d.jpg"];
   "assets/images/mondes-savoirs-hero.jpg" [shape=plaintext, label="assets/images/mondes-savoirs-hero.jpg"];
@@ -38,6 +41,7 @@ digraph memoire {
   "avancee:cinquante-deux-agglomerations-un-code-ecarte" [shape=note, label="avancee:cinquante-deux-agglomerations-un-code-ecarte"];
   "avancee:classes-mortes-relevees" [shape=note, label="avancee:classes-mortes-relevees"];
   "avancee:code-insee-repete-ne-gardait-que-le-dernier-arrondissement" [shape=note, label="avancee:code-insee-repete-ne-gardait-que-le-dernier-arrondissement"];
+  "avancee:collecte-mensuelle-fusionnee-les-chiffres-a-jour-en-permanence" [shape=note, label="avancee:collecte-mensuelle-fusionnee-les-chiffres-a-jour-en-permanence"];
   "avancee:compteur-paliers-avoue" [shape=note, label="avancee:compteur-paliers-avoue"];
   "avancee:conteneur-jamais-mesure" [shape=note, label="avancee:conteneur-jamais-mesure"];
   "avancee:contraste-et-pages-oubliees" [shape=note, label="avancee:contraste-et-pages-oubliees"];
@@ -66,6 +70,7 @@ digraph memoire {
   "avancee:la-presentation-de-lassociation-devient-un-parcours" [shape=note, label="avancee:la-presentation-de-lassociation-devient-un-parcours"];
   "avancee:la-relecture-de-contenu-est-une-etape-executable-pas-une-lecture-a-faire-valider" [shape=note, label="avancee:la-relecture-de-contenu-est-une-etape-executable-pas-une-lecture-a-faire-valider"];
   "avancee:le-reseau-se-teste-sur-la-boucle-locale" [shape=note, label="avancee:le-reseau-se-teste-sur-la-boucle-locale"];
+  "avancee:medianes-regroupees-relevees-en-ci-code-par-code" [shape=note, label="avancee:medianes-regroupees-relevees-en-ci-code-par-code"];
   "avancee:memoire-a-trois-horizons" [shape=note, label="avancee:memoire-a-trois-horizons"];
   "avancee:memoire-index-regenerer-en-dernier" [shape=note, label="avancee:memoire-index-regenerer-en-dernier"];
   "avancee:mesure-servie-reverifiee" [shape=note, label="avancee:mesure-servie-reverifiee"];
@@ -191,6 +196,7 @@ digraph memoire {
   "docs/rd/eva/plan.md" [shape=plaintext, label="docs/rd/eva/plan.md"];
   "docs/rd/eva/plan.toml" [shape=plaintext, label="docs/rd/eva/plan.toml"];
   "docs/rd/formats-affichage.md" [shape=plaintext, label="docs/rd/formats-affichage.md"];
+  "docs/rd/fraicheur-des-chiffres-2026-12-26.md" [shape=plaintext, label="docs/rd/fraicheur-des-chiffres-2026-12-26.md"];
   "docs/rd/grilles-dynamiques.toml" [shape=plaintext, label="docs/rd/grilles-dynamiques.toml"];
   "docs/rd/inclusion-criteres-wcag-22.md" [shape=plaintext, label="docs/rd/inclusion-criteres-wcag-22.md"];
   "docs/rd/inclusion-lecture-vocale.md" [shape=plaintext, label="docs/rd/inclusion-lecture-vocale.md"];
@@ -217,6 +223,7 @@ digraph memoire {
   "docs/rd/releve-affichages-2026-11-06.json" [shape=plaintext, label="docs/rd/releve-affichages-2026-11-06.json"];
   "docs/rd/releve-affichages-2026-11-06.md" [shape=plaintext, label="docs/rd/releve-affichages-2026-11-06.md"];
   "docs/rd/releve-apparences-2026-11-07.md" [shape=plaintext, label="docs/rd/releve-apparences-2026-11-07.md"];
+  "docs/rd/releve-medianes-groupees.json" [shape=plaintext, label="docs/rd/releve-medianes-groupees.json"];
   "docs/rd/sources-complement-2026-11-11.md" [shape=plaintext, label="docs/rd/sources-complement-2026-11-11.md"];
   "docs/rd/sources-complement-2026-11-11.toml" [shape=plaintext, label="docs/rd/sources-complement-2026-11-11.toml"];
   "docs/rd/sources-ign-2026-11-11.md" [shape=plaintext, label="docs/rd/sources-ign-2026-11-11.md"];
@@ -274,6 +281,7 @@ digraph memoire {
   "outils/planches-rd.py" [shape=plaintext, label="outils/planches-rd.py"];
   "outils/rapporter-mesure-grilles.py" [shape=plaintext, label="outils/rapporter-mesure-grilles.py"];
   "outils/relecture-agent-prototypes.py" [shape=plaintext, label="outils/relecture-agent-prototypes.py"];
+  "outils/relever-medianes-groupees.py" [shape=plaintext, label="outils/relever-medianes-groupees.py"];
   "outils/test-cache-css-ia.cjs" [shape=plaintext, label="outils/test-cache-css-ia.cjs"];
   "outils/test-experience.cjs" [shape=plaintext, label="outils/test-experience.cjs"];
   "outils/test_arbre_accessibilite.py" [shape=plaintext, label="outils/test_arbre_accessibilite.py"];
@@ -315,6 +323,7 @@ digraph memoire {
   "outils/test_placement_panneau.mjs" [shape=plaintext, label="outils/test_placement_panneau.mjs"];
   "outils/test_prix_vente_live.py" [shape=plaintext, label="outils/test_prix_vente_live.py"];
   "outils/test_rapporter_mesure_grilles.py" [shape=plaintext, label="outils/test_rapporter_mesure_grilles.py"];
+  "outils/test_relever_medianes_groupees.py" [shape=plaintext, label="outils/test_relever_medianes_groupees.py"];
   "outils/test_reproductibilite_artefacts.py" [shape=plaintext, label="outils/test_reproductibilite_artefacts.py"];
   "outils/test_sources_refusees.py" [shape=plaintext, label="outils/test_sources_refusees.py"];
   "outils/test_test_cache_css_ia.mjs" [shape=plaintext, label="outils/test_test_cache_css_ia.mjs"];
@@ -439,6 +448,10 @@ digraph memoire {
   "avancee:code-insee-repete-ne-gardait-que-le-dernier-arrondissement" -> "assets/js/carte-vie-chere.js" [label="prouvée par"];
   "avancee:code-insee-repete-ne-gardait-que-le-dernier-arrondissement" -> "docs/rd/relecture-mediane-carte-2026-12-25.md" [label="prouvée par"];
   "avancee:code-insee-repete-ne-gardait-que-le-dernier-arrondissement" -> "outils/test_prix_vente_live.py" [label="prouvée par"];
+  "avancee:collecte-mensuelle-fusionnee-les-chiffres-a-jour-en-permanence" -> ".github/workflows/releve-medianes.yml" [label="prouvée par"];
+  "avancee:collecte-mensuelle-fusionnee-les-chiffres-a-jour-en-permanence" -> "assets/data/vie-chere/_etat.json" [label="prouvée par"];
+  "avancee:collecte-mensuelle-fusionnee-les-chiffres-a-jour-en-permanence" -> "assets/data/vie-chere/revenus/_etat.json" [label="prouvée par"];
+  "avancee:collecte-mensuelle-fusionnee-les-chiffres-a-jour-en-permanence" -> "docs/rd/fraicheur-des-chiffres-2026-12-26.md" [label="prouvée par"];
   "avancee:compteur-paliers-avoue" -> "docs/rd/grilles-dynamiques.toml" [label="prouvée par"];
   "avancee:compteur-paliers-avoue" -> "docs/rd/paliers-affichage.toml" [label="prouvée par"];
   "avancee:compteur-paliers-avoue" -> "outils/compter-paliers.py" [label="prouvée par"];
@@ -549,6 +562,10 @@ digraph memoire {
   "avancee:le-reseau-se-teste-sur-la-boucle-locale" -> "outils/test_verifier_source_distante.py" [label="prouvée par"];
   "avancee:le-reseau-se-teste-sur-la-boucle-locale" -> "outils/verifier-integration.py" [label="prouvée par"];
   "avancee:le-reseau-se-teste-sur-la-boucle-locale" -> "outils/verifier-source-distante.py" [label="prouvée par"];
+  "avancee:medianes-regroupees-relevees-en-ci-code-par-code" -> ".github/workflows/releve-medianes.yml" [label="prouvée par"];
+  "avancee:medianes-regroupees-relevees-en-ci-code-par-code" -> "docs/rd/releve-medianes-groupees.json" [label="prouvée par"];
+  "avancee:medianes-regroupees-relevees-en-ci-code-par-code" -> "outils/relever-medianes-groupees.py" [label="prouvée par"];
+  "avancee:medianes-regroupees-relevees-en-ci-code-par-code" -> "outils/test_relever_medianes_groupees.py" [label="prouvée par"];
   "avancee:memoire-a-trois-horizons" -> "docs/rd/eva/graphe.md" [label="prouvée par"];
   "avancee:memoire-a-trois-horizons" -> "docs/rd/eva/memoire.json" [label="prouvée par"];
   "avancee:memoire-a-trois-horizons" -> "outils/memoire-eva.py" [label="prouvée par"];
@@ -924,6 +941,7 @@ digraph memoire {
   "branche:coordination-de-tous-les-agents" -> "avancee:accueil-d-apres-les-statuts-2026-11-11" [label="a produit"];
   "branche:coordination-de-tous-les-agents" -> "avancee:actions-ci-montees-en-version-et-signees" [label="a produit"];
   "branche:coordination-de-tous-les-agents" -> "avancee:aucune-grille-a-pistes-egales-ne-depend-plus-d-une-largeur-d-ecran" [label="a produit"];
+  "branche:coordination-de-tous-les-agents" -> "avancee:collecte-mensuelle-fusionnee-les-chiffres-a-jour-en-permanence" [label="a produit"];
   "branche:coordination-de-tous-les-agents" -> "avancee:la-memoire-du-projet-a-son-banc" [label="a produit"];
   "branche:coordination-de-tous-les-agents" -> "avancee:la-premiere-grille-a-pistes-inegales-quitte-son-palier" [label="a produit"];
   "branche:coordination-de-tous-les-agents" -> "avancee:la-relecture-de-contenu-est-une-etape-executable-pas-une-lecture-a-faire-valider" [label="a produit"];
@@ -955,6 +973,8 @@ digraph memoire {
   "branche:cout-de-la-vie-et-carte" -> "avancee:chercher-une-ville-et-zoomer-jusqu-a-elle" [label="a produit"];
   "branche:cout-de-la-vie-et-carte" -> "avancee:cinquante-deux-agglomerations-un-code-ecarte" [label="a produit"];
   "branche:cout-de-la-vie-et-carte" -> "avancee:code-insee-repete-ne-gardait-que-le-dernier-arrondissement" [label="a produit"];
+  "branche:cout-de-la-vie-et-carte" -> "avancee:collecte-mensuelle-fusionnee-les-chiffres-a-jour-en-permanence" [label="a produit"];
+  "branche:cout-de-la-vie-et-carte" -> "avancee:medianes-regroupees-relevees-en-ci-code-par-code" [label="a produit"];
   "branche:cout-de-la-vie-et-carte" -> "avancee:prix-de-vente-releves-a-chaque-affichage" [label="a produit"];
   "branche:cout-de-la-vie-et-carte" -> "avancee:une-absence-de-donnee-doit-dire-pourquoi" [label="a produit"];
   "branche:cout-de-la-vie-et-carte" -> "avancee:une-maille-qu-on-ne-peut-pas-tenir-ne-se-simule-pas" [label="a produit"];

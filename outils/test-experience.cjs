@@ -821,14 +821,21 @@ async function main() {
     // Le fond des commandes transite en 0,15 s : lire pendant la transition
     // donne une valeur intermédiaire, qui dépend de la charge du runner
     // (vu en CI le 25 décembre 2026 : 0,055 mesuré contre 0,13 attendu après
-    // 320 ms d’attente fixe). On relit jusqu’à stabilité de la valeur.
+    // 320 ms d’attente fixe ; revu le 26 décembre 2026 malgré une première
+    // stabilité à deux lectures — la charge peut figer la valeur interpolée
+    // entre deux lectures espacées de 60 ms). On exige donc trois lectures
+    // identiques espacées de 100 ms, et au moins 500 ms écoulées depuis le
+    // basculement, avant de tenir la valeur pour finale.
     const lireStable = async (page, cle) => {
+      const depart = Date.now();
       let precedent = null;
-      for (let essai = 0; essai < 40; essai++) {
+      let identiques = 0;
+      for (let essai = 0; essai < 80; essai++) {
         const valeur = (await lire(page))[cle]['background-color'];
-        if (valeur === precedent) return (await lire(page))[cle];
-        precedent = valeur;
-        await new Promise((resoudre) => setTimeout(resoudre, 60));
+        if (valeur === precedent) identiques += 1;
+        else { precedent = valeur; identiques = 0; }
+        if (identiques >= 2 && Date.now() - depart >= 500) return (await lire(page))[cle];
+        await new Promise((resoudre) => setTimeout(resoudre, 100));
       }
       return (await lire(page))[cle];
     };

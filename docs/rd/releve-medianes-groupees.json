@@ -1,0 +1,136 @@
+{
+ "releves": [
+  {
+   "commune": "75056",
+   "releve_le": "2026-12-25T23:13:38+00:00",
+   "fenetre": {
+    "annee_min": 2025,
+    "du": "2025-01-02",
+    "au": "2026-06-30"
+   },
+   "source": {
+    "producteur": "Cerema / DGALN, d’après DGFiP (DVF+ open data)",
+    "licence": "Licence Ouverte 2.0 (lov2)",
+    "url": "https://apidf.cerema.dev/dvf_opendata/mutations/",
+    "fiche": "https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres"
+   },
+   "appartements": {
+    "mediane": 9697,
+    "ventes": 45165
+   },
+   "maisons": {
+    "mediane": 12859,
+    "ventes": 206
+   },
+   "codes_interroges": [
+    "75101",
+    "75102",
+    "75103",
+    "75104",
+    "75105",
+    "75106",
+    "75107",
+    "75108",
+    "75109",
+    "75110",
+    "75111",
+    "75112",
+    "75113",
+    "75114",
+    "75115",
+    "75116",
+    "75117",
+    "75118",
+    "75119",
+    "75120"
+   ],
+   "lignes_serveur": {
+    "appartements": 46294,
+    "maisons": 219
+   }
+  },
+  {
+   "commune": "69123",
+   "releve_le": "2026-12-25T23:15:38+00:00",
+   "fenetre": {
+    "annee_min": 2025,
+    "du": "2025-01-02",
+    "au": "2026-06-30"
+   },
+   "source": {
+    "producteur": "Cerema / DGALN, d’après DGFiP (DVF+ open data)",
+    "licence": "Licence Ouverte 2.0 (lov2)",
+    "url": "https://apidf.cerema.dev/dvf_opendata/mutations/",
+    "fiche": "https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres"
+   },
+   "appartements": {
+    "mediane": 4419,
+    "ventes": 10094
+   },
+   "maisons": {
+    "mediane": 5273,
+    "ventes": 267
+   },
+   "codes_interroges": [
+    "69381",
+    "69382",
+    "69383",
+    "69384",
+    "69385",
+    "69386",
+    "69387",
+    "69388",
+    "69389"
+   ],
+   "lignes_serveur": {
+    "appartements": 10393,
+    "maisons": 270
+   }
+  },
+  {
+   "commune": "13055",
+   "releve_le": "2026-12-25T23:22:29+00:00",
+   "fenetre": {
+    "annee_min": 2025,
+    "du": "2025-01-02",
+    "au": "2026-06-30"
+   },
+   "source": {
+    "producteur": "Cerema / DGALN, d’après DGFiP (DVF+ open data)",
+    "licence": "Licence Ouverte 2.0 (lov2)",
+    "url": "https://apidf.cerema.dev/dvf_opendata/mutations/",
+    "fiche": "https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres"
+   },
+   "appartements": {
+    "mediane": 3163,
+    "ventes": 16324
+   },
+   "maisons": {
+    "mediane": 4653,
+    "ventes": 2088
+   },
+   "codes_interroges": [
+    "13201",
+    "13202",
+    "13203",
+    "13204",
+    "13205",
+    "13206",
+    "13207",
+    "13208",
+    "13209",
+    "13210",
+    "13211",
+    "13212",
+    "13213",
+    "13214",
+    "13215",
+    "13216"
+   ],
+   "lignes_serveur": {
+    "appartements": 16578,
+    "maisons": 2104
+   }
+  }
+ ]
+}

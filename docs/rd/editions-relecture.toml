@@ -16925,6 +16925,209 @@ constat = "Relecture du 25 décembre 2026 des médianes relevées en direct sur 
 limite = "Les lignes lues ont été transcrites depuis l’outil de lecture web de l’atelier puis recalculées en machine : une erreur de transcription reste possible sur les lignes citées. Les médianes regroupées d’appartements de Paris et de Lyon n’ont pas été relues (la requête corrigée à vingt codes a été refusée deux fois par l’outil de lecture) et l’en-tête CORS de l’API depuis un navigateur reste non isolé. DVF reste une édition semestrielle : le relevé donne les dernières ventes publiées."
 
 [[edition]]
+chemin = ".github/workflows/releve-medianes.yml"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "(absente : unite nouvelle)"
+empreinte_apres = "a7645af88d45cf20fdb48e75e45a8ae7795c60796b48b9a71b9da8b3863e23ef"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."
+
+[[edition]]
+chemin = "docs/rd/avancees.md"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "8c22fe4a5db9429dc641f5206f0459da1aa90a64dd391366e71d61c53e60a40d"
+empreinte_apres = "b4252513018339ee98ead1894564bbb7f233ed8b141113de35ae5f641881d55b"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."
+
+[[edition]]
+chemin = "docs/rd/avancees.toml"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "5f82f1d6feb9c4bcb0548d5b01cf443e3a906af947feafa3f562ba1110437e49"
+empreinte_apres = "1c82d2e832dc21bd484635af73f5a1d261e7d1d5a9e01584e69473e2c641d785"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."
+
+[[edition]]
+chemin = "docs/rd/eva/graphe.dot"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "e5269f796ead8fcd541d9e8c3961ade2aa672f88550c638e63fbe82dcf731358"
+empreinte_apres = "73813000fe76b6eb7c388ed0100879f452740313397fd78355a54895d603b5ce"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."
+
+[[edition]]
+chemin = "docs/rd/eva/memoire.json"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "f5dbe0454030179fe8828ac4e1f63f1d07571b9426807ddf6b149f04f3df2f59"
+empreinte_apres = "e081fb66e462b3702c2caf336b47a97ba09716a46e2e89c062e9b4b116a73a5e"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."
+
+[[edition]]
+chemin = "docs/rd/eva/plan.md"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "1848bfcbb2908e48308e9bb56105db6b5723af4f403f65af85dc250c04ec1620"
+empreinte_apres = "964ef109a601d4ec137635241f0fb1b0c614965fb11269ba6d83b10b0a4636cb"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."
+
+[[edition]]
+chemin = "docs/rd/inventaire-controles.md"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "526df1243a16bdb28cb7a7e09a2ec171a9c2913e478313577427dd38a86606bc"
+empreinte_apres = "2c0f6f233a738df651934c3bf8638b53570f03c6e1ede239732897a720b0f603"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."
+
+[[edition]]
+chemin = "docs/rd/journal.md"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "8043327c121359cca0328cced67189335194334025481630c66457a747d3fde0"
+empreinte_apres = "95103d7e0d159b213a190938d45e7c0fa2218512e3b2078382d18eb42df103fe"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."
+
+[[edition]]
+chemin = "docs/rd/plan-projet-complet-2026-11-11.md"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "d73b6e228057c991ee09533a03c7d3fb6db408e834db763a25405842f519bad9"
+empreinte_apres = "7b897fdf42d6f79ade0be98ad0c9d18d1f37252744f66bf9ac17323a8ecedba2"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."
+
+[[edition]]
+chemin = "docs/rd/plan-projet-complet-2026-11-11.toml"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "f6b660fd4f36d5f01678c6ca8d094799045021e32d43e80298050150c1212681"
+empreinte_apres = "ab54025a27bfb98b26a518afb628aca8bc0a9542e917de2cfae53450aee2fe6c"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."
+
+[[edition]]
+chemin = "docs/rd/portefeuille.toml"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "2bbcbb765a07584b8cb0c14701a051368d6cbf2dfac240782d03489e33bfdce4"
+empreinte_apres = "c5a94ad33cf682629e12475070525c25ba419d556aa0f410ab637cb47196fac8"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."
+
+[[edition]]
+chemin = "docs/rd/releve-medianes-groupees-2026-12-25.md"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "(absente : unite nouvelle)"
+empreinte_apres = "a870daceb5096066093d33da0e56309093286ee60697debaa3a54c91b5cfe845"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."
+
+[[edition]]
+chemin = "docs/rd/releve-medianes-groupees.json"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "(absente : unite nouvelle)"
+empreinte_apres = "2483af4cac142b681a433c45331dc4b8a2d614b7586cb9f1ac401901a9736978"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."
+
+[[edition]]
+chemin = "eva.html"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "da11f2c168c00179fe1b62d82ed379f84d03284e6fa80a9a7927dd44ec1ba6d5"
+empreinte_apres = "a16afe58b8adacd5bdd69a9bcd64abcc6c39620cb32ccb6dfcf3ef1ed6f651c7"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."
+
+[[edition]]
+chemin = "outils/relever-medianes-groupees.py"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "(absente : unite nouvelle)"
+empreinte_apres = "2e935a317c27aaefd8378b94a6a792bc7bc0e69eb9814079dfdc528e99275d8e"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."
+
+[[edition]]
+chemin = "outils/test_relever_medianes_groupees.py"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "(absente : unite nouvelle)"
+empreinte_apres = "44c3d5584f49ea45f3246be1adf1456f8f8404e9ae50313e9464d9190cf4ba7b"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."
+
+[[edition]]
+chemin = "outils/verifier-relecture-contenus.py"
+date = 2026-12-25
+auteur = "agent"
+empreinte_avant = "d5f0dc9077346241bc10f5e5f4c3616167f4316010a63cf753f6da0171ea06f8"
+empreinte_apres = "e62bb5da0e682625ae0a4d1dcbd677b09aa7fc6fe42de63afe79fff78c3dcf53"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf"]
+mesures = []
+constat = "Relecture du 25 décembre 2026 du relevé des médianes regroupées en direct sur l’API Données foncières du Cerema (source cerema-api-dvf-mutations, https://apidf.cerema.dev/dvf_opendata/mutations/ , rapport daté docs/rd/releve-medianes-groupees-2026-12-25.md) : le calcul du relais (api/prix-vente-live.py inchangé) a tourné en CI, code INSEE par code, par curl en pages de 200 lignes ; médianes regroupées relues — Paris appartements 9 697 €/m² sur 45 165 ventes comptées (46 294 lignes serveur), maisons 12 859 €/m² ; Lyon appartements 4 419 €/m² (10 094 ventes, 10 393 lignes), maisons 5 273 €/m² ; Marseille appartements 3 163 €/m² (16 324 ventes, 16 578 lignes), maisons 4 653 €/m² ; fenêtre du 2 janvier 2025 au 30 juin 2026. Trois constats d’accès prouvés par sondes depuis les runners : urllib refusé en 403 dès la première page, liste de vingt codes joints refusée en 403 quand un et cinq codes joints répondent 200, pages de 500 lignes au-delà du délai de 15 s du relais. Le relevé tranche le périmètre : Paris regroupé (46 513 lignes serveur) dépasse les plafonds du relais (20 000 par type, 40 000 au total) — la fiche retombe sur la collecte datée ; Lyon et Marseille tiendraient les plafonds du relais. Inventaire resynchronisé (679 unités, 93 outils), plan complet à 762 fichiers, mémoire régénérée (559 entrées)."
+limite = "Le relevé a été exécuté par curl depuis des runners CI, jamais depuis un navigateur réel : l’en-tête CORS de l’API depuis un navigateur reste non isolé, et le refus des longues listes de codes joints est prouvé depuis les runners, pas sur l’hébergement servi — le seuil entre 5 et 20 codes joints reste inconnu (Lyon 9 codes, Marseille 16 non éprouvés déployés). DVF est une édition semestrielle : le relevé donne les dernières ventes publiées (fenêtre au 30 juin 2026), jamais des prix du jour ; le JSON est un relevé daté à relancer à l’édition DVF suivante."
+[[edition]]
 chemin = "assets/data/vie-chere/_etat.json"
 date = 2026-12-26
 auteur = "agent"
@@ -19467,3 +19670,195 @@ sources = []
 mesures = ["outils/collecter-vie-chere.py", "outils/test_collecte_vie_chere.py", "outils/collecter-carburants.py", "outils/test_collecte_carburants.py", "outils/collecter-loyers.py", "outils/test_collecte_loyers.py", "outils/collecter-revenus.py", "outils/test_collecte_revenus.py", "outils/preparer-fond-de-carte.py", "outils/construire-page-couts.py", "outils/construire-index-communes.py", "outils/test_construire_index_communes.py"]
 constat = "Collecte automatique des prix de vente réels (DVF, DGFiP, Licence Ouverte 2.0), du découpage administratif de l'État (geo.api.gouv.fr), des prix des carburants à la pompe (DGCCRF, Licence Ouverte 2.0), des loyers observés par agglomération (réseau des observatoires locaux des loyers, Licence Ouverte 2.0) et des niveaux de vie médians communaux (INSEE FiLoSoFi 2 via API Mélodi, Licence Ouverte 2.0). Agrégation par commune : médiane au m² des appartements et des maisons, nombre de ventes, population, niveau de vie médian annuel par UC et taux de pauvreté à 60 % (omissions de secret statistique respectées, jamais mises à zéro) ; par département : médiane au litre et nombre de stations ; par agglomération : loyer médian au m² et loyer médian mensuel, surface moyenne et nombre de logements observés. La page est reconstruite depuis ces fichiers dans la même exécution. L'index de recherche des communes est recalculé depuis les fichiers de département : il ne contient que les noms et les codes INSEE, aucune coordonnée, aucun prix. Aucun chiffre estimé, aucune parcelle, aucune adresse, aucun nom de station."
 limite = "Une collecte automatique ne vaut pas relecture statistique : elle prouve que les fichiers répondent, que les empreintes correspondent et que les valeurs passent les contrôles de vraisemblance. Elle ne prouve ni la justesse du prix médian, du loyer médian ou du niveau de vie médian comme indicateurs, ni le rattachement des agglomérations à leurs communes — que la source ne publie pas et que la page ne fabrique donc pas —, ni la qualité des contours de 2018. Les communes d'Alsace-Moselle restent hors champ de DVF, et certaines petites communes ou communes intégrées restent omises par secret statistique dans FiLoSoFi."
+
+[[edition]]
+chemin = ".github/workflows/releve-medianes.yml"
+date = 2026-12-26
+auteur = "agent"
+empreinte_avant = "a7645af88d45cf20fdb48e75e45a8ae7795c60796b48b9a71b9da8b3863e23ef"
+empreinte_apres = "adf3c06420b31d6399bbc2081d7d283f65ce823bf4d879470d74707fb736c389"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "data-gouv-loyers-api", "insee-melodi-filosofi-catalog", "data-gouv-carburants"]
+mesures = []
+constat = "Relecture du 26 décembre 2026 de la fraîcheur des chiffres publiés (sources cerema-api-dvf-mutations https://apidf.cerema.dev/dvf_opendata/mutations/ , data-gouv-dvf https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres , data-gouv-loyers-api https://www.data.gouv.fr/api/1/datasets/resultats-nationaux-des-observatoires-locaux-des-loyers/ , insee-melodi-filosofi-catalog https://api.insee.fr/melodi/catalog/DS_FILOSOFI_CC , data-gouv-carburants https://www.data.gouv.fr/datasets/prix-des-carburants-en-france-flux-instantane-v2-amelioree , rapport daté docs/rd/fraicheur-des-chiffres-2026-12-26.md) : la collecte mensuelle planifiée tournait depuis novembre 2026 (découverte du dernier millésime, provenance signée par le job, proposition de fusion automatique) mais sa proposition n’était jamais fusionnée — celle du 2 décembre est restée ouverte 24 jours, le site servant les données du 15 novembre et aucun revenu communal. Collecte relancée le 26 décembre 2026 (run 51976772558) : proposition #338 vérifiée sur ses millésimes (DVF édition d’octobre 2026, loyers 2025 — le 2026 n’est pas publié —, FiLoSoFi 2023 édition du 6 août 2026, revenus entrés : 98 fichiers) et fusionnée dans main ; #321 fermée comme supplantée. Le job de relevé des médianes regroupées reçoit la même permanence : planification le 5 de chaque mois, provenance auto-signée et proposition de fusion depuis main. Inventaire resynchronisé (778 unités), plan complet à 861 fichiers, mémoire régénérée (562 entrées)."
+limite = "La permanence des fichiers datés tient au geste mensuel de fusionner la proposition de collecte (signature déjà portée par le job) ; sans lui, ils vieillissent — cas des 15 novembre au 26 décembre 2026. L’amont fait la loi des millésimes : loyers 2026 attendus début 2027, DVF 2026 complet en avril 2027, FiLoSoFi 2024 à la prochaine édition INSEE. Les contours du fond de carte restent l’édition 2018, vérifiés chaque mois sans régénération ; le CORS du relevé direct navigateur reste non isolé et Paris regroupé retombe sur la collecte datée."
+
+[[edition]]
+chemin = "docs/rd/avancees.md"
+date = 2026-12-26
+auteur = "agent"
+empreinte_avant = "b4252513018339ee98ead1894564bbb7f233ed8b141113de35ae5f641881d55b"
+empreinte_apres = "ad343795eb6a53fb49ce3e76bf8908f081db8d5f192bfdf4433eb7fa1719439d"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "data-gouv-loyers-api", "insee-melodi-filosofi-catalog", "data-gouv-carburants"]
+mesures = []
+constat = "Relecture du 26 décembre 2026 de la fraîcheur des chiffres publiés (sources cerema-api-dvf-mutations https://apidf.cerema.dev/dvf_opendata/mutations/ , data-gouv-dvf https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres , data-gouv-loyers-api https://www.data.gouv.fr/api/1/datasets/resultats-nationaux-des-observatoires-locaux-des-loyers/ , insee-melodi-filosofi-catalog https://api.insee.fr/melodi/catalog/DS_FILOSOFI_CC , data-gouv-carburants https://www.data.gouv.fr/datasets/prix-des-carburants-en-france-flux-instantane-v2-amelioree , rapport daté docs/rd/fraicheur-des-chiffres-2026-12-26.md) : la collecte mensuelle planifiée tournait depuis novembre 2026 (découverte du dernier millésime, provenance signée par le job, proposition de fusion automatique) mais sa proposition n’était jamais fusionnée — celle du 2 décembre est restée ouverte 24 jours, le site servant les données du 15 novembre et aucun revenu communal. Collecte relancée le 26 décembre 2026 (run 51976772558) : proposition #338 vérifiée sur ses millésimes (DVF édition d’octobre 2026, loyers 2025 — le 2026 n’est pas publié —, FiLoSoFi 2023 édition du 6 août 2026, revenus entrés : 98 fichiers) et fusionnée dans main ; #321 fermée comme supplantée. Le job de relevé des médianes regroupées reçoit la même permanence : planification le 5 de chaque mois, provenance auto-signée et proposition de fusion depuis main. Inventaire resynchronisé (778 unités), plan complet à 861 fichiers, mémoire régénérée (562 entrées)."
+limite = "La permanence des fichiers datés tient au geste mensuel de fusionner la proposition de collecte (signature déjà portée par le job) ; sans lui, ils vieillissent — cas des 15 novembre au 26 décembre 2026. L’amont fait la loi des millésimes : loyers 2026 attendus début 2027, DVF 2026 complet en avril 2027, FiLoSoFi 2024 à la prochaine édition INSEE. Les contours du fond de carte restent l’édition 2018, vérifiés chaque mois sans régénération ; le CORS du relevé direct navigateur reste non isolé et Paris regroupé retombe sur la collecte datée."
+
+[[edition]]
+chemin = "docs/rd/avancees.toml"
+date = 2026-12-26
+auteur = "agent"
+empreinte_avant = "1c82d2e832dc21bd484635af73f5a1d261e7d1d5a9e01584e69473e2c641d785"
+empreinte_apres = "45bdbca1129530641fef6723a5e233ea7d2b86e739e5ec7e3c5514c085e5c623"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "data-gouv-loyers-api", "insee-melodi-filosofi-catalog", "data-gouv-carburants"]
+mesures = []
+constat = "Relecture du 26 décembre 2026 de la fraîcheur des chiffres publiés (sources cerema-api-dvf-mutations https://apidf.cerema.dev/dvf_opendata/mutations/ , data-gouv-dvf https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres , data-gouv-loyers-api https://www.data.gouv.fr/api/1/datasets/resultats-nationaux-des-observatoires-locaux-des-loyers/ , insee-melodi-filosofi-catalog https://api.insee.fr/melodi/catalog/DS_FILOSOFI_CC , data-gouv-carburants https://www.data.gouv.fr/datasets/prix-des-carburants-en-france-flux-instantane-v2-amelioree , rapport daté docs/rd/fraicheur-des-chiffres-2026-12-26.md) : la collecte mensuelle planifiée tournait depuis novembre 2026 (découverte du dernier millésime, provenance signée par le job, proposition de fusion automatique) mais sa proposition n’était jamais fusionnée — celle du 2 décembre est restée ouverte 24 jours, le site servant les données du 15 novembre et aucun revenu communal. Collecte relancée le 26 décembre 2026 (run 51976772558) : proposition #338 vérifiée sur ses millésimes (DVF édition d’octobre 2026, loyers 2025 — le 2026 n’est pas publié —, FiLoSoFi 2023 édition du 6 août 2026, revenus entrés : 98 fichiers) et fusionnée dans main ; #321 fermée comme supplantée. Le job de relevé des médianes regroupées reçoit la même permanence : planification le 5 de chaque mois, provenance auto-signée et proposition de fusion depuis main. Inventaire resynchronisé (778 unités), plan complet à 861 fichiers, mémoire régénérée (562 entrées)."
+limite = "La permanence des fichiers datés tient au geste mensuel de fusionner la proposition de collecte (signature déjà portée par le job) ; sans lui, ils vieillissent — cas des 15 novembre au 26 décembre 2026. L’amont fait la loi des millésimes : loyers 2026 attendus début 2027, DVF 2026 complet en avril 2027, FiLoSoFi 2024 à la prochaine édition INSEE. Les contours du fond de carte restent l’édition 2018, vérifiés chaque mois sans régénération ; le CORS du relevé direct navigateur reste non isolé et Paris regroupé retombe sur la collecte datée."
+
+[[edition]]
+chemin = "docs/rd/eva/graphe.dot"
+date = 2026-12-26
+auteur = "agent"
+empreinte_avant = "73813000fe76b6eb7c388ed0100879f452740313397fd78355a54895d603b5ce"
+empreinte_apres = "ae2f2fd110af69685329a85b840f8e65bb9364d5a5f1a51aa4099b282a4cbd9c"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "data-gouv-loyers-api", "insee-melodi-filosofi-catalog", "data-gouv-carburants"]
+mesures = []
+constat = "Relecture du 26 décembre 2026 de la fraîcheur des chiffres publiés (sources cerema-api-dvf-mutations https://apidf.cerema.dev/dvf_opendata/mutations/ , data-gouv-dvf https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres , data-gouv-loyers-api https://www.data.gouv.fr/api/1/datasets/resultats-nationaux-des-observatoires-locaux-des-loyers/ , insee-melodi-filosofi-catalog https://api.insee.fr/melodi/catalog/DS_FILOSOFI_CC , data-gouv-carburants https://www.data.gouv.fr/datasets/prix-des-carburants-en-france-flux-instantane-v2-amelioree , rapport daté docs/rd/fraicheur-des-chiffres-2026-12-26.md) : la collecte mensuelle planifiée tournait depuis novembre 2026 (découverte du dernier millésime, provenance signée par le job, proposition de fusion automatique) mais sa proposition n’était jamais fusionnée — celle du 2 décembre est restée ouverte 24 jours, le site servant les données du 15 novembre et aucun revenu communal. Collecte relancée le 26 décembre 2026 (run 51976772558) : proposition #338 vérifiée sur ses millésimes (DVF édition d’octobre 2026, loyers 2025 — le 2026 n’est pas publié —, FiLoSoFi 2023 édition du 6 août 2026, revenus entrés : 98 fichiers) et fusionnée dans main ; #321 fermée comme supplantée. Le job de relevé des médianes regroupées reçoit la même permanence : planification le 5 de chaque mois, provenance auto-signée et proposition de fusion depuis main. Inventaire resynchronisé (778 unités), plan complet à 861 fichiers, mémoire régénérée (562 entrées)."
+limite = "La permanence des fichiers datés tient au geste mensuel de fusionner la proposition de collecte (signature déjà portée par le job) ; sans lui, ils vieillissent — cas des 15 novembre au 26 décembre 2026. L’amont fait la loi des millésimes : loyers 2026 attendus début 2027, DVF 2026 complet en avril 2027, FiLoSoFi 2024 à la prochaine édition INSEE. Les contours du fond de carte restent l’édition 2018, vérifiés chaque mois sans régénération ; le CORS du relevé direct navigateur reste non isolé et Paris regroupé retombe sur la collecte datée."
+
+[[edition]]
+chemin = "docs/rd/eva/memoire.json"
+date = 2026-12-26
+auteur = "agent"
+empreinte_avant = "e081fb66e462b3702c2caf336b47a97ba09716a46e2e89c062e9b4b116a73a5e"
+empreinte_apres = "f1f6a7e2c2efa00deaadf4dc29a808c24af2dc324bb421aa95bca4266bb7cf7b"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "data-gouv-loyers-api", "insee-melodi-filosofi-catalog", "data-gouv-carburants"]
+mesures = []
+constat = "Relecture du 26 décembre 2026 de la fraîcheur des chiffres publiés (sources cerema-api-dvf-mutations https://apidf.cerema.dev/dvf_opendata/mutations/ , data-gouv-dvf https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres , data-gouv-loyers-api https://www.data.gouv.fr/api/1/datasets/resultats-nationaux-des-observatoires-locaux-des-loyers/ , insee-melodi-filosofi-catalog https://api.insee.fr/melodi/catalog/DS_FILOSOFI_CC , data-gouv-carburants https://www.data.gouv.fr/datasets/prix-des-carburants-en-france-flux-instantane-v2-amelioree , rapport daté docs/rd/fraicheur-des-chiffres-2026-12-26.md) : la collecte mensuelle planifiée tournait depuis novembre 2026 (découverte du dernier millésime, provenance signée par le job, proposition de fusion automatique) mais sa proposition n’était jamais fusionnée — celle du 2 décembre est restée ouverte 24 jours, le site servant les données du 15 novembre et aucun revenu communal. Collecte relancée le 26 décembre 2026 (run 51976772558) : proposition #338 vérifiée sur ses millésimes (DVF édition d’octobre 2026, loyers 2025 — le 2026 n’est pas publié —, FiLoSoFi 2023 édition du 6 août 2026, revenus entrés : 98 fichiers) et fusionnée dans main ; #321 fermée comme supplantée. Le job de relevé des médianes regroupées reçoit la même permanence : planification le 5 de chaque mois, provenance auto-signée et proposition de fusion depuis main. Inventaire resynchronisé (778 unités), plan complet à 861 fichiers, mémoire régénérée (562 entrées)."
+limite = "La permanence des fichiers datés tient au geste mensuel de fusionner la proposition de collecte (signature déjà portée par le job) ; sans lui, ils vieillissent — cas des 15 novembre au 26 décembre 2026. L’amont fait la loi des millésimes : loyers 2026 attendus début 2027, DVF 2026 complet en avril 2027, FiLoSoFi 2024 à la prochaine édition INSEE. Les contours du fond de carte restent l’édition 2018, vérifiés chaque mois sans régénération ; le CORS du relevé direct navigateur reste non isolé et Paris regroupé retombe sur la collecte datée."
+
+[[edition]]
+chemin = "docs/rd/eva/plan.md"
+date = 2026-12-26
+auteur = "agent"
+empreinte_avant = "964ef109a601d4ec137635241f0fb1b0c614965fb11269ba6d83b10b0a4636cb"
+empreinte_apres = "4e19e05a0cc8fbe3f68442b648bf2ec9bb425c7deaadea0ea75d83f0237c927a"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "data-gouv-loyers-api", "insee-melodi-filosofi-catalog", "data-gouv-carburants"]
+mesures = []
+constat = "Relecture du 26 décembre 2026 de la fraîcheur des chiffres publiés (sources cerema-api-dvf-mutations https://apidf.cerema.dev/dvf_opendata/mutations/ , data-gouv-dvf https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres , data-gouv-loyers-api https://www.data.gouv.fr/api/1/datasets/resultats-nationaux-des-observatoires-locaux-des-loyers/ , insee-melodi-filosofi-catalog https://api.insee.fr/melodi/catalog/DS_FILOSOFI_CC , data-gouv-carburants https://www.data.gouv.fr/datasets/prix-des-carburants-en-france-flux-instantane-v2-amelioree , rapport daté docs/rd/fraicheur-des-chiffres-2026-12-26.md) : la collecte mensuelle planifiée tournait depuis novembre 2026 (découverte du dernier millésime, provenance signée par le job, proposition de fusion automatique) mais sa proposition n’était jamais fusionnée — celle du 2 décembre est restée ouverte 24 jours, le site servant les données du 15 novembre et aucun revenu communal. Collecte relancée le 26 décembre 2026 (run 51976772558) : proposition #338 vérifiée sur ses millésimes (DVF édition d’octobre 2026, loyers 2025 — le 2026 n’est pas publié —, FiLoSoFi 2023 édition du 6 août 2026, revenus entrés : 98 fichiers) et fusionnée dans main ; #321 fermée comme supplantée. Le job de relevé des médianes regroupées reçoit la même permanence : planification le 5 de chaque mois, provenance auto-signée et proposition de fusion depuis main. Inventaire resynchronisé (778 unités), plan complet à 861 fichiers, mémoire régénérée (562 entrées)."
+limite = "La permanence des fichiers datés tient au geste mensuel de fusionner la proposition de collecte (signature déjà portée par le job) ; sans lui, ils vieillissent — cas des 15 novembre au 26 décembre 2026. L’amont fait la loi des millésimes : loyers 2026 attendus début 2027, DVF 2026 complet en avril 2027, FiLoSoFi 2024 à la prochaine édition INSEE. Les contours du fond de carte restent l’édition 2018, vérifiés chaque mois sans régénération ; le CORS du relevé direct navigateur reste non isolé et Paris regroupé retombe sur la collecte datée."
+
+[[edition]]
+chemin = "docs/rd/fraicheur-des-chiffres-2026-12-26.md"
+date = 2026-12-26
+auteur = "agent"
+empreinte_avant = "(absente : unite nouvelle)"
+empreinte_apres = "928fd01cd91c0eada72ec95b1e2c22ae7ce267310cb88894a14447157bd2c5fb"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "data-gouv-loyers-api", "insee-melodi-filosofi-catalog", "data-gouv-carburants"]
+mesures = []
+constat = "Relecture du 26 décembre 2026 de la fraîcheur des chiffres publiés (sources cerema-api-dvf-mutations https://apidf.cerema.dev/dvf_opendata/mutations/ , data-gouv-dvf https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres , data-gouv-loyers-api https://www.data.gouv.fr/api/1/datasets/resultats-nationaux-des-observatoires-locaux-des-loyers/ , insee-melodi-filosofi-catalog https://api.insee.fr/melodi/catalog/DS_FILOSOFI_CC , data-gouv-carburants https://www.data.gouv.fr/datasets/prix-des-carburants-en-france-flux-instantane-v2-amelioree , rapport daté docs/rd/fraicheur-des-chiffres-2026-12-26.md) : la collecte mensuelle planifiée tournait depuis novembre 2026 (découverte du dernier millésime, provenance signée par le job, proposition de fusion automatique) mais sa proposition n’était jamais fusionnée — celle du 2 décembre est restée ouverte 24 jours, le site servant les données du 15 novembre et aucun revenu communal. Collecte relancée le 26 décembre 2026 (run 51976772558) : proposition #338 vérifiée sur ses millésimes (DVF édition d’octobre 2026, loyers 2025 — le 2026 n’est pas publié —, FiLoSoFi 2023 édition du 6 août 2026, revenus entrés : 98 fichiers) et fusionnée dans main ; #321 fermée comme supplantée. Le job de relevé des médianes regroupées reçoit la même permanence : planification le 5 de chaque mois, provenance auto-signée et proposition de fusion depuis main. Inventaire resynchronisé (778 unités), plan complet à 861 fichiers, mémoire régénérée (562 entrées)."
+limite = "La permanence des fichiers datés tient au geste mensuel de fusionner la proposition de collecte (signature déjà portée par le job) ; sans lui, ils vieillissent — cas des 15 novembre au 26 décembre 2026. L’amont fait la loi des millésimes : loyers 2026 attendus début 2027, DVF 2026 complet en avril 2027, FiLoSoFi 2024 à la prochaine édition INSEE. Les contours du fond de carte restent l’édition 2018, vérifiés chaque mois sans régénération ; le CORS du relevé direct navigateur reste non isolé et Paris regroupé retombe sur la collecte datée."
+
+[[edition]]
+chemin = "docs/rd/inventaire-controles.md"
+date = 2026-12-26
+auteur = "agent"
+empreinte_avant = "2c0f6f233a738df651934c3bf8638b53570f03c6e1ede239732897a720b0f603"
+empreinte_apres = "58c400d6629e9baa52d599aa92431ffe807c561edbb46b885dd2752c8b80401b"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "data-gouv-loyers-api", "insee-melodi-filosofi-catalog", "data-gouv-carburants"]
+mesures = []
+constat = "Relecture du 26 décembre 2026 de la fraîcheur des chiffres publiés (sources cerema-api-dvf-mutations https://apidf.cerema.dev/dvf_opendata/mutations/ , data-gouv-dvf https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres , data-gouv-loyers-api https://www.data.gouv.fr/api/1/datasets/resultats-nationaux-des-observatoires-locaux-des-loyers/ , insee-melodi-filosofi-catalog https://api.insee.fr/melodi/catalog/DS_FILOSOFI_CC , data-gouv-carburants https://www.data.gouv.fr/datasets/prix-des-carburants-en-france-flux-instantane-v2-amelioree , rapport daté docs/rd/fraicheur-des-chiffres-2026-12-26.md) : la collecte mensuelle planifiée tournait depuis novembre 2026 (découverte du dernier millésime, provenance signée par le job, proposition de fusion automatique) mais sa proposition n’était jamais fusionnée — celle du 2 décembre est restée ouverte 24 jours, le site servant les données du 15 novembre et aucun revenu communal. Collecte relancée le 26 décembre 2026 (run 51976772558) : proposition #338 vérifiée sur ses millésimes (DVF édition d’octobre 2026, loyers 2025 — le 2026 n’est pas publié —, FiLoSoFi 2023 édition du 6 août 2026, revenus entrés : 98 fichiers) et fusionnée dans main ; #321 fermée comme supplantée. Le job de relevé des médianes regroupées reçoit la même permanence : planification le 5 de chaque mois, provenance auto-signée et proposition de fusion depuis main. Inventaire resynchronisé (778 unités), plan complet à 861 fichiers, mémoire régénérée (562 entrées)."
+limite = "La permanence des fichiers datés tient au geste mensuel de fusionner la proposition de collecte (signature déjà portée par le job) ; sans lui, ils vieillissent — cas des 15 novembre au 26 décembre 2026. L’amont fait la loi des millésimes : loyers 2026 attendus début 2027, DVF 2026 complet en avril 2027, FiLoSoFi 2024 à la prochaine édition INSEE. Les contours du fond de carte restent l’édition 2018, vérifiés chaque mois sans régénération ; le CORS du relevé direct navigateur reste non isolé et Paris regroupé retombe sur la collecte datée."
+
+[[edition]]
+chemin = "docs/rd/journal.md"
+date = 2026-12-26
+auteur = "agent"
+empreinte_avant = "95103d7e0d159b213a190938d45e7c0fa2218512e3b2078382d18eb42df103fe"
+empreinte_apres = "bc634aba5ba3a79d38f7e1294756caea9e44ba3371417954f90f9c831d3301c0"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "data-gouv-loyers-api", "insee-melodi-filosofi-catalog", "data-gouv-carburants"]
+mesures = []
+constat = "Relecture du 26 décembre 2026 de la fraîcheur des chiffres publiés (sources cerema-api-dvf-mutations https://apidf.cerema.dev/dvf_opendata/mutations/ , data-gouv-dvf https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres , data-gouv-loyers-api https://www.data.gouv.fr/api/1/datasets/resultats-nationaux-des-observatoires-locaux-des-loyers/ , insee-melodi-filosofi-catalog https://api.insee.fr/melodi/catalog/DS_FILOSOFI_CC , data-gouv-carburants https://www.data.gouv.fr/datasets/prix-des-carburants-en-france-flux-instantane-v2-amelioree , rapport daté docs/rd/fraicheur-des-chiffres-2026-12-26.md) : la collecte mensuelle planifiée tournait depuis novembre 2026 (découverte du dernier millésime, provenance signée par le job, proposition de fusion automatique) mais sa proposition n’était jamais fusionnée — celle du 2 décembre est restée ouverte 24 jours, le site servant les données du 15 novembre et aucun revenu communal. Collecte relancée le 26 décembre 2026 (run 51976772558) : proposition #338 vérifiée sur ses millésimes (DVF édition d’octobre 2026, loyers 2025 — le 2026 n’est pas publié —, FiLoSoFi 2023 édition du 6 août 2026, revenus entrés : 98 fichiers) et fusionnée dans main ; #321 fermée comme supplantée. Le job de relevé des médianes regroupées reçoit la même permanence : planification le 5 de chaque mois, provenance auto-signée et proposition de fusion depuis main. Inventaire resynchronisé (778 unités), plan complet à 861 fichiers, mémoire régénérée (562 entrées)."
+limite = "La permanence des fichiers datés tient au geste mensuel de fusionner la proposition de collecte (signature déjà portée par le job) ; sans lui, ils vieillissent — cas des 15 novembre au 26 décembre 2026. L’amont fait la loi des millésimes : loyers 2026 attendus début 2027, DVF 2026 complet en avril 2027, FiLoSoFi 2024 à la prochaine édition INSEE. Les contours du fond de carte restent l’édition 2018, vérifiés chaque mois sans régénération ; le CORS du relevé direct navigateur reste non isolé et Paris regroupé retombe sur la collecte datée."
+
+[[edition]]
+chemin = "docs/rd/plan-projet-complet-2026-11-11.md"
+date = 2026-12-26
+auteur = "agent"
+empreinte_avant = "7b897fdf42d6f79ade0be98ad0c9d18d1f37252744f66bf9ac17323a8ecedba2"
+empreinte_apres = "cc84508d1626099bfe9f4c033bd9af327b6e5943f5a9305f2e67deb73a0a6cce"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "data-gouv-loyers-api", "insee-melodi-filosofi-catalog", "data-gouv-carburants"]
+mesures = []
+constat = "Relecture du 26 décembre 2026 de la fraîcheur des chiffres publiés (sources cerema-api-dvf-mutations https://apidf.cerema.dev/dvf_opendata/mutations/ , data-gouv-dvf https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres , data-gouv-loyers-api https://www.data.gouv.fr/api/1/datasets/resultats-nationaux-des-observatoires-locaux-des-loyers/ , insee-melodi-filosofi-catalog https://api.insee.fr/melodi/catalog/DS_FILOSOFI_CC , data-gouv-carburants https://www.data.gouv.fr/datasets/prix-des-carburants-en-france-flux-instantane-v2-amelioree , rapport daté docs/rd/fraicheur-des-chiffres-2026-12-26.md) : la collecte mensuelle planifiée tournait depuis novembre 2026 (découverte du dernier millésime, provenance signée par le job, proposition de fusion automatique) mais sa proposition n’était jamais fusionnée — celle du 2 décembre est restée ouverte 24 jours, le site servant les données du 15 novembre et aucun revenu communal. Collecte relancée le 26 décembre 2026 (run 51976772558) : proposition #338 vérifiée sur ses millésimes (DVF édition d’octobre 2026, loyers 2025 — le 2026 n’est pas publié —, FiLoSoFi 2023 édition du 6 août 2026, revenus entrés : 98 fichiers) et fusionnée dans main ; #321 fermée comme supplantée. Le job de relevé des médianes regroupées reçoit la même permanence : planification le 5 de chaque mois, provenance auto-signée et proposition de fusion depuis main. Inventaire resynchronisé (778 unités), plan complet à 861 fichiers, mémoire régénérée (562 entrées)."
+limite = "La permanence des fichiers datés tient au geste mensuel de fusionner la proposition de collecte (signature déjà portée par le job) ; sans lui, ils vieillissent — cas des 15 novembre au 26 décembre 2026. L’amont fait la loi des millésimes : loyers 2026 attendus début 2027, DVF 2026 complet en avril 2027, FiLoSoFi 2024 à la prochaine édition INSEE. Les contours du fond de carte restent l’édition 2018, vérifiés chaque mois sans régénération ; le CORS du relevé direct navigateur reste non isolé et Paris regroupé retombe sur la collecte datée."
+
+[[edition]]
+chemin = "docs/rd/plan-projet-complet-2026-11-11.toml"
+date = 2026-12-26
+auteur = "agent"
+empreinte_avant = "ab54025a27bfb98b26a518afb628aca8bc0a9542e917de2cfae53450aee2fe6c"
+empreinte_apres = "e5f71d60fded39643e4088e88205174b785bd5f6f45750429688e29c8fd9de4e"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "data-gouv-loyers-api", "insee-melodi-filosofi-catalog", "data-gouv-carburants"]
+mesures = []
+constat = "Relecture du 26 décembre 2026 de la fraîcheur des chiffres publiés (sources cerema-api-dvf-mutations https://apidf.cerema.dev/dvf_opendata/mutations/ , data-gouv-dvf https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres , data-gouv-loyers-api https://www.data.gouv.fr/api/1/datasets/resultats-nationaux-des-observatoires-locaux-des-loyers/ , insee-melodi-filosofi-catalog https://api.insee.fr/melodi/catalog/DS_FILOSOFI_CC , data-gouv-carburants https://www.data.gouv.fr/datasets/prix-des-carburants-en-france-flux-instantane-v2-amelioree , rapport daté docs/rd/fraicheur-des-chiffres-2026-12-26.md) : la collecte mensuelle planifiée tournait depuis novembre 2026 (découverte du dernier millésime, provenance signée par le job, proposition de fusion automatique) mais sa proposition n’était jamais fusionnée — celle du 2 décembre est restée ouverte 24 jours, le site servant les données du 15 novembre et aucun revenu communal. Collecte relancée le 26 décembre 2026 (run 51976772558) : proposition #338 vérifiée sur ses millésimes (DVF édition d’octobre 2026, loyers 2025 — le 2026 n’est pas publié —, FiLoSoFi 2023 édition du 6 août 2026, revenus entrés : 98 fichiers) et fusionnée dans main ; #321 fermée comme supplantée. Le job de relevé des médianes regroupées reçoit la même permanence : planification le 5 de chaque mois, provenance auto-signée et proposition de fusion depuis main. Inventaire resynchronisé (778 unités), plan complet à 861 fichiers, mémoire régénérée (562 entrées)."
+limite = "La permanence des fichiers datés tient au geste mensuel de fusionner la proposition de collecte (signature déjà portée par le job) ; sans lui, ils vieillissent — cas des 15 novembre au 26 décembre 2026. L’amont fait la loi des millésimes : loyers 2026 attendus début 2027, DVF 2026 complet en avril 2027, FiLoSoFi 2024 à la prochaine édition INSEE. Les contours du fond de carte restent l’édition 2018, vérifiés chaque mois sans régénération ; le CORS du relevé direct navigateur reste non isolé et Paris regroupé retombe sur la collecte datée."
+
+[[edition]]
+chemin = "eva.html"
+date = 2026-12-26
+auteur = "agent"
+empreinte_avant = "a16afe58b8adacd5bdd69a9bcd64abcc6c39620cb32ccb6dfcf3ef1ed6f651c7"
+empreinte_apres = "f145a02c43f9c61fee77164b3aba2ea7cf3822f25de6eb242e2e8c3329677fb3"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "data-gouv-loyers-api", "insee-melodi-filosofi-catalog", "data-gouv-carburants"]
+mesures = []
+constat = "Relecture du 26 décembre 2026 de la fraîcheur des chiffres publiés (sources cerema-api-dvf-mutations https://apidf.cerema.dev/dvf_opendata/mutations/ , data-gouv-dvf https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres , data-gouv-loyers-api https://www.data.gouv.fr/api/1/datasets/resultats-nationaux-des-observatoires-locaux-des-loyers/ , insee-melodi-filosofi-catalog https://api.insee.fr/melodi/catalog/DS_FILOSOFI_CC , data-gouv-carburants https://www.data.gouv.fr/datasets/prix-des-carburants-en-france-flux-instantane-v2-amelioree , rapport daté docs/rd/fraicheur-des-chiffres-2026-12-26.md) : la collecte mensuelle planifiée tournait depuis novembre 2026 (découverte du dernier millésime, provenance signée par le job, proposition de fusion automatique) mais sa proposition n’était jamais fusionnée — celle du 2 décembre est restée ouverte 24 jours, le site servant les données du 15 novembre et aucun revenu communal. Collecte relancée le 26 décembre 2026 (run 51976772558) : proposition #338 vérifiée sur ses millésimes (DVF édition d’octobre 2026, loyers 2025 — le 2026 n’est pas publié —, FiLoSoFi 2023 édition du 6 août 2026, revenus entrés : 98 fichiers) et fusionnée dans main ; #321 fermée comme supplantée. Le job de relevé des médianes regroupées reçoit la même permanence : planification le 5 de chaque mois, provenance auto-signée et proposition de fusion depuis main. Inventaire resynchronisé (778 unités), plan complet à 861 fichiers, mémoire régénérée (562 entrées)."
+limite = "La permanence des fichiers datés tient au geste mensuel de fusionner la proposition de collecte (signature déjà portée par le job) ; sans lui, ils vieillissent — cas des 15 novembre au 26 décembre 2026. L’amont fait la loi des millésimes : loyers 2026 attendus début 2027, DVF 2026 complet en avril 2027, FiLoSoFi 2024 à la prochaine édition INSEE. Les contours du fond de carte restent l’édition 2018, vérifiés chaque mois sans régénération ; le CORS du relevé direct navigateur reste non isolé et Paris regroupé retombe sur la collecte datée."
+
+[[edition]]
+chemin = "outils/verifier-relecture-contenus.py"
+date = 2026-12-26
+auteur = "agent"
+empreinte_avant = "e62bb5da0e682625ae0a4d1dcbd677b09aa7fc6fe42de63afe79fff78c3dcf53"
+empreinte_apres = "6c2fa7b7630fe47fd0341aea039b3cac689dbbad5db5ce6c2ee8261a1ddf5fab"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "data-gouv-loyers-api", "insee-melodi-filosofi-catalog", "data-gouv-carburants"]
+mesures = []
+constat = "Relecture du 26 décembre 2026 de la fraîcheur des chiffres publiés (sources cerema-api-dvf-mutations https://apidf.cerema.dev/dvf_opendata/mutations/ , data-gouv-dvf https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres , data-gouv-loyers-api https://www.data.gouv.fr/api/1/datasets/resultats-nationaux-des-observatoires-locaux-des-loyers/ , insee-melodi-filosofi-catalog https://api.insee.fr/melodi/catalog/DS_FILOSOFI_CC , data-gouv-carburants https://www.data.gouv.fr/datasets/prix-des-carburants-en-france-flux-instantane-v2-amelioree , rapport daté docs/rd/fraicheur-des-chiffres-2026-12-26.md) : la collecte mensuelle planifiée tournait depuis novembre 2026 (découverte du dernier millésime, provenance signée par le job, proposition de fusion automatique) mais sa proposition n’était jamais fusionnée — celle du 2 décembre est restée ouverte 24 jours, le site servant les données du 15 novembre et aucun revenu communal. Collecte relancée le 26 décembre 2026 (run 51976772558) : proposition #338 vérifiée sur ses millésimes (DVF édition d’octobre 2026, loyers 2025 — le 2026 n’est pas publié —, FiLoSoFi 2023 édition du 6 août 2026, revenus entrés : 98 fichiers) et fusionnée dans main ; #321 fermée comme supplantée. Le job de relevé des médianes regroupées reçoit la même permanence : planification le 5 de chaque mois, provenance auto-signée et proposition de fusion depuis main. Inventaire resynchronisé (778 unités), plan complet à 861 fichiers, mémoire régénérée (562 entrées)."
+limite = "La permanence des fichiers datés tient au geste mensuel de fusionner la proposition de collecte (signature déjà portée par le job) ; sans lui, ils vieillissent — cas des 15 novembre au 26 décembre 2026. L’amont fait la loi des millésimes : loyers 2026 attendus début 2027, DVF 2026 complet en avril 2027, FiLoSoFi 2024 à la prochaine édition INSEE. Les contours du fond de carte restent l’édition 2018, vérifiés chaque mois sans régénération ; le CORS du relevé direct navigateur reste non isolé et Paris regroupé retombe sur la collecte datée."
+
+[[edition]]
+chemin = "docs/rd/eva/memoire.json"
+date = 2026-12-26
+auteur = "agent"
+empreinte_avant = "f1f6a7e2c2efa00deaadf4dc29a808c24af2dc324bb421aa95bca4266bb7cf7b"
+empreinte_apres = "f9e7a441247550838f8f533e99b582af9e25679a428931a3234e0df2c6292666"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "data-gouv-loyers-api", "insee-melodi-filosofi-catalog", "data-gouv-carburants"]
+mesures = []
+constat = "Relecture du 26 décembre 2026, correctif du lot de fraîcheur après l’échec du job graphismes (run 51977397825, sources du lot : cerema-api-dvf-mutations, data-gouv-dvf, data-gouv-loyers-api, insee-melodi-filosofi-catalog, data-gouv-carburants) : même signature qu’au lot du 25 décembre — fond lu à 0,055 en pleine transition de 0,15 s contre 0,13 attendu — malgré la stabilité à deux lectures ajoutée alors. L’essai d’habillage des commandes exige désormais trois lectures identiques espacées de 100 ms et au moins 500 ms écoulées depuis le basculement avant de tenir le fond pour final ; le correctif est consigné au journal et la mémoire ÉVA est régénérée sur le corpus modifié (562 entrées)."
+limite = "Le correctif borne le faux stable (valeur figée entre deux lectures sous charge du runner) sans le supprimer par construction : passé le budget de lecture, la dernière valeur lue est rendue et l’assertion conclut comme avant. Il ne change aucun chiffre publié ; la limite du lot de fraîcheur demeure (permanence des fichiers datés par la fusion mensuelle, millésimes à venir de l’amont, CORS non isolé)."
+
+[[edition]]
+chemin = "docs/rd/journal.md"
+date = 2026-12-26
+auteur = "agent"
+empreinte_avant = "bc634aba5ba3a79d38f7e1294756caea9e44ba3371417954f90f9c831d3301c0"
+empreinte_apres = "c1b1ce32a32eaba2889bbd6ef3326ed9db9ad87b595c5b5aab052bd0ab5ac580"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "data-gouv-loyers-api", "insee-melodi-filosofi-catalog", "data-gouv-carburants"]
+mesures = []
+constat = "Relecture du 26 décembre 2026, correctif du lot de fraîcheur après l’échec du job graphismes (run 51977397825, sources du lot : cerema-api-dvf-mutations, data-gouv-dvf, data-gouv-loyers-api, insee-melodi-filosofi-catalog, data-gouv-carburants) : même signature qu’au lot du 25 décembre — fond lu à 0,055 en pleine transition de 0,15 s contre 0,13 attendu — malgré la stabilité à deux lectures ajoutée alors. L’essai d’habillage des commandes exige désormais trois lectures identiques espacées de 100 ms et au moins 500 ms écoulées depuis le basculement avant de tenir le fond pour final ; le correctif est consigné au journal et la mémoire ÉVA est régénérée sur le corpus modifié (562 entrées)."
+limite = "Le correctif borne le faux stable (valeur figée entre deux lectures sous charge du runner) sans le supprimer par construction : passé le budget de lecture, la dernière valeur lue est rendue et l’assertion conclut comme avant. Il ne change aucun chiffre publié ; la limite du lot de fraîcheur demeure (permanence des fichiers datés par la fusion mensuelle, millésimes à venir de l’amont, CORS non isolé)."
+
+[[edition]]
+chemin = "outils/test-experience.cjs"
+date = 2026-12-26
+auteur = "agent"
+empreinte_avant = "e9b53efca9a5c8e29be078af1cef353a1840d64957ae5c584246fd80ef40f20c"
+empreinte_apres = "9d766a99ab02da69e16a2eca6a2a54a8ecafd3fbc2ea52dbaee1aa7f7f8817be"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "data-gouv-loyers-api", "insee-melodi-filosofi-catalog", "data-gouv-carburants"]
+mesures = []
+constat = "Relecture du 26 décembre 2026, correctif du lot de fraîcheur après l’échec du job graphismes (run 51977397825, sources du lot : cerema-api-dvf-mutations, data-gouv-dvf, data-gouv-loyers-api, insee-melodi-filosofi-catalog, data-gouv-carburants) : même signature qu’au lot du 25 décembre — fond lu à 0,055 en pleine transition de 0,15 s contre 0,13 attendu — malgré la stabilité à deux lectures ajoutée alors. L’essai d’habillage des commandes exige désormais trois lectures identiques espacées de 100 ms et au moins 500 ms écoulées depuis le basculement avant de tenir le fond pour final ; le correctif est consigné au journal et la mémoire ÉVA est régénérée sur le corpus modifié (562 entrées)."
+limite = "Le correctif borne le faux stable (valeur figée entre deux lectures sous charge du runner) sans le supprimer par construction : passé le budget de lecture, la dernière valeur lue est rendue et l’assertion conclut comme avant. Il ne change aucun chiffre publié ; la limite du lot de fraîcheur demeure (permanence des fichiers datés par la fusion mensuelle, millésimes à venir de l’amont, CORS non isolé)."

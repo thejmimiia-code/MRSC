@@ -64,6 +64,8 @@ RAPPORTS = (
     RACINE / "docs" / "rd" / "chiffres-actuels-temps-reel-2026-12-24.md",
     RACINE / "docs" / "rd" / "prix-vente-direct-2026-12-25.md",
     RACINE / "docs" / "rd" / "relecture-mediane-carte-2026-12-25.md",
+    RACINE / "docs" / "rd" / "releve-medianes-groupees-2026-12-25.md",
+    RACINE / "docs" / "rd" / "fraicheur-des-chiffres-2026-12-26.md",
 )
 JS = RACINE / "assets" / "js" / "site.js"
 CSS = RACINE / "assets" / "css" / "site.css"
