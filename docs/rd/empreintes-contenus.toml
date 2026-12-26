@@ -3835,10 +3835,10 @@ urls = ["https://apidf.cerema.dev/dvf_opendata/mutations/", "https://www.data.go
 
 [[unite]]
 chemin = "docs/rd/releve-medianes-groupees.json"
-empreinte = "2483af4cac142b681a433c45331dc4b8a2d614b7586cb9f1ac401901a9736978"
+empreinte = "7181dabf71f70b5539d95e8cee1f679b04dd6f983f4bb0c4070be9753353c90b"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-12-25
+date_derniere_relecture = 2026-12-26
 urls = ["https://apidf.cerema.dev/dvf_opendata/mutations/", "https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres"]
 
 [[unite]]

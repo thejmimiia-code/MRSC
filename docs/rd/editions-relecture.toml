@@ -19862,3 +19862,15 @@ sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "data-gouv-loyers-api", 
 mesures = []
 constat = "Relecture du 26 décembre 2026, correctif du lot de fraîcheur après l’échec du job graphismes (run 51977397825, sources du lot : cerema-api-dvf-mutations, data-gouv-dvf, data-gouv-loyers-api, insee-melodi-filosofi-catalog, data-gouv-carburants) : même signature qu’au lot du 25 décembre — fond lu à 0,055 en pleine transition de 0,15 s contre 0,13 attendu — malgré la stabilité à deux lectures ajoutée alors. L’essai d’habillage des commandes exige désormais trois lectures identiques espacées de 100 ms et au moins 500 ms écoulées depuis le basculement avant de tenir le fond pour final ; le correctif est consigné au journal et la mémoire ÉVA est régénérée sur le corpus modifié (562 entrées)."
 limite = "Le correctif borne le faux stable (valeur figée entre deux lectures sous charge du runner) sans le supprimer par construction : passé le budget de lecture, la dernière valeur lue est rendue et l’assertion conclut comme avant. Il ne change aucun chiffre publié ; la limite du lot de fraîcheur demeure (permanence des fichiers datés par la fusion mensuelle, millésimes à venir de l’amont, CORS non isolé)."
+
+[[edition]]
+chemin = "docs/rd/releve-medianes-groupees.json"
+date = 2026-12-26
+auteur = "agent"
+empreinte_avant = "2483af4cac142b681a433c45331dc4b8a2d614b7586cb9f1ac401901a9736978"
+empreinte_apres = "7181dabf71f70b5539d95e8cee1f679b04dd6f983f4bb0c4070be9753353c90b"
+nature = "mesure-interne"
+sources = []
+mesures = ["outils/relever-medianes-groupees.py", "outils/test_relever_medianes_groupees.py", "api/prix-vente-live.py", "outils/test_prix_vente_live.py"]
+constat = "Relevé automatique des médianes regroupées de prix de vente en direct (API Données foncières du Cerema, DVF+ open data, DGFiP, Licence Ouverte 2.0), calculées par le relais du site (api/prix-vente-live.py) interrogé code INSEE par code via le lanceur, pages de 200 lignes ; le fichier consigne pour Paris (75056), Lyon (69123) et Marseille (13055) les médianes au m² des appartements et des maisons, les ventes comptées après les gardes du relais, la fenêtre des ventes et le total des lignes renvoyées par le serveur par type. Aucun recalcul manuel : le JSON est la sortie verbatim du calcul éprouvé par les bancs du lanceur et du relais, lancés dans ce même job avant le relevé."
+limite = "Le relevé est exécuté par curl depuis un runner CI : il prouve les médianes calculées par le code du relais sur les lignes renvoyées par l’API au jour du job, pas l’en-tête CORS depuis un navigateur réel, ni le comportement des listes de codes joints sur l’hébergement servi. DVF est une édition semestrielle de la DGFiP : le relevé donne les dernières ventes publiées à sa date, jamais des prix du jour."
