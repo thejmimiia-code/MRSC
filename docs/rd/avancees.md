@@ -10,8 +10,8 @@
 
 | Mesure | Valeur |
 | --- | ---: |
-| Avancées consignées | 125 |
-| Période couverte | du 2026-10-20 au 2026-12-25 |
+| Avancées consignées | 126 |
+| Période couverte | du 2026-10-20 au 2026-12-26 |
 | Contrôles exécutables cités | 142 |
 | Initiatives du portefeuille concernées | 17 |
 
@@ -3089,6 +3089,29 @@ Initiatives liées : `cout-de-la-vie-et-carte`.
 **Suite.** Éprouver la fiche dans un navigateur réel, en clair et en sombre, puis relire les médianes relevées de Paris, Lyon et d’une commune rurale contre les fichiers DVF publiés ; si le CORS direct est refusé partout, documenter le relais comme le chemin nominal sur l’hébergement qui le sert.
 
 Initiatives liées : `cout-de-la-vie-et-carte`.
+
+### `collecte-mensuelle-fusionnee-les-chiffres-a-jour-en-permanence` — La collecte mensuelle tournait depuis novembre, mais personne ne fusionnait sa proposition : les chiffres rentrent dans main
+
+*Consignée le 2026-12-26.*
+
+**Constat.** L’audit de fraîcheur du 26 décembre 2026 confronte chaque famille affichée à sa source : DVF édition d’octobre 2026, loyers millésime 2025 (le 2026 n’est pas publié), FiLoSoFi millésime 2023 (édition INSEE du 6 août 2026), carburants en flux direct. Les mécaniques existent et tournent : le job de collecte est planifié le 1er du mois, découvre le dernier millésime publié, signe lui-même la provenance des fichiers produits et ouvre une proposition de fusion. Mais cette proposition n’était jamais fusionnée : celle du 2 décembre 2026 (#321) est restée ouverte 24 jours. Conséquence visible côté site : du 15 novembre au 26 décembre 2026, les données servies dataient du 15 novembre et les revenus communaux — pourtant demandés par la carte à chaque affichage — étaient absents du dépôt, leurs fichiers dormant dans la proposition ouverte.
+
+**Ce que cela change.** La collecte du 26 décembre 2026 (run 51976772558) a produit la proposition #338 — DVF recollecté, loyers 2025, revenus FiLoSoFi 2023 entrés (98 fichiers), carburants du jour, index refait — vérifiée sur ses millésimes puis fusionnée dans main ; #321 est fermée comme supplantée. Le job de relevé des médianes regroupées reçoit la même permanence : planification le 5 de chaque mois (les éditions DVF paraissent en avril et octobre), provenance auto-signée et proposition de fusion pour les exécutions depuis main. Les endpoints carburants et prix de vente en direct, eux, n’ont jamais dépendu d’une collecte.
+
+**Preuves dans le dépôt :**
+
+- `.github/workflows/releve-medianes.yml`
+- `docs/rd/fraicheur-des-chiffres-2026-12-26.md`
+- `assets/data/vie-chere/revenus/_etat.json`
+- `assets/data/vie-chere/_etat.json`
+
+**Contrôle qui la maintient :** `python3 outils/verifier-workflows.py && python3 outils/test_verifier_workflows.py && python3 outils/verifier-relecture-contenus.py`
+
+**Limite — ce que cela ne prouve pas.** La permanence des fichiers datés tient à un geste mensuel — fusionner la proposition de collecte, dont la signature est déjà portée par le job ; sans lui, les fichiers vieillissent (cas du 15 novembre au 26 décembre 2026). L’amont fait la loi des millésimes : loyers 2026 attendus début 2027, DVF 2026 complet en avril 2027, FiLoSoFi 2024 à la prochaine édition INSEE (la précédente date du 6 août 2026). Les contours du fond de carte restent l’édition 2018, vérifiés chaque mois sans être régénérés ; le relevé direct navigateur reste conditionné au CORS non isolé, et Paris regroupé retombe sur la collecte datée.
+
+**Suite.** Fusionner chaque mois la proposition de collecte — fermer l’ancienne comme supplantée quand deux propositions s’empilent ; vérifier au 1er février 2027 que les loyers 2026 sont entrés par la collecte mensuelle ; relancer le relevé des médianes à l’édition DVF d’avril 2027 ; éprouver le relais déployé pour Lyon (neuf codes joints) et Marseille (seize).
+
+Initiatives liées : `cout-de-la-vie-et-carte`, `coordination-de-tous-les-agents`.
 
 ## 3. Ce que ce registre ne dit pas
 

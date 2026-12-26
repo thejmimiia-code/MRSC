@@ -8,7 +8,7 @@ auteur = "agent"
 date = "2026-11-11"
 heure_utc = "16:48"
 demande = "poursuivre la R et D, l’innovation et la prospective, avec un plan complet sur l’ensemble du projet"
-total = 762
+total = 861
 zones = 12
 initiatives = 20
 actions = 39
@@ -98,7 +98,7 @@ garde = "outils/verifier-integration.py"
 etat = "ressources non orphelines"
 prochaine_action = "Maintenir les relevés de poids et les variantes d’images"
 limite = "Les six relevés binaires périmés restent à remesurer après publication."
-nombre = 148
+nombre = 246
 
 [[zone]]
 id = "docs"
@@ -108,7 +108,7 @@ garde = "outils/verifier-rd-continue.py"
 etat = "19 initiatives suivies"
 prochaine_action = "Régénérer toute sortie dérivée depuis son générateur"
 limite = "Un document de travail n’est ni une décision ni une validation."
-nombre = 204
+nombre = 205
 
 [[zone]]
 id = "outils"

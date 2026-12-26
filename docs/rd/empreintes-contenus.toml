@@ -395,10 +395,10 @@ date_derniere_relecture = 2026-12-25
 
 [[unite]]
 chemin = ".github/workflows/releve-medianes.yml"
-empreinte = "a7645af88d45cf20fdb48e75e45a8ae7795c60796b48b9a71b9da8b3863e23ef"
+empreinte = "adf3c06420b31d6399bbc2081d7d283f65ce823bf4d879470d74707fb736c389"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-12-25
+date_derniere_relecture = 2026-12-26
 
 [[unite]]
 chemin = ".github/workflows/veille-apprentissages.yml"
@@ -3354,17 +3354,17 @@ date_reference = 2026-11-09
 
 [[unite]]
 chemin = "docs/rd/avancees.md"
-empreinte = "b4252513018339ee98ead1894564bbb7f233ed8b141113de35ae5f641881d55b"
+empreinte = "ad343795eb6a53fb49ce3e76bf8908f081db8d5f192bfdf4433eb7fa1719439d"
 etat = "relu-par-agent"
 apostrophes = 1227
-date_derniere_relecture = 2026-12-25
+date_derniere_relecture = 2026-12-26
 
 [[unite]]
 chemin = "docs/rd/avancees.toml"
-empreinte = "1c82d2e832dc21bd484635af73f5a1d261e7d1d5a9e01584e69473e2c641d785"
+empreinte = "45bdbca1129530641fef6723a5e233ea7d2b86e739e5ec7e3c5514c085e5c623"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-12-25
+date_derniere_relecture = 2026-12-26
 
 [[unite]]
 chemin = "docs/rd/bibliotheque-skills.md"
@@ -3450,10 +3450,10 @@ urls = ["https://thejmimiia-code.github.io/MRSC/", "https://github.com/thejmimii
 
 [[unite]]
 chemin = "docs/rd/eva/graphe.dot"
-empreinte = "73813000fe76b6eb7c388ed0100879f452740313397fd78355a54895d603b5ce"
+empreinte = "ae2f2fd110af69685329a85b840f8e65bb9364d5a5f1a51aa4099b282a4cbd9c"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-12-25
+date_derniere_relecture = 2026-12-26
 
 [[unite]]
 chemin = "docs/rd/eva/graphe.md"
@@ -3464,18 +3464,18 @@ date_derniere_relecture = 2026-11-14
 
 [[unite]]
 chemin = "docs/rd/eva/memoire.json"
-empreinte = "e081fb66e462b3702c2caf336b47a97ba09716a46e2e89c062e9b4b116a73a5e"
+empreinte = "f1f6a7e2c2efa00deaadf4dc29a808c24af2dc324bb421aa95bca4266bb7cf7b"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-12-25
+date_derniere_relecture = 2026-12-26
 urls = ["https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary"]
 
 [[unite]]
 chemin = "docs/rd/eva/plan.md"
-empreinte = "964ef109a601d4ec137635241f0fb1b0c614965fb11269ba6d83b10b0a4636cb"
+empreinte = "4e19e05a0cc8fbe3f68442b648bf2ec9bb425c7deaadea0ea75d83f0237c927a"
 etat = "relu-par-agent"
 apostrophes = 72
-date_derniere_relecture = 2026-12-25
+date_derniere_relecture = 2026-12-26
 
 [[unite]]
 chemin = "docs/rd/eva/plan.toml"
@@ -3498,6 +3498,14 @@ etat = "relu-par-agent"
 apostrophes = 935
 date_derniere_relecture = 2026-12-24
 urls = ["https://thejmimiia-code.github.io/MRSC/assets/css/site.css"]
+
+[[unite]]
+chemin = "docs/rd/fraicheur-des-chiffres-2026-12-26.md"
+empreinte = "928fd01cd91c0eada72ec95b1e2c22ae7ce267310cb88894a14447157bd2c5fb"
+etat = "relu-par-agent"
+apostrophes = 0
+date_derniere_relecture = 2026-12-26
+urls = ["https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres", "https://apidf.cerema.dev/dvf_opendata/mutations/", "https://www.data.gouv.fr/api/1/datasets/resultats-nationaux-des-observatoires-locaux-des-loyers/", "https://api.insee.fr/melodi/catalog/DS_FILOSOFI_CC", "https://www.data.gouv.fr/datasets/prix-des-carburants-en-france-flux-instantane-v2-amelioree", "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/prix-des-carburants-en-france-flux-instantane-v2/records"]
 
 [[unite]]
 chemin = "docs/rd/fusions-du-19-octobre-2026.md"
@@ -3547,10 +3555,10 @@ urls = ["https://www.insee.fr/fr/statistiques/8739245", "https://doi.org/10.1177
 
 [[unite]]
 chemin = "docs/rd/inventaire-controles.md"
-empreinte = "2c0f6f233a738df651934c3bf8638b53570f03c6e1ede239732897a720b0f603"
+empreinte = "58c400d6629e9baa52d599aa92431ffe807c561edbb46b885dd2752c8b80401b"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-12-25
+date_derniere_relecture = 2026-12-26
 
 [[unite]]
 chemin = "docs/rd/inventaire-couleurs-jetons.md"
@@ -3561,10 +3569,10 @@ date_reference = 2026-11-09
 
 [[unite]]
 chemin = "docs/rd/journal.md"
-empreinte = "95103d7e0d159b213a190938d45e7c0fa2218512e3b2078382d18eb42df103fe"
+empreinte = "bc634aba5ba3a79d38f7e1294756caea9e44ba3371417954f90f9c831d3301c0"
 etat = "relu-par-agent"
 apostrophes = 2365
-date_derniere_relecture = 2026-12-25
+date_derniere_relecture = 2026-12-26
 urls = ["https://thejmimiia-code.github.io/MRSC/assets/css/site.css", "https://www.ign.fr/mag/apprendre-lire-une-carte-en-cinq-etapes", "https://www.ign.fr/publications-de-l-ign/institut/Ressources_pedagogiques/livret_decouvrez_LMDC.pdf", "https://thejmimiia-code.github.io/MRSC/", "https://github.com/AnswerDotAI/llms-txt", "https://github.com/mattpocock/skills/tree/49dd158d1076134a641b33efb035946536778336", "https://github.com/addyosmani/agent-skills/tree/1be8e34187e34647bb83adc3a1323b26ae6f6abe"]
 
 [[unite]]
@@ -3613,17 +3621,17 @@ date_derniere_relecture = 2026-12-24
 
 [[unite]]
 chemin = "docs/rd/plan-projet-complet-2026-11-11.md"
-empreinte = "7b897fdf42d6f79ade0be98ad0c9d18d1f37252744f66bf9ac17323a8ecedba2"
+empreinte = "cc84508d1626099bfe9f4c033bd9af327b6e5943f5a9305f2e67deb73a0a6cce"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-12-25
+date_derniere_relecture = 2026-12-26
 
 [[unite]]
 chemin = "docs/rd/plan-projet-complet-2026-11-11.toml"
-empreinte = "ab54025a27bfb98b26a518afb628aca8bc0a9542e917de2cfae53450aee2fe6c"
+empreinte = "e5f71d60fded39643e4088e88205174b785bd5f6f45750429688e29c8fd9de4e"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-12-25
+date_derniere_relecture = 2026-12-26
 
 [[unite]]
 chemin = "docs/rd/plan-site-complet-2026-11-11.md"
@@ -4213,10 +4221,10 @@ urls = ["https://thejmimiia-code.github.io/MRSC/documents.html", "https://www.jo
 
 [[unite]]
 chemin = "eva.html"
-empreinte = "a16afe58b8adacd5bdd69a9bcd64abcc6c39620cb32ccb6dfcf3ef1ed6f651c7"
+empreinte = "f145a02c43f9c61fee77164b3aba2ea7cf3822f25de6eb242e2e8c3329677fb3"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-12-25
+date_derniere_relecture = 2026-12-26
 urls = ["https://thejmimiia-code.github.io/MRSC/eva.html", "https://www.nvidia.com/en-us/products/workstations/dgx-spark/"]
 
 [[unite]]
@@ -5355,10 +5363,10 @@ urls = ["https://github.com/thejmimiia-code/MRSC/blob/main/docs/rd/protocole-ess
 
 [[unite]]
 chemin = "outils/verifier-relecture-contenus.py"
-empreinte = "e62bb5da0e682625ae0a4d1dcbd677b09aa7fc6fe42de63afe79fff78c3dcf53"
+empreinte = "6c2fa7b7630fe47fd0341aea039b3cac689dbbad5db5ce6c2ee8261a1ddf5fab"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-12-25
+date_derniere_relecture = 2026-12-26
 
 [[unite]]
 chemin = "outils/verifier-resilience-statutaire.py"

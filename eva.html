@@ -174,8 +174,8 @@
             <h3 id="presentation-chantiers-1-title">Chantier mémoire et plan (ce dépôt)</h3>
             <ul role="list">
               <li><strong>Un plan en douze phases, tenu par un contrôle automatique.</strong> Chaque phase porte sa preuve, son test, sa limite et son statut ; une phase ne peut être dite « faite » sans test, ni « hors de portée » sans condition écrite.</li>
-              <li><strong>Une mémoire à trois horizons.</strong> 559 entrées indexées (11 à court terme, 476 à moyen terme, 72 à long terme), chacune renvoyant à sa source par un chemin et un numéro de ligne, sans recopier les documents.</li>
-              <li><strong>Un graphe dérivé des registres.</strong> Phases, branches du projet, avancées et preuves reliées : 368 nœuds et 816 arêtes, dans deux formats lisibles par des outils graphiques.</li>
+              <li><strong>Une mémoire à trois horizons.</strong> 562 entrées indexées (11 à court terme, 478 à moyen terme, 73 à long terme), chacune renvoyant à sa source par un chemin et un numéro de ligne, sans recopier les documents.</li>
+              <li><strong>Un graphe dérivé des registres.</strong> Phases, branches du projet, avancées et preuves reliées : 372 nœuds et 822 arêtes, dans deux formats lisibles par des outils graphiques.</li>
             </ul>
           </article>
           <article class="eva-liste" aria-labelledby="presentation-chantiers-2-title">
@@ -230,9 +230,9 @@
           <article class="eva-liste" aria-labelledby="bilan-fonctionne-title">
             <h3 id="bilan-fonctionne-title">Ce qui a fonctionné</h3>
             <ul role="list">
-              <li><strong>Une mémoire à trois horizons.</strong> Un index de 559 entrées (11 à court terme, 476 à moyen terme, 72 à long terme) retrouve un fait par son chemin et son numéro de ligne, sans recopier les documents : 223 505 octets d’index pour 2 492 785 octets de corpus.</li>
+              <li><strong>Une mémoire à trois horizons.</strong> Un index de 562 entrées (11 à court terme, 478 à moyen terme, 73 à long terme) retrouve un fait par son chemin et son numéro de ligne, sans recopier les documents : 223 505 octets d’index pour 2 492 785 octets de corpus.</li>
               <li><strong>Un rappel mesuré, pas promis.</strong> Le 24 décembre 2026, la recherche dans l’index répond en 27,718 millisecondes en médiane et 29,938 millisecondes au maximum sur dix requêtes, pour un budget déclaré de 1 500 millisecondes. Ce chiffre mesure l’index, pas la pertinence du résultat ni une réponse humaine.</li>
-              <li><strong>Un graphe navigable.</strong> Les phases, les branches du projet et leurs preuves sont reliées dans un graphe dérivé des registres : 368 nœuds et 816 arêtes.</li>
+              <li><strong>Un graphe navigable.</strong> Les phases, les branches du projet et leurs preuves sont reliées dans un graphe dérivé des registres : 372 nœuds et 822 arêtes.</li>
               <li><strong>Une extension ÉVA dans le dépôt amont du simulateur.</strong> Le moteur y est emballé pour le bus d’événements d’ÉVA (protocole 4.2.3, intégré le 20 septembre 2026 selon le journal des modifications du dépôt amont) : il reçoit une demande de scénario et publie la trajectoire calculée, avec onze scénarios exposés, un contrôle de santé, et un mode autonome de repli quand le superviseur ÉVA est absent. Un banc de tests dédié couvre cet adaptateur dans le dépôt amont.</li>
               <li><strong>Un entraînement EVA dans un fork de nanoGPT.</strong> Une configuration dite « course 4 » y reprend à 50 000 itérations un modèle de 41 millions de paramètres, sur un corpus annoncé à 313 millions de tokens avec un vocabulaire BPE de 32 000 entrées, jusqu’à une cible de 100 000 itérations, avec une micro-pause GPU pour tenir la stabilité sous Windows. Le dépôt ne contient que la configuration, le script d’inférence et un échantillon de sortie : ni les données du corpus ni les poids du modèle n’y sont versionnés.</li>
               <li><strong>Aucune branche sans phase.</strong> Les initiatives du portefeuille sont toutes nommées dans au moins une phase ; le contrôle refuse une branche oubliée.</li>
@@ -289,7 +289,7 @@
             <tbody>
               <tr>
                 <th scope="row">Mémoire à trois horizons</th>
-                <td>559 entrées indexées (11 à court terme, 476 à moyen terme, 72 à long terme) ; chaque entrée renvoie à sa source par un chemin et un numéro de ligne, sans recopier les documents.</td>
+                <td>562 entrées indexées (11 à court terme, 478 à moyen terme, 73 à long terme) ; chaque entrée renvoie à sa source par un chemin et un numéro de ligne, sans recopier les documents.</td>
                 <td>Banc de la mémoire rejoué le 24 décembre 2026 : 10 cas verts, index régénéré à l’identique depuis une copie fraîche.</td>
                 <td>L’index retrouve des mots et des pointeurs ; il ne comprend pas une question. Un fait écrit nulle part reste introuvable.</td>
                 <td>Fait</td>
@@ -310,7 +310,7 @@
               </tr>
               <tr>
                 <th scope="row">Graphe dérivé des registres</th>
-                <td>368 nœuds et 816 arêtes reliant phases, branches du projet, avancées et preuves, en deux formats lisibles par des outils graphiques.</td>
+                <td>372 nœuds et 822 arêtes reliant phases, branches du projet, avancées et preuves, en deux formats lisibles par des outils graphiques.</td>
                 <td>Régénération de la mémoire ÉVA le 24 décembre 2026 (graphe dérivé, jamais saisi à la main).</td>
                 <td>Le graphe n’ajoute rien à ce que les registres disent déjà : c’est une navigation, pas une connaissance nouvelle.</td>
                 <td>Fait (dérivé)</td>
