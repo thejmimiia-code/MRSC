@@ -3464,10 +3464,10 @@ date_derniere_relecture = 2026-11-14
 
 [[unite]]
 chemin = "docs/rd/eva/memoire.json"
-empreinte = "f9e7a441247550838f8f533e99b582af9e25679a428931a3234e0df2c6292666"
+empreinte = "1f1da3f973a9831b864682728f78b19a56c8d9898055f7d6fe561c14bdf51eb2"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-12-26
+date_derniere_relecture = 2026-12-27
 urls = ["https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary"]
 
 [[unite]]
@@ -3569,10 +3569,10 @@ date_reference = 2026-11-09
 
 [[unite]]
 chemin = "docs/rd/journal.md"
-empreinte = "c1b1ce32a32eaba2889bbd6ef3326ed9db9ad87b595c5b5aab052bd0ab5ac580"
+empreinte = "9a8838431c7dc488a370b0b4613592836ae044f745fafadaf1ae6eea533974b3"
 etat = "relu-par-agent"
-apostrophes = 2365
-date_derniere_relecture = 2026-12-26
+apostrophes = 2362
+date_derniere_relecture = 2026-12-27
 urls = ["https://thejmimiia-code.github.io/MRSC/assets/css/site.css", "https://www.ign.fr/mag/apprendre-lire-une-carte-en-cinq-etapes", "https://www.ign.fr/publications-de-l-ign/institut/Ressources_pedagogiques/livret_decouvrez_LMDC.pdf", "https://thejmimiia-code.github.io/MRSC/", "https://github.com/AnswerDotAI/llms-txt", "https://github.com/mattpocock/skills/tree/49dd158d1076134a641b33efb035946536778336", "https://github.com/addyosmani/agent-skills/tree/1be8e34187e34647bb83adc3a1323b26ae6f6abe"]
 
 [[unite]]
@@ -4221,10 +4221,10 @@ urls = ["https://thejmimiia-code.github.io/MRSC/documents.html", "https://www.jo
 
 [[unite]]
 chemin = "eva.html"
-empreinte = "f145a02c43f9c61fee77164b3aba2ea7cf3822f25de6eb242e2e8c3329677fb3"
+empreinte = "238ef164a0e733bdea0c13422a8d1b7f348068b995f0d37f371a4f81226ff682"
 etat = "relu-par-agent"
 apostrophes = 0
-date_derniere_relecture = 2026-12-26
+date_derniere_relecture = 2026-12-27
 urls = ["https://thejmimiia-code.github.io/MRSC/eva.html", "https://www.nvidia.com/en-us/products/workstations/dgx-spark/"]
 
 [[unite]]
