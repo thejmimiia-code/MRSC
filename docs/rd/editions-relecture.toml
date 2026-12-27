@@ -19874,3 +19874,39 @@ sources = []
 mesures = ["outils/relever-medianes-groupees.py", "outils/test_relever_medianes_groupees.py", "api/prix-vente-live.py", "outils/test_prix_vente_live.py"]
 constat = "Relevé automatique des médianes regroupées de prix de vente en direct (API Données foncières du Cerema, DVF+ open data, DGFiP, Licence Ouverte 2.0), calculées par le relais du site (api/prix-vente-live.py) interrogé code INSEE par code via le lanceur, pages de 200 lignes ; le fichier consigne pour Paris (75056), Lyon (69123) et Marseille (13055) les médianes au m² des appartements et des maisons, les ventes comptées après les gardes du relais, la fenêtre des ventes et le total des lignes renvoyées par le serveur par type. Aucun recalcul manuel : le JSON est la sortie verbatim du calcul éprouvé par les bancs du lanceur et du relais, lancés dans ce même job avant le relevé."
 limite = "Le relevé est exécuté par curl depuis un runner CI : il prouve les médianes calculées par le code du relais sur les lignes renvoyées par l’API au jour du job, pas l’en-tête CORS depuis un navigateur réel, ni le comportement des listes de codes joints sur l’hébergement servi. DVF est une édition semestrielle de la DGFiP : le relevé donne les dernières ventes publiées à sa date, jamais des prix du jour."
+
+[[edition]]
+chemin = "docs/rd/eva/memoire.json"
+date = 2026-12-27
+auteur = "agent"
+empreinte_avant = "f9e7a441247550838f8f533e99b582af9e25679a428931a3234e0df2c6292666"
+empreinte_apres = "1f1da3f973a9831b864682728f78b19a56c8d9898055f7d6fe561c14bdf51eb2"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "data-gouv-loyers-api", "insee-melodi-filosofi-catalog", "data-gouv-carburants"]
+mesures = []
+constat = "Restauration du 26 décembre 2026, à la demande de ne rien perdre : sept retouches de journal écrites après fusion de leurs propositions entre le 25 octobre et le 1er novembre 2026 (branches de session arena/104e6417, 1ea04101, 3f128d7f, 91e909ed, a6be134d, ccaf8b0d, 8860e045) n’existaient que sur ces branches ; elles sont ré-appliquées à leur place dans le journal de main (clôtures des PR #231, #241, #242, #244, #245, #246 et entrée du 25 octobre 2026 sur les dépôts sans issues), vérifiées une à une par leurs signatures (numéros de run et de commits de fusion). Le correctif de code de la branche 8860e045 (garde has_issues dans les workflows) est déjà dans main par un autre commit ; les autres fichiers des branches de session ont des versions plus récentes dans main. Mémoire ÉVA régénérée (563 entrées), eva.html resynchronisée. Les branches sources sont conservées intactes."
+limite = "La restauration ne réconcilie pas les autres divergences des branches de session d’octobre-novembre (états anciens des registres et du code, déjà remplacés par des versions plus récentes dans main) ; la branche donnees/vie-chere-2026-11-14 conserve la collecte rejetée du 14 novembre 2026 comme archive. L’URL de la feuille publiée dans la clôture de #241 pointe vers le site servi à l’époque ; sa présence est héritée du texte restauré."
+
+[[edition]]
+chemin = "docs/rd/journal.md"
+date = 2026-12-27
+auteur = "agent"
+empreinte_avant = "c1b1ce32a32eaba2889bbd6ef3326ed9db9ad87b595c5b5aab052bd0ab5ac580"
+empreinte_apres = "9a8838431c7dc488a370b0b4613592836ae044f745fafadaf1ae6eea533974b3"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "data-gouv-loyers-api", "insee-melodi-filosofi-catalog", "data-gouv-carburants"]
+mesures = []
+constat = "Restauration du 26 décembre 2026, à la demande de ne rien perdre : sept retouches de journal écrites après fusion de leurs propositions entre le 25 octobre et le 1er novembre 2026 (branches de session arena/104e6417, 1ea04101, 3f128d7f, 91e909ed, a6be134d, ccaf8b0d, 8860e045) n’existaient que sur ces branches ; elles sont ré-appliquées à leur place dans le journal de main (clôtures des PR #231, #241, #242, #244, #245, #246 et entrée du 25 octobre 2026 sur les dépôts sans issues), vérifiées une à une par leurs signatures (numéros de run et de commits de fusion). Le correctif de code de la branche 8860e045 (garde has_issues dans les workflows) est déjà dans main par un autre commit ; les autres fichiers des branches de session ont des versions plus récentes dans main. Mémoire ÉVA régénérée (563 entrées), eva.html resynchronisée. Les branches sources sont conservées intactes."
+limite = "La restauration ne réconcilie pas les autres divergences des branches de session d’octobre-novembre (états anciens des registres et du code, déjà remplacés par des versions plus récentes dans main) ; la branche donnees/vie-chere-2026-11-14 conserve la collecte rejetée du 14 novembre 2026 comme archive. L’URL de la feuille publiée dans la clôture de #241 pointe vers le site servi à l’époque ; sa présence est héritée du texte restauré."
+
+[[edition]]
+chemin = "eva.html"
+date = 2026-12-27
+auteur = "agent"
+empreinte_avant = "f145a02c43f9c61fee77164b3aba2ea7cf3822f25de6eb242e2e8c3329677fb3"
+empreinte_apres = "238ef164a0e733bdea0c13422a8d1b7f348068b995f0d37f371a4f81226ff682"
+nature = "fait-source"
+sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "data-gouv-loyers-api", "insee-melodi-filosofi-catalog", "data-gouv-carburants"]
+mesures = []
+constat = "Restauration du 26 décembre 2026, à la demande de ne rien perdre : sept retouches de journal écrites après fusion de leurs propositions entre le 25 octobre et le 1er novembre 2026 (branches de session arena/104e6417, 1ea04101, 3f128d7f, 91e909ed, a6be134d, ccaf8b0d, 8860e045) n’existaient que sur ces branches ; elles sont ré-appliquées à leur place dans le journal de main (clôtures des PR #231, #241, #242, #244, #245, #246 et entrée du 25 octobre 2026 sur les dépôts sans issues), vérifiées une à une par leurs signatures (numéros de run et de commits de fusion). Le correctif de code de la branche 8860e045 (garde has_issues dans les workflows) est déjà dans main par un autre commit ; les autres fichiers des branches de session ont des versions plus récentes dans main. Mémoire ÉVA régénérée (563 entrées), eva.html resynchronisée. Les branches sources sont conservées intactes."
+limite = "La restauration ne réconcilie pas les autres divergences des branches de session d’octobre-novembre (états anciens des registres et du code, déjà remplacés par des versions plus récentes dans main) ; la branche donnees/vie-chere-2026-11-14 conserve la collecte rejetée du 14 novembre 2026 comme archive. L’URL de la feuille publiée dans la clôture de #241 pointe vers le site servi à l’époque ; sa présence est héritée du texte restauré."
