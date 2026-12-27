@@ -8,6 +8,7 @@ digraph memoire {
   ".github/workflows/maj-simulateur.yml" [shape=plaintext, label=".github/workflows/maj-simulateur.yml"];
   ".github/workflows/relecture-contenus.yml" [shape=plaintext, label=".github/workflows/relecture-contenus.yml"];
   ".github/workflows/releve-medianes.yml" [shape=plaintext, label=".github/workflows/releve-medianes.yml"];
+  ".github/workflows/veille-fraicheur-sources.yml" [shape=plaintext, label=".github/workflows/veille-fraicheur-sources.yml"];
   ".github/workflows/verification.yml" [shape=plaintext, label=".github/workflows/verification.yml"];
   "AGENTS.md" [shape=plaintext, label="AGENTS.md"];
   "api/prix-vente-live.py" [shape=plaintext, label="api/prix-vente-live.py"];
@@ -149,6 +150,7 @@ digraph memoire {
   "avancee:une-sentinelle-reseau-se-teste-sans-reseau" [shape=note, label="avancee:une-sentinelle-reseau-se-teste-sans-reseau"];
   "avancee:une-structure-qui-convient-nest-pas-un-texte-relu" [shape=note, label="avancee:une-structure-qui-convient-nest-pas-un-texte-relu"];
   "avancee:unifier-les-panneaux-ne-rend-pas-les-boutons-identiques" [shape=note, label="avancee:unifier-les-panneaux-ne-rend-pas-les-boutons-identiques"];
+  "avancee:veille-hebdomadaire-millesimes-sources" [shape=note, label="avancee:veille-hebdomadaire-millesimes-sources"];
   "branche:autres-langues-et-contextes" [shape=ellipse, label="branche:autres-langues-et-contextes"];
   "branche:cartographier-les-lacunes" [shape=ellipse, label="branche:cartographier-les-lacunes"];
   "branche:co-conception-et-essais" [shape=ellipse, label="branche:co-conception-et-essais"];
@@ -240,6 +242,7 @@ digraph memoire {
   "docs/rd/sujet-securite-electricite.md" [shape=plaintext, label="docs/rd/sujet-securite-electricite.md"];
   "docs/rd/sujet-securite-sciences.md" [shape=plaintext, label="docs/rd/sujet-securite-sciences.md"];
   "docs/rd/sujet-systemes-embarques.md" [shape=plaintext, label="docs/rd/sujet-systemes-embarques.md"];
+  "docs/rd/synchronisation-figures-live-2026-12-27.md" [shape=plaintext, label="docs/rd/synchronisation-figures-live-2026-12-27.md"];
   "docs/rd/vie-chere-carte-2026-11-13.md" [shape=plaintext, label="docs/rd/vie-chere-carte-2026-11-13.md"];
   "documents.html" [shape=plaintext, label="documents.html"];
   "eva.html" [shape=plaintext, label="eva.html"];
@@ -301,6 +304,7 @@ digraph memoire {
   "outils/test_exemples_statistiques.py" [shape=plaintext, label="outils/test_exemples_statistiques.py"];
   "outils/test_fichiers_servis.py" [shape=plaintext, label="outils/test_fichiers_servis.py"];
   "outils/test_focus.py" [shape=plaintext, label="outils/test_focus.py"];
+  "outils/test_fraicheur_sources.py" [shape=plaintext, label="outils/test_fraicheur_sources.py"];
   "outils/test_memoire_eva.py" [shape=plaintext, label="outils/test_memoire_eva.py"];
   "outils/test_mesure_graphismes.mjs" [shape=plaintext, label="outils/test_mesure_graphismes.mjs"];
   "outils/test_modele_grilles.py" [shape=plaintext, label="outils/test_modele_grilles.py"];
@@ -342,6 +346,7 @@ digraph memoire {
   "outils/verifier-budgets-visuels.py" [shape=plaintext, label="outils/verifier-budgets-visuels.py"];
   "outils/verifier-fiches-statistiques.cjs" [shape=plaintext, label="outils/verifier-fiches-statistiques.cjs"];
   "outils/verifier-fichiers-servis.py" [shape=plaintext, label="outils/verifier-fichiers-servis.py"];
+  "outils/verifier-fraicheur-sources.py" [shape=plaintext, label="outils/verifier-fraicheur-sources.py"];
   "outils/verifier-fusions.py" [shape=plaintext, label="outils/verifier-fusions.py"];
   "outils/verifier-graphismes.cjs" [shape=plaintext, label="outils/verifier-graphismes.cjs"];
   "outils/verifier-integration.py" [shape=plaintext, label="outils/verifier-integration.py"];
@@ -865,6 +870,10 @@ digraph memoire {
   "avancee:unifier-les-panneaux-ne-rend-pas-les-boutons-identiques" -> "outils/test-experience.cjs" [label="prouvée par"];
   "avancee:unifier-les-panneaux-ne-rend-pas-les-boutons-identiques" -> "outils/test_mutations_affichages.py" [label="prouvée par"];
   "avancee:unifier-les-panneaux-ne-rend-pas-les-boutons-identiques" -> "outils/verifier-affichages.py" [label="prouvée par"];
+  "avancee:veille-hebdomadaire-millesimes-sources" -> ".github/workflows/veille-fraicheur-sources.yml" [label="prouvée par"];
+  "avancee:veille-hebdomadaire-millesimes-sources" -> "docs/rd/synchronisation-figures-live-2026-12-27.md" [label="prouvée par"];
+  "avancee:veille-hebdomadaire-millesimes-sources" -> "outils/test_fraicheur_sources.py" [label="prouvée par"];
+  "avancee:veille-hebdomadaire-millesimes-sources" -> "outils/verifier-fraicheur-sources.py" [label="prouvée par"];
   "branche:autres-langues-et-contextes" -> "phase:apprentissages-et-relecture" [label="servie par"];
   "branche:cartographier-les-lacunes" -> "avancee:carte-de-sujet-avant-premiere-fiche" [label="a produit"];
   "branche:cartographier-les-lacunes" -> "avancee:cinq-domaines-points-entree" [label="a produit"];
@@ -968,6 +977,7 @@ digraph memoire {
   "branche:coordination-de-tous-les-agents" -> "avancee:une-ecriture-n-est-pas-un-dessin-et-ce-qui-doit-rester-fixe-se-declare" [label="a produit"];
   "branche:coordination-de-tous-les-agents" -> "avancee:une-edition-non-relue-ne-peut-plus-etre-publiee" [label="a produit"];
   "branche:coordination-de-tous-les-agents" -> "avancee:une-largeur-de-piste-se-calcule-pas-se-choisit" [label="a produit"];
+  "branche:coordination-de-tous-les-agents" -> "avancee:veille-hebdomadaire-millesimes-sources" [label="a produit"];
   "branche:coordination-de-tous-les-agents" -> "phase:economie-de-contexte" [label="servie par"];
   "branche:coordination-de-tous-les-agents" -> "phase:memoire-trois-horizons" [label="servie par"];
   "branche:cout-de-la-vie-et-carte" -> "avancee:chercher-une-ville-et-zoomer-jusqu-a-elle" [label="a produit"];
@@ -979,6 +989,7 @@ digraph memoire {
   "branche:cout-de-la-vie-et-carte" -> "avancee:une-absence-de-donnee-doit-dire-pourquoi" [label="a produit"];
   "branche:cout-de-la-vie-et-carte" -> "avancee:une-maille-qu-on-ne-peut-pas-tenir-ne-se-simule-pas" [label="a produit"];
   "branche:cout-de-la-vie-et-carte" -> "avancee:une-page-qu-on-ne-trouve-pas-n-existe-pas" [label="a produit"];
+  "branche:cout-de-la-vie-et-carte" -> "avancee:veille-hebdomadaire-millesimes-sources" [label="a produit"];
   "branche:cout-de-la-vie-et-carte" -> "phase:continuite-du-support" [label="servie par"];
   "branche:direction-artistique-motion" -> "avancee:la-relecture-de-contenu-est-une-etape-executable-pas-une-lecture-a-faire-valider" [label="a produit"];
   "branche:direction-artistique-motion" -> "avancee:un-theme-est-une-promesse-sur-toutes-les-surfaces" [label="a produit"];

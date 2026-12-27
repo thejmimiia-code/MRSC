@@ -10,9 +10,9 @@
 
 | Mesure | Valeur |
 | --- | ---: |
-| Avancées consignées | 126 |
-| Période couverte | du 2026-10-20 au 2026-12-26 |
-| Contrôles exécutables cités | 142 |
+| Avancées consignées | 127 |
+| Période couverte | du 2026-10-20 au 2026-12-27 |
+| Contrôles exécutables cités | 143 |
 | Initiatives du portefeuille concernées | 17 |
 
 Ces nombres mesurent la traçabilité du registre, pas la valeur des avancées. Une entrée peut être parfaitement traçable et se révéler fausse plus tard : c'est le contrôle qui la contredira.
@@ -3110,6 +3110,31 @@ Initiatives liées : `cout-de-la-vie-et-carte`.
 **Limite — ce que cela ne prouve pas.** La permanence des fichiers datés tient à un geste mensuel — fusionner la proposition de collecte, dont la signature est déjà portée par le job ; sans lui, les fichiers vieillissent (cas du 15 novembre au 26 décembre 2026). L’amont fait la loi des millésimes : loyers 2026 attendus début 2027, DVF 2026 complet en avril 2027, FiLoSoFi 2024 à la prochaine édition INSEE (la précédente date du 6 août 2026). Les contours du fond de carte restent l’édition 2018, vérifiés chaque mois sans être régénérés ; le relevé direct navigateur reste conditionné au CORS non isolé, et Paris regroupé retombe sur la collecte datée.
 
 **Suite.** Fusionner chaque mois la proposition de collecte — fermer l’ancienne comme supplantée quand deux propositions s’empilent ; vérifier au 1er février 2027 que les loyers 2026 sont entrés par la collecte mensuelle ; relancer le relevé des médianes à l’édition DVF d’avril 2027 ; éprouver le relais déployé pour Lyon (neuf codes joints) et Marseille (seize).
+
+Initiatives liées : `cout-de-la-vie-et-carte`, `coordination-de-tous-les-agents`.
+
+### `veille-hebdomadaire-millesimes-sources` — Une édition publiée plus récente que le snapshot devient un échec hebdomadaire visible au lieu d’un silence
+
+*Consignée le 2026-12-27.*
+
+**Constat.** L’audit du 27 décembre 2026 confronte chaque famille affichée à son mode réel : prix de vente et carburants sont déjà relevés en direct (navigateur, puis relais, puis snapshot daté affiché comme tel) ; les loyers sont un snapshot annuel porté par une sonde d’affichage ; les revenus FiLoSoFi 2023 sont un snapshot sans aucune sonde. Entre deux collectes mensuelles, une édition plus récente publiée par une source — FiLoSoFi 2024, loyers 2026, DVF d’avril — ne produisait aucun signal : la page continuait d’afficher l’ancien millésime. Les liens externes de la page de liens n’étaient pas davantage sondés.
+
+**Ce que cela change.** Le job veille-fraicheur-sources (lundi 6 h 40 UTC, lecture seule) sonde les trois fiches sources officielles — mêmes adresses et mêmes lectures que les collecteurs et la carte : année la plus récente des ressources des loyers, produit CSV FR du catalogue Mélodi, ressources DVF modifiées après la collecte — et les compare aux snapshots servis (_etat.json, data-loyers-annee). Code 0 à jour, 1 dérive (échec du job, notification GitHub, conduite : lancer la collecte en avance), 2 sonde impossible nommée. Les liens externes de liens-utiles.html sont sondés en avertissement non bloquant. Banc de 13 cas sur fixtures inscrit à la porte complète.
+
+**Preuves dans le dépôt :**
+
+- `outils/verifier-fraicheur-sources.py`
+- `outils/test_fraicheur_sources.py`
+- `.github/workflows/veille-fraicheur-sources.yml`
+- `docs/rd/synchronisation-figures-live-2026-12-27.md`
+- `assets/data/vie-chere/_etat.json`
+- `assets/data/vie-chere/revenus/_etat.json`
+
+**Contrôle qui la maintient :** `python3 outils/test_fraicheur_sources.py && python3 outils/verifier-workflows.py`
+
+**Limite — ce que cela ne prouve pas.** La veille signale, elle ne fusionne pas : la proposition mensuelle de collecte reste un geste humain (décision du 26 décembre), désormais rendu visible par le rouge hebdomadaire. Le signal DVF repose sur la date de modification d’une ressource (une retouche de fiche peut signaler à tort) ; les liens tiers ne sont constatés qu’en réponse HTTP ; le relevé unitaire des revenus en direct n’est pas implémenté (sonde de découverte SDMX en CI d’abord) et le relais déployé Lyon/Marseille reste à éprouver sur le site servi.
+
+**Suite.** Sonde de découverte CI de la requête unitaire Mélodi par commune, puis relais revenus avec repli daté ; éprouver le relais déployé (Lyon neuf codes, Marseille seize) ; laisser la veille capter loyers 2026, DVF avril 2027 et FiLoSoFi 2024 dès publication.
 
 Initiatives liées : `cout-de-la-vie-et-carte`, `coordination-de-tous-les-agents`.
 

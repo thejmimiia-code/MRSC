@@ -1,0 +1,76 @@
+name: Veille de fraîcheur des sources de chiffres
+
+# Les pages de chiffres servent des snapshots collectés (loyers, revenus,
+# prix de vente DVF) entre deux passages mensuels du job de collecte. Si une
+# source officielle publie une édition plus récente entre-temps, rien ne le
+# disait : la page continuait d'afficher l'ancien millésime comme à jour
+# (seuls les loyers portent une sonde d'affichage dans le navigateur).
+#
+# Cette veille hebdomadaire interroge les trois fiches sources (les mêmes
+# adresses que les collecteurs) et les compare aux snapshots servis. Elle ne
+# modifie rien, ne publie rien et n'écrit nulle part : un échec fait échouer
+# le job, GitHub prévient par courriel, et la conduite à tenir est de lancer
+# la collecte mensuelle en avance (son job découvre le dernier millésime et
+# signe lui-même la provenance avant d'ouvrir sa proposition).
+#
+# Le contrôle des liens externes de la page de liens est un avertissement :
+# la pourriture des liens tiers est fréquente et ne doit ni masquer une
+# dérive de millésime ni rendre le rouge illisible. Il écrit son rapport dans
+# le résumé de l'exécution et continue sur erreur.
+
+on:
+  schedule:
+    - cron: "40 6 * * 1" # chaque lundi, 6 h 40 UTC (avant la veille du simulateur, 7 h)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: veille-fraicheur-sources
+  cancel-in-progress: false
+
+jobs:
+  fraicheur:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Compile the checker
+        run: python3 -m py_compile outils/verifier-fraicheur-sources.py outils/test_fraicheur_sources.py
+
+      - name: Sondes de millésimes (un échec signale une édition plus récente publiée)
+        shell: bash
+        run: |
+          set -uo pipefail
+          rapport="$RUNNER_TEMP/fraicheur-sources.md"
+          python3 outils/verifier-fraicheur-sources.py --sondes | tee "$rapport"
+          statut=${PIPESTATUS[0]}
+          {
+            echo "## Veille de fraîcheur des sources — sondes de millésimes"
+            echo
+            cat "$rapport"
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit "$statut"
+
+      - name: Liens externes de la page de liens (avertissement, sans bloquer)
+        if: always()
+        continue-on-error: true
+        shell: bash
+        run: |
+          set -uo pipefail
+          rapport="$RUNNER_TEMP/fraicheur-liens.md"
+          python3 outils/verifier-fraicheur-sources.py --liens | tee "$rapport"
+          statut=${PIPESTATUS[0]}
+          {
+            echo "## Veille de fraîcheur des sources — liens externes"
+            echo
+            cat "$rapport"
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit "$statut"

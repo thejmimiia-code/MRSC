@@ -19910,3 +19910,183 @@ sources = ["cerema-api-dvf-mutations", "data-gouv-dvf", "data-gouv-loyers-api", 
 mesures = []
 constat = "Restauration du 26 décembre 2026, à la demande de ne rien perdre : sept retouches de journal écrites après fusion de leurs propositions entre le 25 octobre et le 1er novembre 2026 (branches de session arena/104e6417, 1ea04101, 3f128d7f, 91e909ed, a6be134d, ccaf8b0d, 8860e045) n’existaient que sur ces branches ; elles sont ré-appliquées à leur place dans le journal de main (clôtures des PR #231, #241, #242, #244, #245, #246 et entrée du 25 octobre 2026 sur les dépôts sans issues), vérifiées une à une par leurs signatures (numéros de run et de commits de fusion). Le correctif de code de la branche 8860e045 (garde has_issues dans les workflows) est déjà dans main par un autre commit ; les autres fichiers des branches de session ont des versions plus récentes dans main. Mémoire ÉVA régénérée (563 entrées), eva.html resynchronisée. Les branches sources sont conservées intactes."
 limite = "La restauration ne réconcilie pas les autres divergences des branches de session d’octobre-novembre (états anciens des registres et du code, déjà remplacés par des versions plus récentes dans main) ; la branche donnees/vie-chere-2026-11-14 conserve la collecte rejetée du 14 novembre 2026 comme archive. L’URL de la feuille publiée dans la clôture de #241 pointe vers le site servi à l’époque ; sa présence est héritée du texte restauré."
+
+[[edition]]
+chemin = ".github/workflows/veille-fraicheur-sources.yml"
+date = 2026-12-27
+auteur = "agent"
+empreinte_avant = "(absente : unite nouvelle)"
+empreinte_apres = "a9f3603f1c5026534cbf93df6ed00538b8370b9c2df57c19415a634534c832c8"
+nature = "fait-source"
+sources = ["data-gouv-loyers-api", "data-gouv-dvf", "insee-melodi-filosofi-catalog"]
+mesures = []
+constat = "Lot du 27 décembre 2026 (R&D synchronisation en direct) : audit des modes réels par famille — prix de vente et carburants déjà en direct navigateur puis relais puis snapshot daté affiché comme tel ; loyers snapshot annuel avec sonde d’affichage ; revenus FiLoSoFi 2023 snapshot sans sonde ; simulateur déjà à trois niveaux avec veille amont ; recomptages conformes (34 969 communes, 31 579 avec prix, 109 départements), aucun chiffre en dur divergent. Ajout d’une veille hebdomadaire en lecture seule (outil, banc de 13 cas sur fixtures, job du lundi 6 h 40 UTC) qui compare les millésimes publiés par les trois sources officielles aux snapshots servis — codes distincts : à jour, dérive (édition plus récente publiée, échec du job), sonde impossible — et sonde les liens externes de la page de liens en avertissement. Registres resynchronisés : inventaire des contrôles (94 outils), plan du projet (865 fichiers), 127e avancée, entrée de journal du 27 décembre 2026. Mémoire ÉVA régénérée en dernier (566 entrées)."
+limite = "La veille signale, elle ne fusionne pas : la proposition mensuelle de collecte reste un geste humain, désormais rendu visible par l’échec hebdomadaire. Liens tiers constatés en réponse HTTP seulement (contenu non garanti) ; le signal DVF repose sur la date de modification d’une ressource (une retouche de fiche peut signaler à tort) ; le relevé unitaire des revenus en direct n’est pas implémenté (sonde de découverte SDMX en CI d’abord) ; le relais prix de vente déployé (Lyon neuf codes joints, Marseille seize) reste à éprouver sur le site servi."
+
+[[edition]]
+chemin = ".github/workflows/verification.yml"
+date = 2026-12-27
+auteur = "agent"
+empreinte_avant = "cbdd0091f66b10890787770d959f2157aa8f2338639ba965a549217b2c163893"
+empreinte_apres = "00fa5ad399a6a6e779510ccf6c46aba62ab8fc0d2d358045f92f9b906e8b0f74"
+nature = "fait-source"
+sources = ["data-gouv-loyers-api", "data-gouv-dvf", "insee-melodi-filosofi-catalog"]
+mesures = []
+constat = "Lot du 27 décembre 2026 (R&D synchronisation en direct) : audit des modes réels par famille — prix de vente et carburants déjà en direct navigateur puis relais puis snapshot daté affiché comme tel ; loyers snapshot annuel avec sonde d’affichage ; revenus FiLoSoFi 2023 snapshot sans sonde ; simulateur déjà à trois niveaux avec veille amont ; recomptages conformes (34 969 communes, 31 579 avec prix, 109 départements), aucun chiffre en dur divergent. Ajout d’une veille hebdomadaire en lecture seule (outil, banc de 13 cas sur fixtures, job du lundi 6 h 40 UTC) qui compare les millésimes publiés par les trois sources officielles aux snapshots servis — codes distincts : à jour, dérive (édition plus récente publiée, échec du job), sonde impossible — et sonde les liens externes de la page de liens en avertissement. Registres resynchronisés : inventaire des contrôles (94 outils), plan du projet (865 fichiers), 127e avancée, entrée de journal du 27 décembre 2026. Mémoire ÉVA régénérée en dernier (566 entrées)."
+limite = "La veille signale, elle ne fusionne pas : la proposition mensuelle de collecte reste un geste humain, désormais rendu visible par l’échec hebdomadaire. Liens tiers constatés en réponse HTTP seulement (contenu non garanti) ; le signal DVF repose sur la date de modification d’une ressource (une retouche de fiche peut signaler à tort) ; le relevé unitaire des revenus en direct n’est pas implémenté (sonde de découverte SDMX en CI d’abord) ; le relais prix de vente déployé (Lyon neuf codes joints, Marseille seize) reste à éprouver sur le site servi."
+
+[[edition]]
+chemin = "docs/rd/avancees.md"
+date = 2026-12-27
+auteur = "agent"
+empreinte_avant = "ad343795eb6a53fb49ce3e76bf8908f081db8d5f192bfdf4433eb7fa1719439d"
+empreinte_apres = "83bad700e47320629f239e5b68e6a6243139382d4c4a768cf2c3c07f9558fba2"
+nature = "fait-source"
+sources = ["data-gouv-loyers-api", "data-gouv-dvf", "insee-melodi-filosofi-catalog"]
+mesures = []
+constat = "Lot du 27 décembre 2026 (R&D synchronisation en direct) : audit des modes réels par famille — prix de vente et carburants déjà en direct navigateur puis relais puis snapshot daté affiché comme tel ; loyers snapshot annuel avec sonde d’affichage ; revenus FiLoSoFi 2023 snapshot sans sonde ; simulateur déjà à trois niveaux avec veille amont ; recomptages conformes (34 969 communes, 31 579 avec prix, 109 départements), aucun chiffre en dur divergent. Ajout d’une veille hebdomadaire en lecture seule (outil, banc de 13 cas sur fixtures, job du lundi 6 h 40 UTC) qui compare les millésimes publiés par les trois sources officielles aux snapshots servis — codes distincts : à jour, dérive (édition plus récente publiée, échec du job), sonde impossible — et sonde les liens externes de la page de liens en avertissement. Registres resynchronisés : inventaire des contrôles (94 outils), plan du projet (865 fichiers), 127e avancée, entrée de journal du 27 décembre 2026. Mémoire ÉVA régénérée en dernier (566 entrées)."
+limite = "La veille signale, elle ne fusionne pas : la proposition mensuelle de collecte reste un geste humain, désormais rendu visible par l’échec hebdomadaire. Liens tiers constatés en réponse HTTP seulement (contenu non garanti) ; le signal DVF repose sur la date de modification d’une ressource (une retouche de fiche peut signaler à tort) ; le relevé unitaire des revenus en direct n’est pas implémenté (sonde de découverte SDMX en CI d’abord) ; le relais prix de vente déployé (Lyon neuf codes joints, Marseille seize) reste à éprouver sur le site servi."
+
+[[edition]]
+chemin = "docs/rd/avancees.toml"
+date = 2026-12-27
+auteur = "agent"
+empreinte_avant = "45bdbca1129530641fef6723a5e233ea7d2b86e739e5ec7e3c5514c085e5c623"
+empreinte_apres = "33f887cc097b55aafb6abd48ba6c78c6fefc510d701eea9fcb9bd89d4dfcae62"
+nature = "fait-source"
+sources = ["data-gouv-loyers-api", "data-gouv-dvf", "insee-melodi-filosofi-catalog"]
+mesures = []
+constat = "Lot du 27 décembre 2026 (R&D synchronisation en direct) : audit des modes réels par famille — prix de vente et carburants déjà en direct navigateur puis relais puis snapshot daté affiché comme tel ; loyers snapshot annuel avec sonde d’affichage ; revenus FiLoSoFi 2023 snapshot sans sonde ; simulateur déjà à trois niveaux avec veille amont ; recomptages conformes (34 969 communes, 31 579 avec prix, 109 départements), aucun chiffre en dur divergent. Ajout d’une veille hebdomadaire en lecture seule (outil, banc de 13 cas sur fixtures, job du lundi 6 h 40 UTC) qui compare les millésimes publiés par les trois sources officielles aux snapshots servis — codes distincts : à jour, dérive (édition plus récente publiée, échec du job), sonde impossible — et sonde les liens externes de la page de liens en avertissement. Registres resynchronisés : inventaire des contrôles (94 outils), plan du projet (865 fichiers), 127e avancée, entrée de journal du 27 décembre 2026. Mémoire ÉVA régénérée en dernier (566 entrées)."
+limite = "La veille signale, elle ne fusionne pas : la proposition mensuelle de collecte reste un geste humain, désormais rendu visible par l’échec hebdomadaire. Liens tiers constatés en réponse HTTP seulement (contenu non garanti) ; le signal DVF repose sur la date de modification d’une ressource (une retouche de fiche peut signaler à tort) ; le relevé unitaire des revenus en direct n’est pas implémenté (sonde de découverte SDMX en CI d’abord) ; le relais prix de vente déployé (Lyon neuf codes joints, Marseille seize) reste à éprouver sur le site servi."
+
+[[edition]]
+chemin = "docs/rd/eva/graphe.dot"
+date = 2026-12-27
+auteur = "agent"
+empreinte_avant = "ae2f2fd110af69685329a85b840f8e65bb9364d5a5f1a51aa4099b282a4cbd9c"
+empreinte_apres = "7ccc1255ce10501e7376db047db60cf81622e2d3988411df771c32e300c54788"
+nature = "fait-source"
+sources = ["data-gouv-loyers-api", "data-gouv-dvf", "insee-melodi-filosofi-catalog"]
+mesures = []
+constat = "Lot du 27 décembre 2026 (R&D synchronisation en direct) : audit des modes réels par famille — prix de vente et carburants déjà en direct navigateur puis relais puis snapshot daté affiché comme tel ; loyers snapshot annuel avec sonde d’affichage ; revenus FiLoSoFi 2023 snapshot sans sonde ; simulateur déjà à trois niveaux avec veille amont ; recomptages conformes (34 969 communes, 31 579 avec prix, 109 départements), aucun chiffre en dur divergent. Ajout d’une veille hebdomadaire en lecture seule (outil, banc de 13 cas sur fixtures, job du lundi 6 h 40 UTC) qui compare les millésimes publiés par les trois sources officielles aux snapshots servis — codes distincts : à jour, dérive (édition plus récente publiée, échec du job), sonde impossible — et sonde les liens externes de la page de liens en avertissement. Registres resynchronisés : inventaire des contrôles (94 outils), plan du projet (865 fichiers), 127e avancée, entrée de journal du 27 décembre 2026. Mémoire ÉVA régénérée en dernier (566 entrées)."
+limite = "La veille signale, elle ne fusionne pas : la proposition mensuelle de collecte reste un geste humain, désormais rendu visible par l’échec hebdomadaire. Liens tiers constatés en réponse HTTP seulement (contenu non garanti) ; le signal DVF repose sur la date de modification d’une ressource (une retouche de fiche peut signaler à tort) ; le relevé unitaire des revenus en direct n’est pas implémenté (sonde de découverte SDMX en CI d’abord) ; le relais prix de vente déployé (Lyon neuf codes joints, Marseille seize) reste à éprouver sur le site servi."
+
+[[edition]]
+chemin = "docs/rd/eva/memoire.json"
+date = 2026-12-27
+auteur = "agent"
+empreinte_avant = "1f1da3f973a9831b864682728f78b19a56c8d9898055f7d6fe561c14bdf51eb2"
+empreinte_apres = "664c0dfabbeb9b354811ae2fd8999800d512983c79665d1136c39bea1f9f1dfb"
+nature = "fait-source"
+sources = ["data-gouv-loyers-api", "data-gouv-dvf", "insee-melodi-filosofi-catalog"]
+mesures = []
+constat = "Lot du 27 décembre 2026 (R&D synchronisation en direct) : audit des modes réels par famille — prix de vente et carburants déjà en direct navigateur puis relais puis snapshot daté affiché comme tel ; loyers snapshot annuel avec sonde d’affichage ; revenus FiLoSoFi 2023 snapshot sans sonde ; simulateur déjà à trois niveaux avec veille amont ; recomptages conformes (34 969 communes, 31 579 avec prix, 109 départements), aucun chiffre en dur divergent. Ajout d’une veille hebdomadaire en lecture seule (outil, banc de 13 cas sur fixtures, job du lundi 6 h 40 UTC) qui compare les millésimes publiés par les trois sources officielles aux snapshots servis — codes distincts : à jour, dérive (édition plus récente publiée, échec du job), sonde impossible — et sonde les liens externes de la page de liens en avertissement. Registres resynchronisés : inventaire des contrôles (94 outils), plan du projet (865 fichiers), 127e avancée, entrée de journal du 27 décembre 2026. Mémoire ÉVA régénérée en dernier (566 entrées)."
+limite = "La veille signale, elle ne fusionne pas : la proposition mensuelle de collecte reste un geste humain, désormais rendu visible par l’échec hebdomadaire. Liens tiers constatés en réponse HTTP seulement (contenu non garanti) ; le signal DVF repose sur la date de modification d’une ressource (une retouche de fiche peut signaler à tort) ; le relevé unitaire des revenus en direct n’est pas implémenté (sonde de découverte SDMX en CI d’abord) ; le relais prix de vente déployé (Lyon neuf codes joints, Marseille seize) reste à éprouver sur le site servi."
+
+[[edition]]
+chemin = "docs/rd/eva/plan.md"
+date = 2026-12-27
+auteur = "agent"
+empreinte_avant = "4e19e05a0cc8fbe3f68442b648bf2ec9bb425c7deaadea0ea75d83f0237c927a"
+empreinte_apres = "93c68b262bd3002ca67d397eb2eff092c34d6290ddb297b68e79c3ec699ad088"
+nature = "fait-source"
+sources = ["data-gouv-loyers-api", "data-gouv-dvf", "insee-melodi-filosofi-catalog"]
+mesures = []
+constat = "Lot du 27 décembre 2026 (R&D synchronisation en direct) : audit des modes réels par famille — prix de vente et carburants déjà en direct navigateur puis relais puis snapshot daté affiché comme tel ; loyers snapshot annuel avec sonde d’affichage ; revenus FiLoSoFi 2023 snapshot sans sonde ; simulateur déjà à trois niveaux avec veille amont ; recomptages conformes (34 969 communes, 31 579 avec prix, 109 départements), aucun chiffre en dur divergent. Ajout d’une veille hebdomadaire en lecture seule (outil, banc de 13 cas sur fixtures, job du lundi 6 h 40 UTC) qui compare les millésimes publiés par les trois sources officielles aux snapshots servis — codes distincts : à jour, dérive (édition plus récente publiée, échec du job), sonde impossible — et sonde les liens externes de la page de liens en avertissement. Registres resynchronisés : inventaire des contrôles (94 outils), plan du projet (865 fichiers), 127e avancée, entrée de journal du 27 décembre 2026. Mémoire ÉVA régénérée en dernier (566 entrées)."
+limite = "La veille signale, elle ne fusionne pas : la proposition mensuelle de collecte reste un geste humain, désormais rendu visible par l’échec hebdomadaire. Liens tiers constatés en réponse HTTP seulement (contenu non garanti) ; le signal DVF repose sur la date de modification d’une ressource (une retouche de fiche peut signaler à tort) ; le relevé unitaire des revenus en direct n’est pas implémenté (sonde de découverte SDMX en CI d’abord) ; le relais prix de vente déployé (Lyon neuf codes joints, Marseille seize) reste à éprouver sur le site servi."
+
+[[edition]]
+chemin = "docs/rd/inventaire-controles.md"
+date = 2026-12-27
+auteur = "agent"
+empreinte_avant = "58c400d6629e9baa52d599aa92431ffe807c561edbb46b885dd2752c8b80401b"
+empreinte_apres = "568b04d7af21a56aa77b3361a9770df70ff49e51602769eba2a07226f0ea3beb"
+nature = "fait-source"
+sources = ["data-gouv-loyers-api", "data-gouv-dvf", "insee-melodi-filosofi-catalog"]
+mesures = []
+constat = "Lot du 27 décembre 2026 (R&D synchronisation en direct) : audit des modes réels par famille — prix de vente et carburants déjà en direct navigateur puis relais puis snapshot daté affiché comme tel ; loyers snapshot annuel avec sonde d’affichage ; revenus FiLoSoFi 2023 snapshot sans sonde ; simulateur déjà à trois niveaux avec veille amont ; recomptages conformes (34 969 communes, 31 579 avec prix, 109 départements), aucun chiffre en dur divergent. Ajout d’une veille hebdomadaire en lecture seule (outil, banc de 13 cas sur fixtures, job du lundi 6 h 40 UTC) qui compare les millésimes publiés par les trois sources officielles aux snapshots servis — codes distincts : à jour, dérive (édition plus récente publiée, échec du job), sonde impossible — et sonde les liens externes de la page de liens en avertissement. Registres resynchronisés : inventaire des contrôles (94 outils), plan du projet (865 fichiers), 127e avancée, entrée de journal du 27 décembre 2026. Mémoire ÉVA régénérée en dernier (566 entrées)."
+limite = "La veille signale, elle ne fusionne pas : la proposition mensuelle de collecte reste un geste humain, désormais rendu visible par l’échec hebdomadaire. Liens tiers constatés en réponse HTTP seulement (contenu non garanti) ; le signal DVF repose sur la date de modification d’une ressource (une retouche de fiche peut signaler à tort) ; le relevé unitaire des revenus en direct n’est pas implémenté (sonde de découverte SDMX en CI d’abord) ; le relais prix de vente déployé (Lyon neuf codes joints, Marseille seize) reste à éprouver sur le site servi."
+
+[[edition]]
+chemin = "docs/rd/journal.md"
+date = 2026-12-27
+auteur = "agent"
+empreinte_avant = "9a8838431c7dc488a370b0b4613592836ae044f745fafadaf1ae6eea533974b3"
+empreinte_apres = "5c2dbaaa96e88960f0f725cbb2d664ca26dd078a4011ef575ac8d3a2698c4cd7"
+nature = "fait-source"
+sources = ["data-gouv-loyers-api", "data-gouv-dvf", "insee-melodi-filosofi-catalog"]
+mesures = []
+constat = "Lot du 27 décembre 2026 (R&D synchronisation en direct) : audit des modes réels par famille — prix de vente et carburants déjà en direct navigateur puis relais puis snapshot daté affiché comme tel ; loyers snapshot annuel avec sonde d’affichage ; revenus FiLoSoFi 2023 snapshot sans sonde ; simulateur déjà à trois niveaux avec veille amont ; recomptages conformes (34 969 communes, 31 579 avec prix, 109 départements), aucun chiffre en dur divergent. Ajout d’une veille hebdomadaire en lecture seule (outil, banc de 13 cas sur fixtures, job du lundi 6 h 40 UTC) qui compare les millésimes publiés par les trois sources officielles aux snapshots servis — codes distincts : à jour, dérive (édition plus récente publiée, échec du job), sonde impossible — et sonde les liens externes de la page de liens en avertissement. Registres resynchronisés : inventaire des contrôles (94 outils), plan du projet (865 fichiers), 127e avancée, entrée de journal du 27 décembre 2026. Mémoire ÉVA régénérée en dernier (566 entrées)."
+limite = "La veille signale, elle ne fusionne pas : la proposition mensuelle de collecte reste un geste humain, désormais rendu visible par l’échec hebdomadaire. Liens tiers constatés en réponse HTTP seulement (contenu non garanti) ; le signal DVF repose sur la date de modification d’une ressource (une retouche de fiche peut signaler à tort) ; le relevé unitaire des revenus en direct n’est pas implémenté (sonde de découverte SDMX en CI d’abord) ; le relais prix de vente déployé (Lyon neuf codes joints, Marseille seize) reste à éprouver sur le site servi."
+
+[[edition]]
+chemin = "docs/rd/plan-projet-complet-2026-11-11.md"
+date = 2026-12-27
+auteur = "agent"
+empreinte_avant = "cc84508d1626099bfe9f4c033bd9af327b6e5943f5a9305f2e67deb73a0a6cce"
+empreinte_apres = "06f823e207bb97a35d1e5dc51dadd5bdfbff8deb0750a762db6dbc37489a505e"
+nature = "fait-source"
+sources = ["data-gouv-loyers-api", "data-gouv-dvf", "insee-melodi-filosofi-catalog"]
+mesures = []
+constat = "Lot du 27 décembre 2026 (R&D synchronisation en direct) : audit des modes réels par famille — prix de vente et carburants déjà en direct navigateur puis relais puis snapshot daté affiché comme tel ; loyers snapshot annuel avec sonde d’affichage ; revenus FiLoSoFi 2023 snapshot sans sonde ; simulateur déjà à trois niveaux avec veille amont ; recomptages conformes (34 969 communes, 31 579 avec prix, 109 départements), aucun chiffre en dur divergent. Ajout d’une veille hebdomadaire en lecture seule (outil, banc de 13 cas sur fixtures, job du lundi 6 h 40 UTC) qui compare les millésimes publiés par les trois sources officielles aux snapshots servis — codes distincts : à jour, dérive (édition plus récente publiée, échec du job), sonde impossible — et sonde les liens externes de la page de liens en avertissement. Registres resynchronisés : inventaire des contrôles (94 outils), plan du projet (865 fichiers), 127e avancée, entrée de journal du 27 décembre 2026. Mémoire ÉVA régénérée en dernier (566 entrées)."
+limite = "La veille signale, elle ne fusionne pas : la proposition mensuelle de collecte reste un geste humain, désormais rendu visible par l’échec hebdomadaire. Liens tiers constatés en réponse HTTP seulement (contenu non garanti) ; le signal DVF repose sur la date de modification d’une ressource (une retouche de fiche peut signaler à tort) ; le relevé unitaire des revenus en direct n’est pas implémenté (sonde de découverte SDMX en CI d’abord) ; le relais prix de vente déployé (Lyon neuf codes joints, Marseille seize) reste à éprouver sur le site servi."
+
+[[edition]]
+chemin = "docs/rd/plan-projet-complet-2026-11-11.toml"
+date = 2026-12-27
+auteur = "agent"
+empreinte_avant = "e5f71d60fded39643e4088e88205174b785bd5f6f45750429688e29c8fd9de4e"
+empreinte_apres = "348a6198268d2e088cb9d700ef5c7f032b95b1bab42c469c2f4546e8c72d8212"
+nature = "fait-source"
+sources = ["data-gouv-loyers-api", "data-gouv-dvf", "insee-melodi-filosofi-catalog"]
+mesures = []
+constat = "Lot du 27 décembre 2026 (R&D synchronisation en direct) : audit des modes réels par famille — prix de vente et carburants déjà en direct navigateur puis relais puis snapshot daté affiché comme tel ; loyers snapshot annuel avec sonde d’affichage ; revenus FiLoSoFi 2023 snapshot sans sonde ; simulateur déjà à trois niveaux avec veille amont ; recomptages conformes (34 969 communes, 31 579 avec prix, 109 départements), aucun chiffre en dur divergent. Ajout d’une veille hebdomadaire en lecture seule (outil, banc de 13 cas sur fixtures, job du lundi 6 h 40 UTC) qui compare les millésimes publiés par les trois sources officielles aux snapshots servis — codes distincts : à jour, dérive (édition plus récente publiée, échec du job), sonde impossible — et sonde les liens externes de la page de liens en avertissement. Registres resynchronisés : inventaire des contrôles (94 outils), plan du projet (865 fichiers), 127e avancée, entrée de journal du 27 décembre 2026. Mémoire ÉVA régénérée en dernier (566 entrées)."
+limite = "La veille signale, elle ne fusionne pas : la proposition mensuelle de collecte reste un geste humain, désormais rendu visible par l’échec hebdomadaire. Liens tiers constatés en réponse HTTP seulement (contenu non garanti) ; le signal DVF repose sur la date de modification d’une ressource (une retouche de fiche peut signaler à tort) ; le relevé unitaire des revenus en direct n’est pas implémenté (sonde de découverte SDMX en CI d’abord) ; le relais prix de vente déployé (Lyon neuf codes joints, Marseille seize) reste à éprouver sur le site servi."
+
+[[edition]]
+chemin = "docs/rd/synchronisation-figures-live-2026-12-27.md"
+date = 2026-12-27
+auteur = "agent"
+empreinte_avant = "(absente : unite nouvelle)"
+empreinte_apres = "2aebddc39a4a68d010c8dd4ddde5597c368bbb417563072399a29d4b00420308"
+nature = "fait-source"
+sources = ["data-gouv-loyers-api", "data-gouv-dvf", "insee-melodi-filosofi-catalog"]
+mesures = []
+constat = "Lot du 27 décembre 2026 (R&D synchronisation en direct) : audit des modes réels par famille — prix de vente et carburants déjà en direct navigateur puis relais puis snapshot daté affiché comme tel ; loyers snapshot annuel avec sonde d’affichage ; revenus FiLoSoFi 2023 snapshot sans sonde ; simulateur déjà à trois niveaux avec veille amont ; recomptages conformes (34 969 communes, 31 579 avec prix, 109 départements), aucun chiffre en dur divergent. Ajout d’une veille hebdomadaire en lecture seule (outil, banc de 13 cas sur fixtures, job du lundi 6 h 40 UTC) qui compare les millésimes publiés par les trois sources officielles aux snapshots servis — codes distincts : à jour, dérive (édition plus récente publiée, échec du job), sonde impossible — et sonde les liens externes de la page de liens en avertissement. Registres resynchronisés : inventaire des contrôles (94 outils), plan du projet (865 fichiers), 127e avancée, entrée de journal du 27 décembre 2026. Mémoire ÉVA régénérée en dernier (566 entrées)."
+limite = "La veille signale, elle ne fusionne pas : la proposition mensuelle de collecte reste un geste humain, désormais rendu visible par l’échec hebdomadaire. Liens tiers constatés en réponse HTTP seulement (contenu non garanti) ; le signal DVF repose sur la date de modification d’une ressource (une retouche de fiche peut signaler à tort) ; le relevé unitaire des revenus en direct n’est pas implémenté (sonde de découverte SDMX en CI d’abord) ; le relais prix de vente déployé (Lyon neuf codes joints, Marseille seize) reste à éprouver sur le site servi."
+
+[[edition]]
+chemin = "eva.html"
+date = 2026-12-27
+auteur = "agent"
+empreinte_avant = "238ef164a0e733bdea0c13422a8d1b7f348068b995f0d37f371a4f81226ff682"
+empreinte_apres = "b723e493e47a43ba2c31372eeb141515e454d0e60d145fc1c6675e63f10bc530"
+nature = "fait-source"
+sources = ["data-gouv-loyers-api", "data-gouv-dvf", "insee-melodi-filosofi-catalog"]
+mesures = []
+constat = "Lot du 27 décembre 2026 (R&D synchronisation en direct) : audit des modes réels par famille — prix de vente et carburants déjà en direct navigateur puis relais puis snapshot daté affiché comme tel ; loyers snapshot annuel avec sonde d’affichage ; revenus FiLoSoFi 2023 snapshot sans sonde ; simulateur déjà à trois niveaux avec veille amont ; recomptages conformes (34 969 communes, 31 579 avec prix, 109 départements), aucun chiffre en dur divergent. Ajout d’une veille hebdomadaire en lecture seule (outil, banc de 13 cas sur fixtures, job du lundi 6 h 40 UTC) qui compare les millésimes publiés par les trois sources officielles aux snapshots servis — codes distincts : à jour, dérive (édition plus récente publiée, échec du job), sonde impossible — et sonde les liens externes de la page de liens en avertissement. Registres resynchronisés : inventaire des contrôles (94 outils), plan du projet (865 fichiers), 127e avancée, entrée de journal du 27 décembre 2026. Mémoire ÉVA régénérée en dernier (566 entrées)."
+limite = "La veille signale, elle ne fusionne pas : la proposition mensuelle de collecte reste un geste humain, désormais rendu visible par l’échec hebdomadaire. Liens tiers constatés en réponse HTTP seulement (contenu non garanti) ; le signal DVF repose sur la date de modification d’une ressource (une retouche de fiche peut signaler à tort) ; le relevé unitaire des revenus en direct n’est pas implémenté (sonde de découverte SDMX en CI d’abord) ; le relais prix de vente déployé (Lyon neuf codes joints, Marseille seize) reste à éprouver sur le site servi."
+
+[[edition]]
+chemin = "outils/test_fraicheur_sources.py"
+date = 2026-12-27
+auteur = "agent"
+empreinte_avant = "(absente : unite nouvelle)"
+empreinte_apres = "648af9d68559fde0e75760695b7ba642686efe5080325ac8425f94e9c4265bce"
+nature = "fait-source"
+sources = ["data-gouv-loyers-api", "data-gouv-dvf", "insee-melodi-filosofi-catalog"]
+mesures = []
+constat = "Lot du 27 décembre 2026 (R&D synchronisation en direct) : audit des modes réels par famille — prix de vente et carburants déjà en direct navigateur puis relais puis snapshot daté affiché comme tel ; loyers snapshot annuel avec sonde d’affichage ; revenus FiLoSoFi 2023 snapshot sans sonde ; simulateur déjà à trois niveaux avec veille amont ; recomptages conformes (34 969 communes, 31 579 avec prix, 109 départements), aucun chiffre en dur divergent. Ajout d’une veille hebdomadaire en lecture seule (outil, banc de 13 cas sur fixtures, job du lundi 6 h 40 UTC) qui compare les millésimes publiés par les trois sources officielles aux snapshots servis — codes distincts : à jour, dérive (édition plus récente publiée, échec du job), sonde impossible — et sonde les liens externes de la page de liens en avertissement. Registres resynchronisés : inventaire des contrôles (94 outils), plan du projet (865 fichiers), 127e avancée, entrée de journal du 27 décembre 2026. Mémoire ÉVA régénérée en dernier (566 entrées)."
+limite = "La veille signale, elle ne fusionne pas : la proposition mensuelle de collecte reste un geste humain, désormais rendu visible par l’échec hebdomadaire. Liens tiers constatés en réponse HTTP seulement (contenu non garanti) ; le signal DVF repose sur la date de modification d’une ressource (une retouche de fiche peut signaler à tort) ; le relevé unitaire des revenus en direct n’est pas implémenté (sonde de découverte SDMX en CI d’abord) ; le relais prix de vente déployé (Lyon neuf codes joints, Marseille seize) reste à éprouver sur le site servi."
+
+[[edition]]
+chemin = "outils/verifier-fraicheur-sources.py"
+date = 2026-12-27
+auteur = "agent"
+empreinte_avant = "(absente : unite nouvelle)"
+empreinte_apres = "5a7864de18128b6e02d50191abea55270817e796ce6e919a4191599f98d228ba"
+nature = "fait-source"
+sources = ["data-gouv-loyers-api", "data-gouv-dvf", "insee-melodi-filosofi-catalog"]
+mesures = []
+constat = "Lot du 27 décembre 2026 (R&D synchronisation en direct) : audit des modes réels par famille — prix de vente et carburants déjà en direct navigateur puis relais puis snapshot daté affiché comme tel ; loyers snapshot annuel avec sonde d’affichage ; revenus FiLoSoFi 2023 snapshot sans sonde ; simulateur déjà à trois niveaux avec veille amont ; recomptages conformes (34 969 communes, 31 579 avec prix, 109 départements), aucun chiffre en dur divergent. Ajout d’une veille hebdomadaire en lecture seule (outil, banc de 13 cas sur fixtures, job du lundi 6 h 40 UTC) qui compare les millésimes publiés par les trois sources officielles aux snapshots servis — codes distincts : à jour, dérive (édition plus récente publiée, échec du job), sonde impossible — et sonde les liens externes de la page de liens en avertissement. Registres resynchronisés : inventaire des contrôles (94 outils), plan du projet (865 fichiers), 127e avancée, entrée de journal du 27 décembre 2026. Mémoire ÉVA régénérée en dernier (566 entrées)."
+limite = "La veille signale, elle ne fusionne pas : la proposition mensuelle de collecte reste un geste humain, désormais rendu visible par l’échec hebdomadaire. Liens tiers constatés en réponse HTTP seulement (contenu non garanti) ; le signal DVF repose sur la date de modification d’une ressource (une retouche de fiche peut signaler à tort) ; le relevé unitaire des revenus en direct n’est pas implémenté (sonde de découverte SDMX en CI d’abord) ; le relais prix de vente déployé (Lyon neuf codes joints, Marseille seize) reste à éprouver sur le site servi."
