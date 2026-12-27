@@ -106,6 +106,13 @@ jobs:
           python3 outils/test_avancees.py
           python3 outils/construire-avancees.py --verifier
 
+      # La veille hebdomadaire de fraîcheur compare les millésimes publiés par
+      # les sources aux snapshots servis. Son banc prouve, sur fixtures, qu'une
+      # édition plus récente est détectée famille par famille et qu'une sonde
+      # impossible est nommée — jamais confondue avec « à jour ».
+      - name: Éprouver la veille de fraîcheur des sources
+        run: python3 outils/test_fraicheur_sources.py
+
       # La mémoire du projet — skills, portefeuille, avancées, sources refusées,
       # relectures, veille — n'était prouvée que par son propre vert. Le banc
       # casse une initiative, un skill, une ancre publique et l'horaire de la

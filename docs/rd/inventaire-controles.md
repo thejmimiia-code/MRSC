@@ -73,6 +73,7 @@ Ce document ne dit pas que les contrôles « sans test » sont faux. Il dit qu�
 | `outils/verifier-fiches-statistiques.cjs` | Géométrie des deux fiches de statistiques | `test_verifier_fiches_statistiques.mjs` (navigateur remplacé ; 4 modes + relevé commité intact) | `faute-en-memoire` |
 | `outils/annoncer-echec-graphismes.py` | Nomme en annotation ce que la mesure navigateur a refusé — les journaux et artefacts peuvent être hors d’atteinte | `test_annoncer_echec_graphismes.py` (8 cas : le motif est dit, mutations non annoncées comme pannes, mutation qui ne mord pas, échec sans constat, dossier vide, JSON illisible, forme inattendue, plus de six constats) | `banc` |
 | `outils/verifier-fichiers-servis.py` | Relevé d’en-têtes confronté aux fichiers | `test_fichiers_servis.py` (28 tests) | `test` |
+| `outils/verifier-fraicheur-sources.py` | Veille hebdomadaire de fraîcheur : compare les millésimes publiés par les sources officielles (loyers, catalogue FiLoSoFi, ressources DVF) aux snapshots servis, et sonde les liens externes de la page de liens en avertissement ; lecture seule (code 0 à jour, 1 dérive, 2 sonde impossible) | `test_fraicheur_sources.py` (13 cas sur fixtures : dérive plantée par famille, sonde impossible nommée sans masquer les autres, filtre DVF du collecteur, morts de liens) | `banc` |
 | `outils/verifier-fusions.py` | Fusion et suppression de branche sans perte | `test_mutations_fusions.py` (6 fautes dans de petits dépôts git neufs) | `banc` |
 | `outils/test_profil_demonstration.mjs` | Banc du profil de démonstration | — (il est le test) | `test-en-soi` |
 | `outils/verifier-graphismes.cjs` | Mesure navigateur de trois visuels | `test_mesure_graphismes.mjs` (3 pages de contrôle aux dimensions connues, nombres confrontés à l’arithmétique) · `verifier-mutation-graphismes.py` (les 3 mutations produisent l’erreur annoncée) | `banc` |
@@ -115,7 +116,7 @@ Ce document ne dit pas que les contrôles « sans test » sont faux. Il dit qu�
 
 ## Ce que l’inventaire dit en clair
 
-79 fichiers d’`outils/` (hors `test_*`), répartis ainsi :
+80 fichiers d’`outils/` (hors `test_*`), répartis ainsi :
 
 ### Combien, et pourquoi ces nombres ne sont pas recopiés à la main
 
@@ -126,14 +127,14 @@ celui-ci ne le peut plus.
 
 | Statut | Nombre | Ce que cela veut dire ici |
 | --- | --- | --- |
-| `banc` | 51 | Le contrôle a été vu échouer sur une faute plantée, dont voici les plus récents : les cadrages (`test_mutations_cadrages.py`, 3 cas, navigateur), la lecture des dégradés (`test_contraste-degrade.py`, 2 cas, navigateur), les workflows (`test_verifier_workflows.py`, 8 cas), la sentinelle de toutes les éditions (`test_mutations_relire_contenus.py`), la feuille servie périmée (`test_verifier_feuille_servie.py`, 5 cas, serveur local), le plan complet (`test_mutations_plan_complet.py`, 6 cas), la relecture de contenu des prototypes (`test_mutations_relecture_agent_prototypes.py`, 10 cas), la passe de sources (`test_mutations_sources_ouvertes.py`, 11 cas), le plan complet du projet (`test_mutations_plan_projet.py`, 12 cas), le plan complet du site et de l’accueil (`test_mutations_plan_site.py`, 13 cas) cet inventaire lui-même, le collecteur de loyers (`test_collecte_loyers.py`, 24 cas, dont la fiche amputée de sa ressource, le filtre devenu trop large et le nom publié avec un caractère de la page de codes Windows, le nom en capitales qui n’est pas un code) et le collecteur de revenus (`test_collecte_revenus.py`, 13 cas sur API Mélodi simulée). |
+| `banc` | 52 | Le contrôle a été vu échouer sur une faute plantée, dont voici les plus récents : les cadrages (`test_mutations_cadrages.py`, 3 cas, navigateur), la lecture des dégradés (`test_contraste-degrade.py`, 2 cas, navigateur), les workflows (`test_verifier_workflows.py`, 8 cas), la sentinelle de toutes les éditions (`test_mutations_relire_contenus.py`), la feuille servie périmée (`test_verifier_feuille_servie.py`, 5 cas, serveur local), le plan complet (`test_mutations_plan_complet.py`, 6 cas), la relecture de contenu des prototypes (`test_mutations_relecture_agent_prototypes.py`, 10 cas), la passe de sources (`test_mutations_sources_ouvertes.py`, 11 cas), le plan complet du projet (`test_mutations_plan_projet.py`, 12 cas), le plan complet du site et de l’accueil (`test_mutations_plan_site.py`, 13 cas) cet inventaire lui-même, le collecteur de loyers (`test_collecte_loyers.py`, 24 cas, dont la fiche amputée de sa ressource, le filtre devenu trop large et le nom publié avec un caractère de la page de codes Windows, le nom en capitales qui n’est pas un code) et le collecteur de revenus (`test_collecte_revenus.py`, 13 cas sur API Mélodi simulée). |
 | `faute-en-memoire` | 13 | Des données sont cassées en mémoire ou un service est simulé ; la lecture du fichier sur disque, ou la sonde réseau, n’est pas éprouvée. `verifier-maj-amont.py` n’interroge jamais réellement l’amont ; les quatre scripts navigateur (`auditer-criteres-22.mjs`, `verifier-fiches-statistiques.cjs`, `verifier-accessibilite.cjs`, `auditer-affichages.mjs`) ne voient jamais un vrai Chromium — leurs bancs éprouvent ce qu’ils font de mesures qu’on leur donne, pas la justesse de ce qu’ils mesurent. |
 | `test` | 6 | Un test existe, mais il n’injecte aucune faute. |
 | `test-en-soi` | 11 | Le fichier **est** le test : `test_focus.py`, `test_arbre_accessibilite.py`, `test_collecte_vie_chere.py`, `test_collecte_carburants.py`, `test_collecte_loyers.py`, `test_collecte_revenus.py`, `test_construire_index_communes.py`, `test_mutations_plan_site.py`, `test_profil_demonstration.mjs`, `test_carburants_live.py` et `test_prix_vente_live.py`, lancés par le job `qualite`. S’ils cessent de mordre, seule leur lecture le dit — c’est pourquoi la mesure du focus a son banc dans `graphismes` et la garde du plan du site a le sien dans `test_mutations_plan_site.py`. |
 | `aucun-test` | 0 | Plus aucun : c’était du travail nommé, il est fait. |
 | `hors-portee` | 12 | Générateurs, aides partagées, serveur local : ce ne sont pas des contrôles. Ils relèvent de `--verifier` et de `test_reproductibilite_artefacts.py`. |
 
-Autrement dit : **70 contrôles sur 81** s’appuient sur un test capable d’échouer.
+Autrement dit : **71 contrôles sur 82** s’appuient sur un test capable d’échouer.
 
 ## Par où continuer, par ordre de rentabilité
 
